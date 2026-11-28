@@ -3,8 +3,8 @@
 > Se actualiza **in place** cada vez que Laura diga "guarda el estado
 > [de Obligaciones]". Al decir "retoma Obligaciones", leer este archivo
 > completo primero y resumir en pocas líneas dónde quedó antes de seguir.
-> Última actualización: 2026-11-28 (tramos 1 a 3c aprobados y
-> mergeados; 4a escrito, esperando la revisión de Laura).
+> Última actualización: 2026-11-28 (tramos 1 a 4a aprobados y
+> mergeados; informe del 4b listo, esperando las decisiones de Laura).
 
 ## Resumen para retomar (léelo primero)
 
@@ -63,9 +63,13 @@
   Cierra el tema II.A. Marcado Hecho en Airtable. La rama
   `obligaciones-tramo3c` sigue sin borrar (Claude no tuvo permiso; la
   borra Laura en GitHub Desktop).
-- **Tramo 4a: escrito** (2026-11-28), rama `obligaciones-tramo4a`
-  (commit `4bf3a45`). Laura aprobó las 9 decisiones tal como se
-  propusieron. Falta su revisión. Ver "Tramo 4a".
+- **Tramo 4a: aprobado y mergeado** (2026-11-28, merge `6f85142` en el
+  `main` local; Laura lo mergeó y dijo "sigamos con el informe de 4b").
+  Marcado Hecho en Airtable. **Falta el push de `main`** y borrar las
+  ramas `obligaciones-tramo4a` y `obligaciones-tramo3c` (Laura, en
+  GitHub Desktop). Ver "Tramo 4a".
+- **Tramo 4b: informe listo** (2026-11-28), rama `obligaciones-tramo4b`
+  (desde el `main` local con el 4a). Manual sin tocar. Ver "Tramo 4b".
 
 ## Decisiones tomadas con Laura (2026-10-10)
 
@@ -268,7 +272,7 @@ un tramo, actualizar también ahí.
 | 3a | 27-31 | II intro; II.A.1-3 Civiles y naturales: concepto | Vial (civiles vs. naturales), nº 67-69 | ✅ |
 | 3b | 31-34 | II.A.4 Obligaciones naturales del art. 1470, número por número | Vial nº 70 (primer párrafo); apunte de eficacia (sin unidades nuevas) | ✅ |
 | 3c | 34-36 | II.A.5-7 Desde cuándo es natural la obligación; efectos; conversión en civil | Vial (final del nº 69); Ramos Pazos; Abeliuk; apunte de eficacia p. 5-6 | ✅ |
-| 4a | 36-39 | II.B.1-2 Positivas y negativas; dar, hacer y no hacer | Vial (última página: dar y entregar) |  |
+| 4a | 36-39 | II.B.1-2 Positivas y negativas; dar, hacer y no hacer | Vial (última página: dar y entregar) | ✅ |
 | 4b | 39-44 | II.B.3 Objeto singular y compuestas (alternativas, facultativas) |  |  |
 | 5a | 44-48 | II.B.4 Especie o cuerpo cierto y género |  |  |
 | 5b | 48-53 | II.B.4 Obligaciones de dinero e intereses |  |  |
@@ -608,7 +612,7 @@ un tramo, actualizar también ahí.
   punto 6, AJ II.A.5.2 (error de derecho). Para después: llenar el
   `[FALTA: sección]` de la Conexión de AJ a las obligaciones naturales.
 
-## Tramo 4a (p. 36-39, II.B.1-2): escrito, falta revisión de Laura
+## Tramo 4a (p. 36-39, II.B.1-2): aprobado y mergeado
 
 - **Respuestas de Laura (2026-11-28):** todo aprobado como se propuso,
   sin material propio. Preguntó por la decisión 5 (art. 1557): se le
@@ -669,18 +673,62 @@ un tramo, actualizar también ahí.
 - **Para el 10a:** el párrafo de Vial sobre puras y simples y sujetas a
   modalidad (ejemplo de la compraventa).
 
+## Tramo 4b (p. 39-43, II.B.3): informe, esperando decisiones de Laura
+
+- **Informe:** `DERECHO LIBRE/Informes/Informe_Obligaciones_tramo4b.html`
+  (2026-11-28). Manual sin tocar. Corte: desde "B.3. Obligaciones de
+  objeto singular..." (p. 39) hasta antes de B.4 (p. 43), límite de
+  título. 45 filas, **43 unidades netas** de Boetsch (la 23 repite la
+  19, art. 1501; la 45, diferencia d), junta la 29 y la 38). Ningún
+  anexo aporta: el paralelo dación en pago / facultativa / novación de
+  Boetsch IV.C.8 (p. 190) y Orrego IV.4 es del **21b**; el art. 1526
+  Nº 6 del apunte de sujetos, del 9. Pregunta 94 del cuestionario de
+  Orrego: no se usa (decisión 4 de la organización).
+- **Las 9 decisiones planteadas:** 1 numeración: A (orden de Boetsch,
+  2.1 a 2.4 con elección y pérdida como (ii) y (iii)) o **B
+  recomendada** (puntos 1 a 6: singular; plural; simple objeto múltiple;
+  alternativas 4.1 concepto y características, 4.2 elección, 4.3
+  pérdida; facultativas 5.1 concepto y características, 5.2 pérdida;
+  6 diferencias); 2 dos cuadros (pérdida en la alternativa 2x2;
+  alternativa frente a facultativa, con filas extra mueble/inmueble y
+  art. 1507; la d) de Boetsch como fila con remisión); 3 art. 1507 al
+  punto 6; 4 frase "en la facultativa se debe una sola cosa" con
+  palabras de Boetsch; 5 **facultad pactada después del contrato =
+  novación (Boetsch p. 43)**, pero sus ejemplos de p. 190 y Orrego son
+  cambio de la cosa, y el art. 1634 exige intención de novar:
+  recomendado (a) atribuirlo a BOETSCH sin comentar y dejar el 1634 para
+  el 22a, o (b) una línea con el 1634; 6 fusión No confundir | Pregunta
+  clásica en 5.1 (Grado ACA: "¿diferencia entre obligación facultativa
+  y dación en pago?"), paralelo completo en 21b; 7 tres precisiones del
+  Código: art. 1503 "no podía ser objeto", mora en la facultativa (arts.
+  1506 y 1672), art. 1672 en la conjuntiva culpable; 8 Conexiones AJ VI
+  (punto 2), Bienes V.3.5.3 (4.2, art. 668), Contractual C.3 (4.3, art.
+  1672); 9 material propio.
+- **Verificado:** arts. 1499 a 1507 (1500, 1502 y 1504 con dos
+  incisos), 1526 Nº 6 ("todos de consuno"), 1548, 1569, 1590, 1591,
+  1628, 1634, 1672. Errata *in obligationen / in solutionen* (es
+  *obligatione / solutione*).
+- **Ejemplos propuestos:** Tomás y la guitarra de Florencia (1);
+  Vicente, escritorio y silla para Antonia (3); Benjamín, moto o auto
+  para Fernanda (4); Matías, óleo con facultad de pagar con escultura a
+  Daniela (5 y recuadro). Se cambia el ejemplo de Boetsch (saldo en
+  dinero) porque el dinero no perece.
+- **Pendiente para Bienes (otra rama):** llenar el `[FALTA: sección]` de
+  la Conexión de V.3.5.3 con "Obligaciones, II.B.3.4.2" (o el número
+  que resulte de la decisión 1) cuando el 4b esté en `main`.
+
 ## Siguiente paso exacto (2026-11-28, vigente)
 
-1. Ramas `obligaciones-tramo1` a `obligaciones-tramo3c`: mergeadas.
-   Falta borrar `obligaciones-tramo3c` (local y en GitHub; Laura).
-2. Tramo **4a**: escrito; esperar la revisión de Laura. Con su
-   aprobación: merge a `main`, borrar la rama, marcar Hecho en Airtable,
-   y seguir con el informe del **4b** (p. 39-44, II.B.3 objeto singular
-   y compuestas: alternativas y facultativas). Pendiente menor:
-   llenar el `[FALTA: sección]` de la Conexión de AJ a las obligaciones
-   naturales (ahora es Obligaciones II.A.1 a II.A.7).
-4. Al aprobar Laura cada tramo: merge, borrar la rama, marcar Hecho en
+1. Laura: push de `main` (tiene el merge del 4a, `6f85142`) y borrar
+   `obligaciones-tramo4a` y `obligaciones-tramo3c`.
+2. Tramo **4b**: esperar las 9 decisiones del informe; luego redactar
+   B.3 en la rama `obligaciones-tramo4b`, controles, vista previa. No
+   redactar antes del visto bueno (memoria `informe-antes-de-redactar`).
+   Después viene el **5a** (p. 44-48, especie o cuerpo cierto y género).
+   Pendiente menor: llenar el `[FALTA: sección]` de la Conexión de AJ a
+   las obligaciones naturales (ahora es Obligaciones II.A.1 a II.A.7).
+3. Al aprobar Laura cada tramo: merge, borrar la rama, marcar Hecho en
    Airtable (lo hace Claude; Laura no tiene que tocarlo).
-5. `scripts/cobertura_tramo.py` sigue solo en la rama
+4. `scripts/cobertura_tramo.py` sigue solo en la rama
    `worktree-plan-lanzamiento` (commit `314038f`); se usa una copia con
    `git show 314038f:scripts/cobertura_tramo.py`.
