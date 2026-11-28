@@ -222,7 +222,7 @@ ITEMS = [
   respaldo=['II.C.3.1']),
 
  dict(sub='T14.5',
-  caso='Rodolfo le ofrece a un funcionario de aduanas $500.000 para que deje pasar sin revisión un contenedor con mercadería que no paga impuestos. El funcionario acepta, recibe el dinero, pero el día señalado revisa el contenedor igual. Rodolfo le exige que cumpla lo prometido.',
+  caso='Rodolfo le ofrece a un funcionario de aduanas $500.000 para que deje pasar sin revisión un contenedor con mercadería que no paga impuestos. El funcionario acepta y recibe el dinero.',
   enunciado='¿Qué valor tiene el acuerdo?',
   opciones=[
    ('Es nulo absolutamente: el hecho prometido es moralmente imposible.',

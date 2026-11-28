@@ -665,7 +665,11 @@ preguntarle a Laura si le gusta. Ajustes de una revisión antes de subir:
 quien pide la nulidad absoluta nunca es quien celebró el acto sabiendo el
 vicio (`aj-aplic-105`: un acreedor; `aj-aplic-116`: consulta el
 comprador; aceptación y repudiación en vida del causante preguntadas como
-"qué valor tienen", `aj-aplic-111` y `aj-mc-113`); se sacaron
+"qué valor tienen", `aj-aplic-111` y `aj-mc-113`, igual que los acuerdos
+para falsificar una licencia y sobornar a un aduanero, `aj-aplic-103` y
+`aj-mc-105`, donde ya nadie exige cumplir; en la deuda de dados de
+`aj-aplic-121` el pagaré deja a la vista el vicio, para que el juez
+declare la nulidad de oficio, con `IV.B.2` como respaldo); se sacaron
 calificaciones de los casos (culpa grave, derecho intransferible, decreto
 nulo); se cambió un nombre y un ejemplo del manual (Trinidad, la red de
 pesca); y no se pregunta la devolución de lo pagado por un objeto ilícito

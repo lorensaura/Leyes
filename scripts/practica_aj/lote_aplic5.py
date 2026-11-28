@@ -244,8 +244,8 @@ ITEMS = [
   respaldo=['II.C.3']),
 
  dict(sub='T14.5',
-  caso='Catalina trabaja en una oficina de Concepción. Le ofrece a un médico conocido $200.000 para que le extienda una licencia médica por diez días, aunque ella está perfectamente sana, para irse de vacaciones sin perder el sueldo. El médico acepta y recibe el dinero por adelantado, pero después no extiende la licencia. Catalina le exige que cumpla.',
-  enunciado='¿Qué valor tiene el acuerdo, y puede Catalina exigir que el médico cumpla? Fundamente.',
+  caso='Catalina trabaja en una oficina de Concepción. Le ofrece a un médico conocido $200.000 para que le extienda una licencia médica por diez días, aunque ella está perfectamente sana, para irse de vacaciones sin perder el sueldo. El médico acepta y recibe el dinero por adelantado.',
+  enunciado='¿Qué valor tiene el acuerdo, y qué efectos produce entre Catalina y el médico? Fundamente.',
   respuesta='El hecho prometido (extender una licencia médica falsa) es moralmente imposible: lo es el hecho prohibido por las leyes, o contrario a las buenas costumbres o al orden público (art. 1461 inc. 3°). Falsear un certificado para cobrar sueldo sin trabajar está prohibido y atenta contra la fe pública.\n\nPor eso el acuerdo tiene objeto ilícito (arts. 1461 y 1466) y es nulo de nulidad absoluta (art. 1682). El objeto ilícito afecta el hecho mismo que se prometió, así que el pacto no genera obligación para ninguna de las partes: Catalina no puede exigir que el médico extienda la licencia.',
   elementos=[
    ('El hecho es moralmente imposible: prohibido por las leyes o contrario a las buenas costumbres u orden público',
@@ -320,7 +320,7 @@ ITEMS = [
   respaldo=['II.C.4']),
 
  dict(sub='T15.1',
-  caso='Tres situaciones distintas llegan al mismo estudio jurídico. (1) Dos socios chilenos firman que cualquier conflicto entre ellos lo resolverá, sin apelación posible, un "tribunal" que crearon ellos mismos y que ninguna ley chilena reconoce. (2) Un hombre le vende a un amigo lo que heredará de su abuela, que vive en Linares y goza de buena salud. (3) Una mujer pierde $3.000.000 jugando a la ruleta en un local clandestino, firma un pagaré por esa deuda y después se niega a pagarlo.',
+  caso='Tres situaciones distintas llegan al mismo estudio jurídico. (1) Dos socios chilenos firman que cualquier conflicto entre ellos lo resolverá, sin apelación posible, un "tribunal" que crearon ellos mismos y que ninguna ley chilena reconoce. (2) Un hombre le vende a un amigo lo que heredará de su abuela, que vive en Linares y goza de buena salud. (3) Una mujer pierde $3.000.000 jugando a la ruleta en un local clandestino, firma un pagaré por esa deuda.',
   enunciado='¿Hay objeto ilícito en estas situaciones? Indique, para cada una, la norma del Código que lo establece.',
   respuesta='En las tres hay objeto ilícito, cada una en un caso distinto de los que el Código enumera.\n\n(1) El art. 1462 declara que hay objeto ilícito en todo lo que contraviene el derecho público chileno, y su ejemplo es precisamente la promesa de someterse en Chile a una jurisdicción no reconocida por las leyes chilenas.\n\n(2) El art. 1463 dispone que el derecho de suceder por causa de muerte a una persona viva no puede ser objeto de una donación o contrato. Es un pacto sobre sucesión futura, y tiene objeto ilícito.\n\n(3) El art. 1466 declara que hay objeto ilícito en las deudas contraídas en juegos de azar, y la ruleta es un juego cuyo resultado depende de la suerte.\n\nEn los tres, la sanción es la nulidad absoluta (art. 1682).',
   elementos=[
@@ -398,7 +398,7 @@ ITEMS = [
  # T15.3 Pactos sobre sucesiones futuras (13 exámenes: 4)
  dict(sub='T15.3',
   caso='El tío Ramón le muestra a su sobrina Antonia el testamento en que le deja su departamento de Viña del Mar (es decir, le hace un legado: una asignación de una cosa determinada, que recibirá cuando él muera). Emocionada, Antonia firma ese mismo día un documento: "Acepto el departamento que mi tío me deja en su testamento". Dos años después Ramón muere.',
-  enunciado='¿Qué valor tiene la aceptación que Antonia firmó en vida de su tío? ¿Desde cuándo podía aceptar o repudiar (rechazar) el legado?',
+  enunciado='¿Qué valor tiene la aceptación que Antonia firmó en vida de su tío, y desde cuándo podía aceptar o repudiar (rechazar) el legado? Fundamente.',
   respuesta='El art. 1463 prohíbe que el derecho de suceder por causa de muerte a una persona viva sea objeto de una donación o contrato. Aunque solo nombra la donación y el contrato, la prohibición alcanza también a los actos unilaterales, como la aceptación.\n\nUna asignación solo se puede aceptar o repudiar una vez muerta la persona (arts. 956 y 1226). La aceptación que Antonia firmó en vida de su tío es nula por objeto ilícito. Antonia recién podía aceptar o repudiar el legado desde la muerte de Ramón.',
   elementos=[
    ('La prohibición del art. 1463 alcanza también a los actos unilaterales, no solo a la donación o el contrato',
@@ -583,9 +583,9 @@ ITEMS = [
 
  # T15.6 Juego de azar, libros prohibidos y actos prohibidos por la ley (1 examen: 2)
  dict(sub='T15.6',
-  caso='Tres apuestas entre amigos en Valparaíso, ninguna pagada por el perdedor. (1) Bruno le apuesta $100.000 a Simón a que le gana una partida de ajedrez, y gana. (2) Simón le apuesta $100.000 a Bruno a que le gana una carrera en bicicleta hasta el muelle Prat, y gana; no se infringió ninguna ley ni reglamento. (3) Una noche, Bruno pierde $300.000 contra Simón jugando a los dados en un local clandestino, y le firma un pagaré por esa suma.',
+  caso='Tres apuestas entre amigos en Valparaíso, ninguna pagada por el perdedor. (1) Bruno le apuesta $100.000 a Simón a que le gana una partida de ajedrez, y gana. (2) Simón le apuesta $100.000 a Bruno a que le gana una carrera en bicicleta hasta el muelle Prat, y gana; no se infringió ninguna ley ni reglamento. (3) Una noche, Bruno pierde $300.000 contra Simón jugando a los dados en un local clandestino, y le firma un pagaré que dice: "Debo a Simón $300.000, que perdí esta noche jugando a los dados".',
   enunciado='¿Puede el ganador cobrar judicialmente en cada caso? Si el perdedor del ajedrez paga voluntariamente, ¿puede después pedir que se le devuelva?',
-  respuesta='El Código regula el juego y la apuesta en los arts. 2259 a 2263, y de ellos resulta que hay juegos lícitos e ilícitos.\n\n(1) El ajedrez es un juego de destreza intelectual: el que gana no puede exigir el pago. Pero si el que perdió paga, no puede pedir que se le devuelva, salvo que se haya ganado con dolo (art. 2260).\n\n(2) La carrera en bicicleta es un juego de fuerza o destreza corporal: el que gana tiene acción para cobrar, siempre que no se infrinjan las leyes o los reglamentos de policía (art. 2263). Simón puede cobrar.\n\n(3) Los dados son un juego de azar, cuyo resultado depende única o principalmente de la suerte. El art. 1466 declara que hay objeto ilícito en las deudas contraídas en juegos de azar, y el pagaré es nulo. Simón no puede cobrarlo.',
+  respuesta='El Código regula el juego y la apuesta en los arts. 2259 a 2263, y de ellos resulta que hay juegos lícitos e ilícitos.\n\n(1) El ajedrez es un juego de destreza intelectual: el que gana no puede exigir el pago. Pero si el que perdió paga, no puede pedir que se le devuelva, salvo que se haya ganado con dolo (art. 2260).\n\n(2) La carrera en bicicleta es un juego de fuerza o destreza corporal: el que gana tiene acción para cobrar, siempre que no se infrinjan las leyes o los reglamentos de policía (art. 2263). Simón puede cobrar.\n\n(3) Los dados son un juego de azar, cuyo resultado depende única o principalmente de la suerte. El art. 1466 declara que hay objeto ilícito en las deudas contraídas en juegos de azar, y el pagaré es nulo. Como el vicio aparece de manifiesto en el propio pagaré, el juez puede y debe declarar la nulidad absoluta de oficio (art. 1683), aunque Bruno, que lo firmó sabiendo el vicio, no pueda alegarla. Simón no puede cobrarlo.',
   elementos=[
    ('Ajedrez (destreza intelectual): no se puede exigir el pago, pero lo pagado no se devuelve salvo dolo (art. 2260)',
     ['2260', 'destreza intelectual', 'no se devuelve', 'no puede pedir que se le devuelva', 'no puede exigir el pago'],
@@ -596,9 +596,9 @@ ITEMS = [
    ('Dados (azar): la deuda tiene objeto ilícito (art. 1466) y el pagaré es nulo; no se puede cobrar',
     ['1466', 'juego de azar', 'objeto ilicito', 'azar', 'pagare es nulo', 'suerte'],
     '¿De qué depende el resultado de los dados, y qué dice la ley de las deudas de esos juegos?')],
-  articulos='1466, 2259, 2260, 2263',
+  articulos='1466, 1683, 2259, 2260, 2263',
   objetivo='Evaluar si el alumno distingue los efectos de los juegos de destreza intelectual, de destreza corporal y de azar.',
-  respaldo=['II.C.4.5']),
+  respaldo=['II.C.4.5', 'IV.B.2']),
 
  dict(sub='T15.6',
   caso='Doña Inés es dueña de un fundo en Paine. Por escritura pública le da el usufructo del fundo (el derecho a usarlo y percibir sus frutos, debiendo conservarlo) a su hermana Olga, y dispone que, cuando Olga muera, el usufructo pase a su sobrino Matías, y a la muerte de Matías, a la hija de este. Olga sostiene que todo el acto es nulo de nulidad absoluta, porque la ley prohíbe constituir usufructos sucesivos y "todo contrato prohibido por las leyes tiene objeto ilícito".',
@@ -653,7 +653,7 @@ INFORME['revisar'] = [
  ('aj-aplic-113', 'Pacto de no mejorar (art. 1204): legitimaria y cuarta de mejoras explicadas en el caso.'),
  ('aj-aplic-116', 'Punto discutido: compraventa de cosa embargada. Cuatro elementos con la tesis mayoritaria y la de Velasco (Corte Suprema); no se da la venta por nula.'),
  ('aj-aplic-118', 'Especie litigiosa sin prohibición judicial (art. 296 C.P.C.) frente a la cesión de un derecho litigioso (art. 1911).'),
- ('aj-aplic-121', 'Tres apuestas: destreza intelectual, corporal y azar (arts. 2260, 2263 y 1466; Contratos).'),
+ ('aj-aplic-121', 'Tres apuestas: destreza intelectual, corporal y azar (arts. 2260, 2263 y 1466; Contratos). En la de azar, el pagaré deja a la vista el vicio y el juez declara la nulidad de oficio (art. 1683).'),
 ]
 INFORME['avisos'] = [
  '<b>Tanda 5, dos temas:</b> Objeto (tema 13) y objeto ilícito (tema 14). 128 preguntas nuevas entre los cuatro tipos, 32 por tipo. Este informe es el de un tipo; los otros tres están en la página índice de la tanda.',
@@ -661,6 +661,6 @@ INFORME['avisos'] = [
  '<b>Revisión de 1 de cada 3:</b> la lista "Qué revisar" tiene 11 de las 32. Con lo que encuentres hago una pasada por las 128.',
  '<b>Escenarios propios:</b> ningún caso usa los ejemplos del manual (la uva del Elqui, Caleta Portales, el Rucio, la avena de Coke, las empanadas, Rapa Nui, Ámsterdam, el examen de grado, la herencia de la Trinidad, la parcela de Olmué, el cerro Santa Lucía). Los dos casos que vuelven a la venta de la herencia de una persona viva (<code>aj-aplic-107</code> y <code>112</code>) la miran desde otro ángulo que Nulidad: el mapa de casos de objeto ilícito y el consentimiento del causante. El art. 1464 no repite el departamento embargado de Nulidad.',
  '<b>Puntos discutidos, presentados como tales:</b> la venta de cosas del art. 1464 (art. 1810), el sentido de "enajenar", la sanción de la venta de cosa inexistente (art. 1814) y el concepto de objeto lícito. Ninguna pregunta exige nombres de autores.',
- '<b>Fronteras:</b> la inexistencia y la nulidad aparecen solo como consecuencia; el dolo negativo solo se menciona; el art. 1465 se pregunta como objeto ilícito (la condonación del dolo como vicio es del tema Dolo). En nulidad absoluta, quien la pide no es quien celebró el acto sabiendo el vicio (ej.: la financiera en <code>aj-aplic-115</code>).',
+ '<b>Fronteras:</b> la inexistencia y la nulidad aparecen solo como consecuencia; el dolo negativo solo se menciona; el art. 1465 se pregunta como objeto ilícito (la condonación del dolo como vicio es del tema Dolo). En nulidad absoluta, quien la pide no es quien celebró el acto sabiendo el vicio (ej.: la financiera en <code>aj-aplic-115</code>); en la deuda de juego de <code>aj-aplic-121</code> el vicio consta en el pagaré, para que el juez declare la nulidad de oficio.',
 ]
 INFORME['redundancia'] = 'Dentro de este tipo, ninguna pregunta repite el elemento de otra: cada una toca un punto distinto del subtema o el mismo punto desde otro ángulo (por ejemplo, en sucesiones futuras: aceptación en vida, consentimiento del causante, pacto de no mejorar y otras estipulaciones). Entre tipos sí hay puntos repetidos, por la decisión del 28 de noviembre: cada tipo debe poder usarse solo.'
