@@ -10,7 +10,7 @@
 
 ## Estado por capítulo
 
-**Dónde quedó (al 2026-11-27). Lo último (revisión de Laura y pasada por
+**Dónde quedó (al 2026-11-28). Lo último (revisión de Laura y pasada por
 toda Nulidad) está commiteado en la rama `worktree-aj-ejemplos-error`,
 por fusionar a `main` con GitHub Desktop. El contenido vive en Airtable,
 así que no depende del repo:**
@@ -28,7 +28,10 @@ así que no depende del repo:**
   los 4 tipos) publicada el 2026-11-28**: `publicado` y `Verificado` en
   Airtable, y sincronizada a Supabase (118 filas `acto_juridico` en
   `evaluacion_practica`, comprobado).
-  Todo sin publicar: se publica con el tema completo.
+  **Tanda 3, Error (120)** y **tanda 4, Causa, vicios en general,
+  ineficacia en general y ratificación (111)**: cargadas el 2026-11-28,
+  sin publicar, esperando la revisión de Laura (detalle en "Siguiente
+  paso exacto").
 - **Conexiones con otras materias:** 61, en Airtable (tabla Conexiones).
 - **Alternativas y Memorice de definiciones:** pendientes (ver "Por acordar").
 - **Infraestructura nueva (2026-10-09 y 10):** corrección flexible en la
@@ -177,8 +180,8 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Momento y lugar en que se forma el consentimiento | II.A.3.2 (iii)-(iv) | | 2 | · | · | · | · | · | 2 | 1 | · |
 | &nbsp;&nbsp;&nbsp;Negociaciones preliminares | II.A.3.2 (v) | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Casos especiales: licitación, adhesión, autocontrato y electrónicos | II.A.3.3 | | · | · | · | · | · | · | 3 | 1 | · |
-| **8. Vicios del consentimiento en general** | II.A.4 | **Alta** | **20 (25%)** | **·** | **·** | **·** | **·** | **·** | **2** | **·** | **1** |
-| &nbsp;&nbsp;&nbsp;Vicios del consentimiento: enumeración y concepto | II.A.4 | | 20 | · | · | · | · | · | 2 | · | 1 |
+| **8. Vicios del consentimiento en general** | II.A.4 | **Alta** | **20 (25%)** | **3** | **4** | **4** | **4** | **·** | **2** | **·** | **1** |
+| &nbsp;&nbsp;&nbsp;Vicios del consentimiento: enumeración y concepto | II.A.4 | | 20 | 3 | 4 | 4 | 4 | · | 2 | · | 1 |
 | **9. Error** | II.A.5 | **Alta** | **36 (44%)** | **30** | **30** | **30** | **30** | **·** | **19** | **3** | **4** |
 | &nbsp;&nbsp;&nbsp;Concepto de error (ignorancia, duda, previsión) | II.A.5.1 | | 19 | 4 | 4 | 4 | 4 | · | 2 | 1 | · |
 | &nbsp;&nbsp;&nbsp;Error de derecho | II.A.5.2 (i) | | 7 | 2 | 2 | 2 | 2 | · | 3 | 1 | 1 |
@@ -220,14 +223,14 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Enajenación del art. 1464 (cosas incomerciables, intransferibles, embargadas y litigiosas) | II.C.4.3 | | 11 | · | · | · | · | · | 10 | 1 | 1 |
 | &nbsp;&nbsp;&nbsp;Condonación del dolo futuro | II.C.4.4 | | 1 | · | · | · | · | · | 1 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Juego de azar, libros prohibidos y actos prohibidos por la ley | II.C.4.5-4.7 | | 1 | · | · | · | · | · | 2 | · | 1 |
-| **15. Causa** | II.D | **Alta** | **31 (38%)** | **·** | **·** | **·** | **·** | **·** | **17** | **1** | **1** |
-| &nbsp;&nbsp;&nbsp;Generalidades: causa eficiente, final y ocasional | II.D.1-2 | | 10 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Doctrinas de la causa (clásica, italiana, móvil, anticausalista) | II.D.3 | | 1 | · | · | · | · | · | 3 | · | · |
-| &nbsp;&nbsp;&nbsp;La causa en el Código: ¿acto u obligación?, criterio objetivo o subjetivo, doctrina dual y unitaria | II.D.4 | | 11 | · | · | · | · | · | 4 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Causa real | II.D.5 | | 1 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Licitud de la causa | II.D.6 | | 11 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Actos causales y abstractos | II.D.7 | | 1 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Relación de la causa con el error, la fuerza y el dolo | II.D.8 | | 7 | · | · | · | · | · | 2 | 1 | · |
+| **15. Causa** | II.D | **Alta** | **31 (38%)** | **20** | **20** | **20** | **20** | **·** | **17** | **1** | **1** |
+| &nbsp;&nbsp;&nbsp;Generalidades: causa eficiente, final y ocasional | II.D.1-2 | | 10 | 4 | 4 | 4 | 4 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Doctrinas de la causa (clásica, italiana, móvil, anticausalista) | II.D.3 | | 1 | 2 | 2 | 2 | 2 | · | 3 | · | · |
+| &nbsp;&nbsp;&nbsp;La causa en el Código: ¿acto u obligación?, criterio objetivo o subjetivo, doctrina dual y unitaria | II.D.4 | | 11 | 4 | 4 | 4 | 4 | · | 4 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Causa real | II.D.5 | | 1 | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Licitud de la causa | II.D.6 | | 11 | 4 | 4 | 4 | 4 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Actos causales y abstractos | II.D.7 | | 1 | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Relación de la causa con el error, la fuerza y el dolo | II.D.8 | | 7 | 2 | 2 | 2 | 2 | · | 2 | 1 | · |
 | **16. Formalidades y solemnidades** | II.E | **Baja** | **3 (4%)** | **·** | **·** | **·** | **·** | **·** | **10** | **1** | **·** |
 | &nbsp;&nbsp;&nbsp;Concepto y clases de formalidades | II.E.1-2 | | · | · | · | · | · | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Solemnidades (de existencia y de validez) | II.E.2.1 | | 3 | · | · | · | · | · | 3 | · | · |
@@ -238,8 +241,8 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Partes y terceros (absolutos y relativos) | III.2 | | · | · | · | · | · | · | 3 | 1 | · |
 | &nbsp;&nbsp;&nbsp;Efecto relativo y sus excepciones | III.3.1-3.2 | | · | · | · | · | · | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Efecto absoluto o erga omnes | III.3.3 | | · | · | · | · | · | · | 2 | · | · |
-| **18. Ineficacia en general** | IV, introducción | **Media** | **8 (10%)** | **·** | **·** | **·** | **·** | **·** | **3** | **·** | **·** |
-| &nbsp;&nbsp;&nbsp;Ineficacia: concepto y clasificación (invalidez e ineficacia en sentido estricto) | IV (introducción) | | 8 | · | · | · | · | · | 3 | · | · |
+| **18. Ineficacia en general** | IV, introducción | **Media** | **8 (10%)** | **2** | **2** | **2** | **2** | **·** | **3** | **·** | **·** |
+| &nbsp;&nbsp;&nbsp;Ineficacia: concepto y clasificación (invalidez e ineficacia en sentido estricto) | IV (introducción) | | 8 | 2 | 2 | 2 | 2 | · | 3 | · | · |
 | **19. Inexistencia jurídica** | IV.A | **Media** | **15 (19%)** | **·** | **·** | **·** | **·** | **·** | **12** | **2** | **·** |
 | &nbsp;&nbsp;&nbsp;Concepto, características y origen de la inexistencia | IV.A.1-2 | | 1 | · | · | · | · | · | 3 | · | · |
 | &nbsp;&nbsp;&nbsp;Diferencias entre inexistencia y nulidad | IV.A.3 | | · | · | · | · | · | · | 2 | · | · |
@@ -256,8 +259,8 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Nulidad relativa: definición, fundamento, causales y características | IV.B.3.1-3 | | 11 | 4 | 4 | 3 | 4 | · | 3 | · | · |
 | &nbsp;&nbsp;&nbsp;Nulidad relativa: quiénes pueden alegarla (y el incapaz que no puede) | IV.B.3.4 | | 11 | 3 | 3 | 3 | 4 | · | 3 | · | 2 |
 | &nbsp;&nbsp;&nbsp;Nulidad relativa: saneamiento por el transcurso del tiempo | IV.B.3.5 | | 15 | 4 | 4 | 4 | 4 | · | 4 | · | 1 |
-| **21. Ratificación o confirmación** | IV.B.3.6 | **Baja** | **3 (4%)** | **·** | **·** | **·** | **·** | **·** | **8** | **1** | **5** |
-| &nbsp;&nbsp;&nbsp;Ratificación o confirmación: concepto, clases, características y requisitos | IV.B.3.6 | | 3 | · | · | · | · | · | 8 | 1 | 5 |
+| **21. Ratificación o confirmación** | IV.B.3.6 | **Baja** | **3 (4%)** | **2** | **2** | **2** | **2** | **·** | **8** | **1** | **5** |
+| &nbsp;&nbsp;&nbsp;Ratificación o confirmación: concepto, clases, características y requisitos | IV.B.3.6 | | 3 | 2 | 2 | 2 | 2 | · | 8 | 1 | 5 |
 | **22. Efectos de la nulidad, restituciones, reivindicación y conversión** | IV.B.4 | **Media** | **8 (10%)** | **·** | **·** | **·** | **·** | **·** | **20** | **2** | **3** |
 | &nbsp;&nbsp;&nbsp;Efectos de la nulidad entre las partes (restituciones mutuas) | IV.B.4.1-2 | | 1 | · | · | · | · | · | 5 | · | 2 |
 | &nbsp;&nbsp;&nbsp;Efectos respecto de terceros y acción reivindicatoria | IV.B.4.3-4 | | 1 | · | · | · | · | · | 8 | · | 1 |
@@ -297,7 +300,7 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Estados y efectos de la condición (suspensiva y resolutoria) | VI.A.3 | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Plazo: concepto, diferencias con la condición, clases y efectos | VI.B | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Modo | VI.C | | 3 | · | · | · | · | · | 1 | · | · |
-| **Total** | | | | **63** | **63** | **60** | **64** | **12** | **291** | **23** | **47** |
+| **Total** | | | | **90** | **91** | **88** | **92** | **12** | **291** | **23** | **47** |
 <!-- tablero:fin -->
 
 ## Dónde está cada cosa (al 2026-10-10)
@@ -607,14 +610,35 @@ tanda: `DERECHO LIBRE/Informes/Informe_AJ_tanda3_Error.html`, con los
 cuatro informes y 10 "Qué revisar" en cada uno (40 en total). En la
 relectura se cambiaron diez casos de Aplicación que reusaban los ejemplos
 del manual con sus mismos nombres: **los casos deben ser siempre
-escenarios propios, no los ejemplos del manual.** **Siguiente: tanda 4**
-(Causa, vicios del consentimiento en general, ratificación e ineficacia
-en general).
-4. **Tema siguiente: Error (tema 9)**, los mismos 4 tipos. Ahí entran la
-   sanción del error esencial que se sacó de esta tanda. Después Causa,
-   Objeto, Objeto ilícito y Dolo (orden de relevancia del tablero); la
-   sanción de la lesión va con el tema Lesión, y los requisitos de la
-   fuerza y del dolo, con sus temas.
+escenarios propios, no los ejemplos del manual.**
+
+**Tanda 4, Causa (tema 15), vicios del consentimiento en general (tema 8),
+ineficacia en general (tema 18) y ratificación (tema 21): hecha el
+2026-11-28, esperando la revisión de Laura.** 111 preguntas, sin publicar
+y en Revisar (Causa y vicios en la base I-III; ineficacia y ratificación
+en la IV-VI): `aj-aplic-064` a `090` (`lote_aplic4.py`, 27),
+`aj-det-064` a `091` (`lote_det4.py`, 28), `aj-just-061` a `088`
+(`lote_just4.py`, 28) y `aj-mc-065` a `092` (`lote_mc5.py`, 28). Por tipo:
+Causa 20 (4 en generalidades, la causa en el Código y licitud; 2 en
+doctrinas, causa real, actos abstractos y relación con los vicios), vicios
+en general 4 (3 en Aplicación: la sección son seis párrafos y una cuarta
+repetía un punto), ineficacia en general 2 y ratificación 2. Índice:
+`DERECHO LIBRE/Informes/Informe_AJ_tanda4_Causa.html`, con los cuatro
+informes y 9 "Qué revisar" en cada uno (36 en total). Decisiones de la
+tanda: la ratificación no repite lo que ya preguntó Nulidad (que la
+absoluta no se ratifica, quién ratifica); en Discriminación MC,
+`POSICION` al final de `lote_mc5.py` reparte la correcta (7 por letra) y
+las palabras absolutas ("nunca", "siempre", "solo", "cualquier") quedaron
+repartidas entre correctas e incorrectas (antes "nunca" salía 10 veces,
+todas en incorrectas); la sanción del fraude a la ley es discutida en el
+manual (IV.F.5), no darla por nulidad absoluta. Los ítems de ineficacia
+en general citan como respaldo `IV` (la introducción del capítulo), que
+el control lee como todo el capítulo: no llevan artículos y se revisaron
+a mano. **Siguiente: tanda 5** (Objeto y objeto ilícito, temas 13 y 14).
+Próximos ids: `aj-aplic-091`, `aj-det-092`, `aj-just-089`, `aj-mc-093`.
+4. ~~Error (tema 9)~~ (tanda 3) y ~~Causa~~ (tanda 4) hechos. Sigue el
+   calendario de tandas de arriba; la sanción de la lesión va con el tema
+   Lesión, y los requisitos de la fuerza y del dolo, con sus temas.
 
 **Pendiente técnico resuelto:** el 2026-11-27 `tablero_cobertura_aj.py`
 falló porque el dominio de Supabase no resolvía; el 2026-11-28 volvió a
@@ -852,7 +876,7 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   de siempre: los manda Laura.
 - **Ids:** `aj-aplic-NNN`, `aj-det-NNN`, `aj-just-NNN`, `aj-mc-NNN`,
   `aj-fc-NNN`, `aj-alt-NNN`, `aj-def-NNN`, correlativos. Próximos libres:
-  `aj-aplic-064`, `aj-det-064`, `aj-just-061`, `aj-mc-065`, `aj-fc-292`,
+  `aj-aplic-091`, `aj-det-092`, `aj-just-089`, `aj-mc-093`, `aj-fc-292`,
   `aj-alt-013`, `aj-def-008`.
 - **Todo entra sin publicar** y en Revisar; nunca se marca Verificado sin
   que Laura lo confirme.
