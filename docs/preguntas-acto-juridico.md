@@ -179,16 +179,16 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Casos especiales: licitación, adhesión, autocontrato y electrónicos | II.A.3.3 | | · | · | · | · | · | · | 3 | 1 | · |
 | **8. Vicios del consentimiento en general** | II.A.4 | **Alta** | **20 (25%)** | **·** | **·** | **·** | **·** | **·** | **2** | **·** | **1** |
 | &nbsp;&nbsp;&nbsp;Vicios del consentimiento: enumeración y concepto | II.A.4 | | 20 | · | · | · | · | · | 2 | · | 1 |
-| **9. Error** | II.A.5 | **Alta** | **36 (44%)** | **·** | **·** | **·** | **·** | **·** | **19** | **3** | **4** |
-| &nbsp;&nbsp;&nbsp;Concepto de error (ignorancia, duda, previsión) | II.A.5.1 | | 19 | · | · | · | · | · | 2 | 1 | · |
-| &nbsp;&nbsp;&nbsp;Error de derecho | II.A.5.2 (i) | | 7 | · | · | · | · | · | 3 | 1 | 1 |
-| &nbsp;&nbsp;&nbsp;Error de hecho y sus clases | II.A.5.2 (ii) | | 14 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Error esencial u obstáculo | II.A.5.3 (i) | | 21 | · | · | · | · | · | 2 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Error sustancial | II.A.5.3 (ii) | | 20 | · | · | · | · | · | 2 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Error sobre calidades accidentales | II.A.5.3 (iii) | | 18 | · | · | · | · | · | 2 | 1 | · |
-| &nbsp;&nbsp;&nbsp;Error en la persona | II.A.5.3 (iv) | | 12 | · | · | · | · | · | 3 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Error en actos bilaterales y unilaterales | II.A.5.4-5.5 | | · | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Error común | II.A.5.6 | | 2 | · | · | · | · | · | 1 | · | · |
+| **9. Error** | II.A.5 | **Alta** | **36 (44%)** | **30** | **30** | **30** | **30** | **·** | **19** | **3** | **4** |
+| &nbsp;&nbsp;&nbsp;Concepto de error (ignorancia, duda, previsión) | II.A.5.1 | | 19 | 4 | 4 | 4 | 4 | · | 2 | 1 | · |
+| &nbsp;&nbsp;&nbsp;Error de derecho | II.A.5.2 (i) | | 7 | 2 | 2 | 2 | 2 | · | 3 | 1 | 1 |
+| &nbsp;&nbsp;&nbsp;Error de hecho y sus clases | II.A.5.2 (ii) | | 14 | 4 | 4 | 4 | 4 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Error esencial u obstáculo | II.A.5.3 (i) | | 21 | 4 | 4 | 4 | 4 | · | 2 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Error sustancial | II.A.5.3 (ii) | | 20 | 4 | 4 | 4 | 4 | · | 2 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Error sobre calidades accidentales | II.A.5.3 (iii) | | 18 | 4 | 4 | 4 | 4 | · | 2 | 1 | · |
+| &nbsp;&nbsp;&nbsp;Error en la persona | II.A.5.3 (iv) | | 12 | 4 | 4 | 4 | 4 | · | 3 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Error en actos bilaterales y unilaterales | II.A.5.4-5.5 | | · | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Error común | II.A.5.6 | | 2 | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | **10. Dolo** | II.A.6 | **Alta** | **22 (27%)** | **·** | **·** | **·** | **·** | **·** | **11** | **·** | **3** |
 | &nbsp;&nbsp;&nbsp;Concepto de dolo, sus ámbitos y elementos | II.A.6.1 | | 7 | · | · | · | · | · | 2 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Clases de dolo (bueno/malo, positivo/negativo, principal/incidental) | II.A.6.2 | | 5 | · | · | · | · | · | 3 | · | · |
@@ -297,7 +297,7 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Estados y efectos de la condición (suspensiva y resolutoria) | VI.A.3 | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Plazo: concepto, diferencias con la condición, clases y efectos | VI.B | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Modo | VI.C | | 3 | · | · | · | · | · | 1 | · | · |
-| **Total** | | | | **33** | **33** | **30** | **34** | **12** | **291** | **23** | **47** |
+| **Total** | | | | **63** | **63** | **60** | **64** | **12** | **291** | **23** | **47** |
 <!-- tablero:fin -->
 
 ## Dónde está cada cosa (al 2026-10-10)
@@ -596,6 +596,20 @@ y 10 Efectos del acto, inexistencia, efectos de la nulidad y simulación;
 4 dic: 11 Inoponibilidad, otras causales y representación, y decidir
 Alternativas y Memorice. Laura medirá cuánto se demora de verdad y se
 ajusta.
+
+**Tanda 3, Error (tema 9): hecha el 2026-11-28, esperando la revisión de
+Laura.** 120 preguntas en la base I-III, sin publicar y en Revisar:
+`aj-aplic-034` a `063` (`lote_aplic3.py`), `aj-det-034` a `063`
+(`lote_det3.py`; `lote_det3_resto.py` solo sirvió para subir las 20 que
+faltaron cuando se cortó la conexión), `aj-just-031` a `060`
+(`lote_just3.py`) y `aj-mc-035` a `064` (`lote_mc4.py`). Índice de la
+tanda: `DERECHO LIBRE/Informes/Informe_AJ_tanda3_Error.html`, con los
+cuatro informes y 10 "Qué revisar" en cada uno (40 en total). En la
+relectura se cambiaron diez casos de Aplicación que reusaban los ejemplos
+del manual con sus mismos nombres: **los casos deben ser siempre
+escenarios propios, no los ejemplos del manual.** **Siguiente: tanda 4**
+(Causa, vicios del consentimiento en general, ratificación e ineficacia
+en general).
 4. **Tema siguiente: Error (tema 9)**, los mismos 4 tipos. Ahí entran la
    sanción del error esencial que se sacó de esta tanda. Después Causa,
    Objeto, Objeto ilícito y Dolo (orden de relevancia del tablero); la
@@ -838,7 +852,7 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   de siempre: los manda Laura.
 - **Ids:** `aj-aplic-NNN`, `aj-det-NNN`, `aj-just-NNN`, `aj-mc-NNN`,
   `aj-fc-NNN`, `aj-alt-NNN`, `aj-def-NNN`, correlativos. Próximos libres:
-  `aj-aplic-034`, `aj-det-034`, `aj-just-031`, `aj-mc-035`, `aj-fc-292`,
+  `aj-aplic-064`, `aj-det-064`, `aj-just-061`, `aj-mc-065`, `aj-fc-292`,
   `aj-alt-013`, `aj-def-008`.
 - **Todo entra sin publicar** y en Revisar; nunca se marca Verificado sin
   que Laura lo confirme.
