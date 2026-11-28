@@ -49,16 +49,16 @@ ITEMS = [
   respaldo=['II.A.5.1']),
 
  dict(sub='T09.1',
-  caso='Fernanda compra en Viña una cafetería que funciona frente a una universidad, convencida de que el año siguiente la universidad abrirá una nueva carrera y que llegarán cientos de alumnos más. El local, las máquinas y la clientela eran exactamente los que ella vio. La universidad no abre la carrera, las ventas no suben y Fernanda pide la nulidad de la compra por error.',
-  enunciado='¿Prospera la petición de Fernanda? Fundamente.',
-  respuesta='No prospera. Para que haya error tiene que existir una realidad contra la cual comparar lo que se creyó, y la realidad está hecha de hechos presentes o pasados. Todo lo que existía el día de la compra (el local, las máquinas, la clientela) era tal como Fernanda lo creía.\n\nFernanda se equivocó sobre lo que iba a pasar, es decir, sobre el futuro, que todavía no forma parte de la realidad. Es un error de previsión, que no vicia el consentimiento.',
+  caso='Camilo compra en Viña una cafetería que funciona frente a una universidad, convencida de que el año siguiente la universidad abrirá una nueva carrera y que llegarán cientos de alumnos más. El local, las máquinas y la clientela eran exactamente los que él vio. La universidad no abre la carrera, las ventas no suben y Camilo pide la nulidad de la compra por error.',
+  enunciado='¿Prospera la petición de Camilo? Fundamente.',
+  respuesta='No prospera. Para que haya error tiene que existir una realidad contra la cual comparar lo que se creyó, y la realidad está hecha de hechos presentes o pasados. Todo lo que existía el día de la compra (el local, las máquinas, la clientela) era tal como Camilo lo creía.\n\nCamilo se equivocó sobre lo que iba a pasar, es decir, sobre el futuro, que todavía no forma parte de la realidad. Es un error de previsión, que no vicia el consentimiento.',
   elementos=[
-   ('Lo que existía al celebrar el contrato era tal como Fernanda creía: no hubo una falsa representación de la realidad',
+   ('Lo que existía al celebrar el contrato era tal como Camilo creía: no hubo una falsa representación de la realidad',
     ['realidad presente', 'hechos presentes', 'tal como creia', 'todo existia', 'no hubo falsa representacion'],
-    '¿Había algo distinto de lo que Fernanda creyó el día en que compró?'),
+    '¿Había algo distinto de lo que Camilo creyó el día en que compró?'),
    ('Se equivocó sobre el futuro: es un error de previsión',
     ['error de prevision', 'sobre el futuro', 'lo que iba a pasar', 'hechos futuros', 'expectativa'],
-    '¿Sobre qué momento recayó la equivocación de Fernanda?'),
+    '¿Sobre qué momento recayó la equivocación de Camilo?'),
    ('El error de previsión no vicia el consentimiento',
     ['no vicia el consentimiento', 'improcedente', 'no es error relevante', 'no permite anular', 'no anula'],
     '¿Qué efecto tiene esa clase de equivocación sobre la compra?')],
@@ -67,9 +67,9 @@ ITEMS = [
   respaldo=['II.A.5.1']),
 
  dict(sub='T09.1',
-  caso='En una subasta de una galería de Santiago, Marcos compra un óleo anunciado como "atribuido a" un pintor chileno del siglo XIX. El catálogo explica que la autoría no está confirmada, y Marcos lo sabe. Meses después, un peritaje con rayos X muestra que el cuadro fue pintado en 1990, más de cien años después de la muerte del pintor. Marcos pide la nulidad por error, y la galería contesta: "Usted aceptó la duda sobre la autoría; no puede alegar error".',
-  enunciado='¿Tiene razón la galería? Fundamente.',
-  respuesta='No necesariamente. Es cierto que la duda, por regla general, excluye el error: quien sabe que su idea de las cosas puede ser falsa y actúa igual asume ese riesgo. Pero aquí la incertidumbre no estaba en la cabeza de Marcos, sino en la cosa misma: en las obras de arte siempre queda un margen de duda sobre su autoría, aunque se encarguen peritajes. Esta duda objetiva, que viene de la naturaleza del contrato, no excluye el error ni sus efectos.\n\nMarcos aceptó que la autoría no fuera segura, pero no que el cuadro fuera una obra reciente. Si aparece algo que cambia por completo lo que creyó comprar, como que el cuadro se pintó un siglo después de la muerte del pintor, puede alegar error.',
+  caso='En un remate, Marcos compra una talla de madera de un santo, anunciada como "atribuida a" un taller de imaginería del período colonial. El catálogo explica que la autoría no está confirmada, y Marcos lo sabe. Meses después, un análisis de la madera muestra que la talla fue hecha en 1995 con madera industrial. Marcos pide la nulidad por error, y la casa de remates contesta: "Usted aceptó la duda sobre la autoría; no puede alegar error".',
+  enunciado='¿Tiene razón la casa de remates? Fundamente.',
+  respuesta='No necesariamente. Es cierto que la duda, por regla general, excluye el error: quien sabe que su idea de las cosas puede ser falsa y actúa igual asume ese riesgo. Pero aquí la incertidumbre no estaba en la cabeza de Marcos, sino en la cosa misma: en las obras de arte y las antigüedades siempre queda un margen de duda sobre su autoría, aunque se encarguen peritajes. Esta duda objetiva, que viene de la naturaleza del contrato, no excluye el error ni sus efectos.\n\nMarcos aceptó que la autoría no fuera segura, pero no que la talla fuera una pieza reciente. Si aparece algo que cambia por completo lo que creyó comprar, como que la talla se hizo en 1995, puede alegar error.',
   elementos=[
    ('Por regla general la duda excluye el error, porque quien duda asume el riesgo',
     ['regla general', 'duda excluye', 'asume el riesgo', 'quien duda', 'por lo general'],
@@ -77,8 +77,8 @@ ITEMS = [
    ('Aquí la duda es objetiva: viene de la naturaleza de la cosa (las obras de arte), y no excluye el error',
     ['duda objetiva', 'naturaleza del contrato', 'naturaleza de la cosa', 'propia del negocio', 'incertidumbre en la cosa'],
     '¿Dónde estaba la incertidumbre: en Marcos o en el tipo de bien que se vendía?'),
-   ('Marcos aceptó la duda sobre la autoría, no que fuera una obra reciente: puede alegar error',
-    ['error si procede', 'cambia por completo', 'distinta de lo creido', 'obra reciente', 'galeria se equivoca'],
+   ('Marcos aceptó la duda sobre la autoría, no que fuera una pieza reciente: puede alegar error',
+    ['error si procede', 'cambia por completo', 'distinta de lo creido', 'pieza reciente', 'rematador se equivoca'],
     '¿Qué riesgo aceptó realmente Marcos, y qué fue lo que resultó?')],
   articulos='',
   objetivo='Evaluar si el alumno aplica la excepción de la duda objetiva, propia de ciertos negocios, que no excluye el error.',
@@ -86,12 +86,12 @@ ITEMS = [
 
  # T09.2 Error de derecho (7 exámenes: 2)
  dict(sub='T09.2',
-  caso='Rodrigo vende por escritura pública su departamento en Ñuñoa. Dos semanas después, antes de que la venta se inscriba en el Conservador de Bienes Raíces, recibe una oferta mejor y le comunica al comprador que se arrepiente. Su argumento: "Yo firmé convencido de que podía echarme atrás hasta la inscripción; si me equivoqué, mi consentimiento está viciado y la venta es nula".',
-  enunciado='¿Puede Rodrigo anular la venta por ese motivo? Fundamente.',
-  respuesta='No puede. El error de Rodrigo recae sobre lo que dice la ley: creyó que la venta no lo obligaba hasta la inscripción, cuando la venta de un inmueble está perfecta desde que se otorga la escritura pública (art. 1801 inc. 2°) y el contrato no se deshace por la voluntad de una sola de las partes (art. 1545). Es un error de derecho.\n\nY el error sobre un punto de derecho no vicia el consentimiento (art. 1452). La regla descansa en que nadie puede alegar ignorancia de la ley después que esta haya entrado en vigencia (art. 8): si se supone que todos conocen las normas, tampoco cabe equivocarse sobre ellas. Rodrigo queda obligado por la venta.',
+  caso='Rodrigo firma como codeudor solidario del préstamo que un banco le hace a su hermano, es decir, se obliga a pagar toda la deuda igual que él. Lo hace convencido de que la ley solo le permite al banco cobrarle si su hermano no tiene con qué pagar. El banco le cobra directamente a él, y Rodrigo responde: "Si me equivoqué sobre lo que dice la ley, mi consentimiento está viciado y mi obligación es nula".',
+  enunciado='¿Puede Rodrigo anular su obligación por ese motivo? Fundamente.',
+  respuesta='No puede. El error de Rodrigo recae sobre el efecto que la ley le da a la obligación que contrajo: creyó que el banco debía cobrarle primero a su hermano, y no es así. Es un error de derecho: el concepto equivocado que se tiene de una norma jurídica, en cuanto a su alcance.\n\nY el error sobre un punto de derecho no vicia el consentimiento (art. 1452). La regla descansa en que nadie puede alegar ignorancia de la ley después que esta haya entrado en vigencia (art. 8): si se supone que todos conocen las normas, tampoco cabe equivocarse sobre ellas. Rodrigo queda obligado de todos modos.',
   elementos=[
-   ('Es un error de derecho: recae sobre el efecto que la ley da a la escritura',
-    ['error de derecho', 'punto de derecho', 'sobre la ley', 'norma juridica', 'error juridico'],
+   ('Es un error de derecho: recae sobre el efecto que la ley da a su obligación',
+    ['error de derecho', 'punto de derecho', 'efecto legal', 'norma juridica', 'error juridico'],
     '¿Sobre qué se equivocó Rodrigo: sobre un hecho o sobre lo que dispone una norma?'),
    ('El error de derecho no vicia el consentimiento (art. 1452)',
     ['1452', 'no vicia el consentimiento', 'no vicia', 'no anula', 'no permite anular'],
@@ -99,7 +99,7 @@ ITEMS = [
    ('La regla descansa en que nadie puede alegar ignorancia de la ley (art. 8)',
     ['articulo 8', 'art 8', 'ignorancia de la ley', 'se presume conocida', 'todos conocen la ley'],
     '¿En qué otra norma se apoya esa solución?')],
-  articulos='8, 1452, 1545, 1801',
+  articulos='8, 1452',
   objetivo='Evaluar si el alumno identifica un error de derecho y le aplica el art. 1452 y su fundamento en el art. 8.',
   respaldo=['II.A.5.2']),
 
@@ -196,19 +196,19 @@ ITEMS = [
 
  # T09.4 Error esencial u obstáculo (21 exámenes: 4)
  dict(sub='T09.4',
-  caso='Doña Elena vende por correo electrónico "la bodega 14" de un edificio en Antofagasta que tiene dos subterráneos. Ella piensa en la bodega 14 del primer subterráneo, de 4 metros cuadrados. El comprador, que visitó el edificio una sola vez, cree estar comprando la bodega 14 del segundo subterráneo, de 12 metros cuadrados. Ninguno se dio cuenta hasta el día de la entrega.',
+  caso='En un remate de ganado en Osorno, Elena compra por teléfono "el lote 14". El martillero, que vende por cuenta del dueño, se refiere al lote 14 del catálogo de ese día, que son vaquillas. Elena tiene en la mano el catálogo del remate anterior, en que el lote 14 eran toros, y cree estar comprando los toros. Ninguno se da cuenta hasta el día de la entrega.',
   enunciado='¿Qué clase de error hay? ¿Sobre qué recae y qué artículo lo regula?',
-  respuesta='Es un error esencial u obstáculo, regulado en el art. 1453. Las partes coinciden en el tipo de acto (una compraventa), pero no en la cosa sobre la que recae: el vendedor entiende vender cierta cosa determinada y el comprador entiende comprar otra. Es el error sobre la identidad de la cosa específica de que se trata.\n\nNo es un error sustancial, porque el problema no es que el comprador le atribuya a la cosa una sustancia o una calidad que no tiene, sino que cada uno pensó en una bodega distinta. No hay acuerdo ni sobre una bodega ni sobre la otra.',
+  respuesta='Es un error esencial u obstáculo, regulado en el art. 1453. Las partes coinciden en el tipo de acto (una compraventa), pero no en la cosa sobre la que recae: el vendedor entiende vender cierta cosa determinada y el comprador entiende comprar otra. Es el error sobre la identidad de la cosa específica de que se trata.\n\nNo es un error sustancial, porque el problema no es que el comprador le atribuya a la cosa una sustancia o una calidad que no tiene, sino que cada uno pensó en animales distintos. No hay acuerdo ni sobre las vaquillas ni sobre los toros.',
   elementos=[
    ('Es un error esencial u obstáculo (art. 1453)',
     ['error esencial', 'error obstaculo', 'obstativo', '1453'],
     '¿Cómo se llama el error en que las partes no llegan a querer lo mismo?'),
-   ('Recae sobre la identidad de la cosa específica: cada uno pensó en una bodega distinta',
-    ['identidad de la cosa', 'cosa especifica', 'cosa distinta', 'otra bodega', 'cada uno penso en otro'],
+   ('Recae sobre la identidad de la cosa específica: cada uno pensó en animales distintos',
+    ['identidad de la cosa', 'cosa especifica', 'cosa distinta', 'otros animales', 'cada uno penso en otro'],
     '¿Sobre qué elemento del contrato no coincidieron?'),
    ('No es error sustancial, porque no se discute la sustancia o calidad de una misma cosa',
     ['no es sustancial', 'no es error sustancial', 'no sobre la calidad', 'no sobre la sustancia', 'misma cosa no'],
-    '¿Por qué no basta con decir que el comprador se equivocó sobre las características de la bodega?')],
+    '¿Por qué no basta con decir que Elena se equivocó sobre las características de los animales?')],
   articulos='1453',
   objetivo='Evaluar si el alumno identifica el error sobre la identidad de la cosa específica y lo distingue del error sustancial.',
   respaldo=['II.A.5.3']),
@@ -235,12 +235,12 @@ ITEMS = [
   respaldo=['II.A.5.3']),
 
  dict(sub='T09.4',
-  caso='Ricardo le escribe a su vecina Elena: "Te vendo la camioneta en $9.000.000". Ricardo tiene dos camionetas: una Toyota roja, que es la que quiere vender, y una Ford blanca, que no vende. Elena, que solo conoce la Ford, responde que acepta. Al aclararse el malentendido, ambos dicen que, ya que están, prefieren mantener el negocio sobre la Toyota, que Elena revisó y le gustó. Un amigo abogado les dice que eso es imposible, porque el acto adolece de nulidad absoluta y la nulidad absoluta no admite ratificación.',
+  caso='Ricardo le entrega su camioneta a Elena, recién llegada al país, a cambio de $9.000.000. Ricardo entiende que se la arrienda por dos años; Elena entiende que se la compra. Al aclararse el malentendido, ambos dicen que, ya que están, prefieren mantener el negocio como una compraventa. Un amigo abogado les dice que eso es imposible, porque el acto adolece de nulidad absoluta y la nulidad absoluta no admite ratificación.',
   enunciado='Explique qué clase de error hubo y por qué, según una de las posturas doctrinarias, el abogado se equivoca.',
-  respuesta='Hubo un error esencial u obstáculo sobre la identidad de la cosa específica (art. 1453): Ricardo quiso vender la Toyota y Elena quiso comprar la Ford.\n\nEl abogado sigue la postura que sanciona el error esencial con nulidad absoluta, y en ella tiene razón: la nulidad absoluta no puede sanearse por la ratificación de las partes. Pero no es la única opinión. Para quienes sostienen que la sanción es la nulidad relativa, el art. 1453 dice que este error "vicia el consentimiento", y todo vicio no sancionado con nulidad absoluta produce nulidad relativa (art. 1682 inc. final).\n\nEsta postura agrega una razón práctica que calza con este caso: no se ve por qué impedir que las partes, una vez aclarado el malentendido, ratifiquen el acto, es decir, que lo confirmen si quieren mantenerlo, cosa que la nulidad absoluta no permite. Y otra: es razonable que la acción dure cuatro años y no diez, porque con el tiempo probar un error se vuelve casi imposible.',
+  respuesta='Hubo un error esencial u obstáculo sobre la especie de contrato (art. 1453): Ricardo quiso arrendar y Elena quiso comprar.\n\nEl abogado sigue la postura que sanciona el error esencial con nulidad absoluta, y en ella tiene razón: la nulidad absoluta no puede sanearse por la ratificación de las partes. Pero no es la única opinión. Para quienes sostienen que la sanción es la nulidad relativa, el art. 1453 dice que este error "vicia el consentimiento", y todo vicio no sancionado con nulidad absoluta produce nulidad relativa (art. 1682 inc. final).\n\nEsta postura agrega una razón práctica que calza con este caso: no se ve por qué impedir que las partes, una vez aclarado el malentendido, ratifiquen el acto, es decir, que lo confirmen si quieren mantenerlo, cosa que la nulidad absoluta no permite. Y otra: es razonable que la acción dure cuatro años y no diez, porque con el tiempo probar un error se vuelve casi imposible.',
   elementos=[
-   ('Hubo error esencial sobre la identidad de la cosa específica (art. 1453)',
-    ['error esencial', 'identidad de la cosa', 'cosa especifica', 'error obstaculo', '1453'],
+   ('Hubo error esencial sobre la especie de contrato (art. 1453)',
+    ['error esencial', 'especie de contrato', 'tipo de contrato', 'error obstaculo', '1453'],
     '¿Sobre qué recayó el malentendido entre Ricardo y Elena?'),
    ('Para la postura de la nulidad relativa, el art. 1453 dice que este error vicia el consentimiento y rige el art. 1682 inc. final',
     ['nulidad relativa', 'vicia el consentimiento', '1682', 'cualquier otro vicio', 'letra de la ley'],
@@ -290,12 +290,12 @@ ITEMS = [
   respaldo=['II.A.5.3', 'II.A.5.4']),
 
  dict(sub='T09.5',
-  caso='Matías compra en una tienda de antigüedades del cerro Alegre, en Valparaíso, una lámpara anunciada como "art nouveau original", pagando precio de pieza de época. Resulta ser una réplica fabricada hace cinco años. El contrato no dice nada sobre la originalidad. La tienda sostiene que el error de Matías es irrelevante, porque la materia de la lámpara (bronce y vidrio) es exactamente la que él vio.',
-  enunciado='¿Tiene razón la tienda? Explique quién decide, si el contrato no lo dice, qué cualidades de la lámpara importan, y cómo lo hace.',
-  respuesta='No tiene razón. El art. 1454 inc. 1° no se limita a la sustancia o materia de la cosa: también vicia el consentimiento el error sobre su calidad esencial. Que el bronce y el vidrio sean los que Matías vio no descarta el error sustancial.\n\nComo no hay una regla que diga en abstracto qué es calidad esencial, y el contrato no lo dice, le toca al juez determinarlo a la luz de las circunstancias. Primero, deduce qué cualidades habría considerado esenciales la mayoría de las personas en una situación parecida, al punto de no contratar si faltaban. Segundo, si eso coincide con lo que alega quien sufrió el error, su consentimiento está viciado, salvo que la otra parte pruebe que igual habría contratado. Tercero, por exclusión, todas las demás cualidades son accidentales.\n\nAquí el lugar (una tienda de antigüedades) y el precio de pieza de época permiten presumir que, para cualquiera en su situación, ser original era la calidad esencial de la lámpara. Hay error sustancial, sancionado con nulidad relativa.',
+  caso='Matías compra en una galería de arte un grabado anunciado como "original, firmado y numerado por el artista", pagando el precio de un grabado original. Resulta ser una reproducción impresa hace cinco años, sobre el mismo tipo de papel. El contrato no dice nada más. La galería sostiene que el error de Matías es irrelevante, porque la materia del grabado (papel y tinta) es exactamente la que él vio.',
+  enunciado='¿Tiene razón la galería? Explique quién decide, si el contrato no lo dice, qué cualidades del grabado importan, y cómo lo hace.',
+  respuesta='No tiene razón. El art. 1454 inc. 1° no se limita a la sustancia o materia de la cosa: también vicia el consentimiento el error sobre su calidad esencial. Que el papel y la tinta sean los que Matías vio no descarta el error sustancial.\n\nComo no hay una regla que diga en abstracto qué es calidad esencial, y el contrato no lo dice, le toca al juez determinarlo a la luz de las circunstancias. Primero, deduce qué cualidades habría considerado esenciales la mayoría de las personas en una situación parecida, al punto de no contratar si faltaban. Segundo, si eso coincide con lo que alega quien sufrió el error, su consentimiento está viciado, salvo que la otra parte pruebe que igual habría contratado. Tercero, por exclusión, todas las demás cualidades son accidentales.\n\nAquí el lugar (una galería de arte) y el precio de grabado original permiten presumir que, para cualquiera en su situación, ser original era la calidad esencial del grabado. Hay error sustancial, sancionado con nulidad relativa.',
   elementos=[
    ('El error sustancial comprende también la calidad esencial, no solo la materia (art. 1454 inc. 1°)',
-    ['calidad esencial', 'no solo la materia', 'no solo la sustancia', 'cualidad esencial', 'tienda no tiene razon'],
+    ['calidad esencial', 'no solo la materia', 'no solo la sustancia', 'cualidad esencial', 'argumento errado'],
     '¿Exige el art. 1454 que el error recaiga sobre la materia de la cosa?'),
    ('El juez determina la calidad esencial según lo que la mayoría consideraría esencial en esas circunstancias',
     ['el juez', 'la mayoria de las personas', 'circunstancias del caso', 'situacion parecida', 'objetivamente'],
@@ -308,9 +308,9 @@ ITEMS = [
   respaldo=['II.A.5.3']),
 
  dict(sub='T09.5',
-  caso='Benjamín, coleccionista de fútbol, compra un balón firmado por la selección chilena campeona de la Copa América de 2015, creyendo que es de cuero. Resulta ser de material sintético. Pide la nulidad por error sustancial. El vendedor prueba, con los mensajes que intercambiaron, que a Benjamín solo le interesaban las firmas y que nunca preguntó por el material.',
+  caso='Una constructora compra vigas anunciadas como "de roble" para decorar el techo de un restaurante. Resultan ser de pino teñido. Pide la nulidad por error sustancial. El vendedor prueba, con los correos que intercambiaron, que la constructora solo pidió que las vigas se vieran como roble, porque eran decorativas y no soportarían peso, y que nunca preguntó por la madera.',
   enunciado='¿Prospera la nulidad? Fundamente.',
-  respuesta='No prospera. El error de Benjamín recae sobre la materia de la cosa, y respecto de la materia el art. 1454 inc. 1° contiene una presunción simplemente legal: se presume que fue lo que llevó a contratar. Pero, como toda presunción simplemente legal, admite prueba en contrario.\n\nEl vendedor la destruyó: probó que la materia le era indiferente a Benjamín, a quien solo le importaban las firmas. Sin esa presunción, el error sobre el material no fue determinante, y no vicia el consentimiento.',
+  respuesta='No prospera. El error de la constructora recae sobre la materia de la cosa, y respecto de la materia el art. 1454 inc. 1° contiene una presunción simplemente legal: se presume que fue lo que llevó a contratar. Pero, como toda presunción simplemente legal, admite prueba en contrario.\n\nEl vendedor la destruyó: probó que la materia le era indiferente a la constructora, a quien solo le importaba el aspecto. Sin esa presunción, el error sobre el material no fue determinante, y no vicia el consentimiento.',
   elementos=[
    ('Respecto de la materia se presume que fue determinante para contratar',
     ['se presume', 'presuncion', 'materia determinante', 'presume relevante'],
@@ -319,16 +319,16 @@ ITEMS = [
     ['simplemente legal', 'admite prueba', 'prueba en contrario', 'puede destruirse', 'destruir la presuncion'],
     '¿Puede el vendedor desvirtuar esa suposición?'),
    ('El vendedor probó que el material le era indiferente: el error no vicia y la nulidad no prospera',
-    ['le era indiferente', 'no prospera', 'no vicia', 'solo le importaban', 'error irrelevante'],
-    '¿Qué logró el vendedor con los mensajes, y con qué efecto?')],
+    ['le era indiferente', 'improcedente', 'no vicia', 'solo importaba el aspecto', 'error irrelevante'],
+    '¿Qué logró el vendedor con los correos, y con qué efecto?')],
   articulos='1454',
   objetivo='Evaluar si el alumno aplica la presunción de relevancia de la materia y su carácter de simplemente legal.',
   respaldo=['II.A.5.3']),
 
  dict(sub='T09.5',
-  caso='Valeria compra un auto en una concesionaria establecida de Temuco, a precio de mercado y con todos sus papeles a la vista. Meses después aparece el verdadero dueño: el auto no era de la concesionaria. Valeria quiere anular la compra alegando que, para ella, era esencial que el auto fuera del vendedor. La concesionaria responde que en Chile la venta de cosa ajena vale, así que el contrato no puede anularse.',
-  enunciado='¿Puede Valeria alegar error sustancial? Analice el argumento de la concesionaria.',
-  respuesta='La concesionaria tiene razón en que la venta de cosa ajena vale (art. 1815): el contrato no puede anularse por el solo hecho de que el vendedor no fuera dueño. Pero eso no responde la pregunta de Valeria, que no alega la ajenidad en sí, sino un error sobre una calidad que para él era esencial.\n\nUna parte de la doctrina sostiene que no hay respuesta en abstracto: si nada se dijo en el contrato, el juez puede presumir que el dominio del vendedor era calidad esencial cuando las circunstancias lo permitan. Aquí las hay: una concesionaria establecida, a precio de mercado y con papeles en regla. Por eso Valeria puede alegar error sustancial (art. 1454 inc. 1°), cuya sanción es la nulidad relativa. Distinto sería si hubiera comprado por una red social, a la mitad de su valor y sin papeles.',
+  caso='Valeria compra una pintura en una galería de arte establecida de Santiago, a precio de mercado y con un certificado de procedencia. Meses después aparece el verdadero dueño: la pintura había sido robada y no era de la galería. Valeria quiere anular la compra alegando que, para ella, era esencial que la pintura fuera del vendedor. La galería responde que en Chile la venta de cosa ajena vale, así que el contrato no puede anularse.',
+  enunciado='¿Puede Valeria alegar error sustancial? Analice el argumento de la galería.',
+  respuesta='La galería tiene razón en que la venta de cosa ajena vale (art. 1815): el contrato no puede anularse por el solo hecho de que el vendedor no fuera dueño. Pero eso no responde la pregunta de Valeria, que no alega la ajenidad en sí, sino un error sobre una calidad que para ella era esencial.\n\nUna parte de la doctrina sostiene que no hay respuesta en abstracto: si nada se dijo en el contrato, el juez puede presumir que el dominio del vendedor era calidad esencial cuando las circunstancias lo permitan. Aquí las hay: una galería establecida, a precio de mercado y con certificado de procedencia. Por eso Valeria puede alegar error sustancial (art. 1454 inc. 1°), cuya sanción es la nulidad relativa. Distinto sería si hubiera comprado por una red social, a la mitad de su valor y sin papeles.',
   elementos=[
    ('La venta de cosa ajena vale (art. 1815): la ajenidad por sí sola no anula el contrato',
     ['1815', 'contrato valido', 'no basta la ajenidad', 'ajenidad no anula', 'valida la venta'],
@@ -336,7 +336,7 @@ ITEMS = [
    ('Pero el dominio del vendedor puede ser calidad esencial, y el juez puede presumirlo según las circunstancias',
     ['calidad esencial', 'el juez puede presumir', 'segun las circunstancias', 'dominio del vendedor', 'cualidad determinante'],
     '¿Puede, aun así, el hecho de que la cosa sea del vendedor ser una cualidad decisiva para el comprador?'),
-   ('Aquí las circunstancias lo permiten (concesionaria establecida, precio de mercado): procede la nulidad relativa',
+   ('Aquí las circunstancias lo permiten (galería establecida, precio de mercado): procede la nulidad relativa',
     ['circunstancias favorecen', 'rescindible', 'nulidad relativa', 'papeles en regla', 'circunstancias lo permiten'],
     '¿Qué datos del caso favorecen a Valeria, y qué sanción obtendría?')],
   articulos='1454, 1815',
@@ -474,7 +474,7 @@ ITEMS = [
  dict(sub='T09.7',
   caso='Paula se casó con Martín. Al año descubre que, antes del matrimonio, Martín había sido condenado varias veces por delitos violentos, cosa que ella nunca supo ni sospechó. Pide la nulidad del matrimonio. El abogado de Martín cita un fallo antiguo según el cual el error en la persona solo se refiere a la identidad física del otro contrayente, y Paula no se equivocó sobre quién era físicamente Martín.',
   enunciado='¿Es aplicable hoy el criterio de ese fallo? ¿Qué regla rige el error en la persona en el matrimonio?',
-  respuesta='El criterio de ese fallo ya no rige. La jurisprudencia antigua, aplicando la Ley de Matrimonio Civil de 1884, que solo hablaba de la identidad, limitaba el error a la persona física. La Ley Nº 19.947, de Matrimonio Civil, acogió la posición contraria: su art. 8 considera que falta el consentimiento libre y espontáneo si ha habido error acerca de la identidad de la persona del otro contrayente (Nº 1), o acerca de alguna de sus cualidades personales que, atendida la naturaleza o los fines del matrimonio, ha de ser estimada como determinante para otorgar el consentimiento (Nº 2).\n\nLa opinión dominante entiende esas cualidades con criterio restrictivo: no basta equivocarse sobre el carácter, la profesión o la situación económica. Pero se ha considerado relevante desconocer que el otro contrayente ha sufrido condenas penales, creyendo que nunca cometió un delito. Paula puede invocar el art. 8 Nº 2.',
+  respuesta='El criterio de ese fallo ya no rige. La jurisprudencia antigua, aplicando la Ley de Matrimonio Civil de 1884, que solo hablaba de la identidad, limitaba el error a la persona física. La Ley Nº 19.947, de Matrimonio Civil, acogió la posición contraria: su art. 8 considera que falta el consentimiento libre y espontáneo si ha habido error acerca de la identidad de la persona del otro contrayente (Nº 1), o acerca de alguna de sus cualidades personales que, atendida la naturaleza o los fines del matrimonio, ha de ser estimada como determinante para otorgar el consentimiento (Nº 2).\n\nLa opinión dominante entiende esas cualidades con criterio restrictivo: no basta equivocarse sobre el carácter, la profesión o la situación económica. Pero, según una opinión, sí sería relevante desconocer que el otro contrayente ha sufrido condenas penales, creyendo que nunca cometió un delito. Con ese apoyo, Paula puede invocar el art. 8 Nº 2.',
   elementos=[
    ('Hoy rige el art. 8 de la Ley 19.947, que incluye el error en las cualidades personales determinantes',
     ['19947', 'articulo 8', 'cualidades personales', 'ley de matrimonio civil', 'numero 2'],
@@ -482,7 +482,7 @@ ITEMS = [
    ('El fallo antiguo aplicaba la ley de 1884, que solo hablaba de la identidad física',
     ['ley de 1884', 'ley antigua', 'antigua ley', 'norma derogada', 'ya no rige'],
     '¿Por qué ese fallo llegaba a otra conclusión?'),
-   ('Las cualidades se entienden en forma restrictiva, pero las condenas penales ocultas se consideran determinantes',
+   ('Las cualidades se entienden en forma restrictiva, pero las condenas penales desconocidas se tienen por determinantes',
     ['restrictivo', 'criterio restrictivo', 'condenas penales', 'nunca cometio un delito', 'determinante'],
     '¿Cualquier cualidad sirve? ¿Sirve la de este caso?')],
   articulos='',
@@ -528,9 +528,9 @@ ITEMS = [
 
  # T09.9 Error común (2 exámenes: 2)
  dict(sub='T09.9',
-  caso='En Curacaví todos conocen a don Mario como un vecino respetado. Nadie sabe que, años atrás, una sentencia lo inhabilitó para ser testigo de un testamento. Don Mario firma como uno de los testigos del testamento de doña Elsa, que se otorga ante el número de testigos que la ley exige. Los demás testigos son hábiles. Al morir doña Elsa, un sobrino que quedó fuera del testamento pide su nulidad por la inhabilidad de don Mario.',
+  caso='En Castro, el testamento de don Julio se otorga ante el número de testigos que la ley exige. Uno de ellos es don Mario, dueño del almacén más conocido de la isla, a quien todos tienen por un vecino intachable; nadie sabe que, años atrás, una sentencia lo inhabilitó para ser testigo de un testamento. Los demás testigos son hábiles. Al morir don Julio, un sobrino que quedó fuera del testamento pide su nulidad por la inhabilidad de don Mario.',
   enunciado='¿Es nulo el testamento? Fundamente.',
-  respuesta='No es nulo. Es un caso de error común: el error que comparten todos, o la inmensa mayoría, de los habitantes de un lugar, del que nadie podía escapar, y que por eso no vicia el acto (error communis facit ius).\n\nEl Código lo aplica expresamente al testigo inhábil: si la causa de inhabilidad no se manifiesta en el aspecto o comportación del testigo, y se ignora generalmente en el lugar donde se otorga el testamento, fundándose la opinión contraria en hechos positivos y públicos, no se invalida el testamento por la inhabilidad real del testigo (art. 1013). Aquí todo el pueblo creía hábil a don Mario. La norma agrega un límite: la habilidad putativa solo puede servir a uno de los testigos, y don Mario es el único inhábil.',
+  respuesta='No es nulo. Es un caso de error común: el error que comparten todos, o la inmensa mayoría, de los habitantes de un lugar, del que nadie podía escapar, y que por eso no vicia el acto (error communis facit ius).\n\nEl Código lo aplica expresamente al testigo inhábil: si la causa de inhabilidad no se manifiesta en el aspecto o comportación del testigo, y se ignora generalmente en el lugar donde se otorga el testamento, fundándose la opinión contraria en hechos positivos y públicos, no se invalida el testamento por la inhabilidad real del testigo (art. 1013). Aquí todos en la isla creían hábil a don Mario. La norma agrega un límite: la habilidad putativa solo puede servir a uno de los testigos, y don Mario es el único inhábil.',
   elementos=[
    ('Es un error común: lo comparte la generalidad del lugar y no vicia el acto',
     ['error comun', 'error communis', 'generalidad', 'todo el pueblo', 'facit ius'],
@@ -597,5 +597,5 @@ INFORME['puntos'] = [
  ]
 INFORME['cobertura'] = [(it['objetivo'].replace('Evaluar si el alumno ', '').rstrip('.'), it['sub']) for it in ITEMS]
 INFORME['revisar'] = [('aj-aplic-039', 'Pago de lo no debido (otra materia, explicado en el caso): repetir no es anular.'), ('aj-aplic-045', 'Punto discutido: las tres posturas sobre la sanción del error esencial, con 4 elementos.'), ('aj-aplic-046', 'Punto discutido: la postura de la nulidad relativa y su razón práctica (ratificar).'), ('aj-aplic-050', 'Presunción sobre la materia y prueba en contrario. Mira si el caso deja claro que la materia le era indiferente.'), ('aj-aplic-051', 'Dominio del vendedor como calidad esencial: el manual lo presenta como opinión de una parte de la doctrina.'), ('aj-aplic-054', 'Motivo conocido por cualquier medio y carga de la prueba: palabras clave con riesgo.'), ('aj-aplic-055', 'Colindantes y valor como errores accidentales: es opinión de una parte de la doctrina.'), ('aj-aplic-057', 'Comodato y mandato (otras materias, explicadas en el caso) para clasificar actos intuito personae.'), ('aj-aplic-059', 'Matrimonio (Ley 19.947): mira si el caso de las condenas penales es claro y no roza el dolo.'), ('aj-aplic-063', 'Error común aplicado a un notario suplente: el manual da el ejemplo del funcionario público. Mira si calza.')]
-INFORME['avisos'] = ['<b>Primera tanda por tema completo.</b> Error tiene 120 preguntas nuevas: 30 de cada tipo (4 por tipo en los seis subtemas con 10 o más exámenes y 2 en los tres chicos). Este informe es el de un tipo; los otros tres están en la página índice de la tanda.', '<b>Revisión de 1 de cada 3</b> (decisión del 28 de noviembre): la lista "Qué revisar" tiene 10 de las 30. Con lo que encuentres hago una pasada por las 120.', '<b>Escenarios propios.</b> Al releer cambié diez casos que reusaban los ejemplos del manual con los mismos nombres (la tía Gladys, don Iván, la Maite, el Rorro, la Flo, don Lalo...): la alumna los habría contestado de memoria. Ahora todos los casos son propios.', '<b>Fronteras:</b> ningún caso tiene engaño de la otra parte, amenazas ni desproporción de precio como tema central (son Dolo, Fuerza y Lesión). Cuando aparecen otras materias (pago de lo no debido, transacción, comodato, mandato, testamento, matrimonio) se explican en una frase o se preguntan solo en lo que toca al error.', '<b>Puntos discutidos, presentados como tales:</b> la sanción del error esencial, la relación entre sustancia y calidad esencial, si el error sobre una calidad accidental debe ser compartido y si el error común opera fuera de los casos legales. Ninguna pregunta exige nombres de autores.']
+INFORME['avisos'] = ['<b>Primera tanda por tema completo.</b> Error tiene 120 preguntas nuevas: 30 de cada tipo (4 por tipo en los seis subtemas con 10 o más exámenes y 2 en los tres chicos). Este informe es el de un tipo; los otros tres están en la página índice de la tanda.', '<b>Revisión de 1 de cada 3</b> (decisión del 28 de noviembre): la lista "Qué revisar" tiene 10 de las 30. Con lo que encuentres hago una pasada por las 120.', '<b>Escenarios propios.</b> En la relectura cambié los casos que seguían de cerca un ejemplo del manual (con los mismos nombres o con el mismo planteamiento): la alumna los habría contestado de memoria. Ahora todos los casos son propios.', '<b>Fronteras:</b> ningún caso tiene engaño de la otra parte, amenazas ni desproporción de precio como tema central (son Dolo, Fuerza y Lesión). Cuando aparecen otras materias (pago de lo no debido, transacción, comodato, mandato, testamento, matrimonio) se explican en una frase o se preguntan solo en lo que toca al error.', '<b>Puntos discutidos, presentados como tales:</b> la sanción del error esencial, la relación entre sustancia y calidad esencial, si el error sobre una calidad accidental debe ser compartido y si el error común opera fuera de los casos legales. Ninguna pregunta exige nombres de autores.']
 INFORME['redundancia'] = 'Dentro de este tipo, ninguna pregunta repite el elemento de otra: cada una toca un punto distinto del subtema o el mismo punto desde otro ángulo. Entre tipos sí hay puntos repetidos (por ejemplo, la sanción del error esencial aparece en los cuatro), por la decisión del 28 de noviembre: cada tipo debe poder usarse solo, y la redundancia se controla solo dentro del mismo tipo.'
