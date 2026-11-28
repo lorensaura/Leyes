@@ -704,6 +704,10 @@ un tramo, actualizar también ahí.
   1506 y 1672), art. 1672 en la conjuntiva culpable; 8 Conexiones AJ VI
   (punto 2), Bienes V.3.5.3 (4.2, art. 668), Contractual C.3 (4.3, art.
   1672); 9 material propio.
+- **Respuestas de Laura (2026-11-28):** decisión 1, **opción B**
+  ("voy a tomar tu recomendación... tengo que verlo para poder
+  decidir"): se redacta con B y la confirma al verla en la vista previa.
+  Decisiones 2 a 9: sin respuesta todavía.
 - **Verificado:** arts. 1499 a 1507 (1500, 1502 y 1504 con dos
   incisos), 1526 Nº 6 ("todos de consuno"), 1548, 1569, 1590, 1591,
   1628, 1634, 1672. Errata *in obligationen / in solutionen* (es
