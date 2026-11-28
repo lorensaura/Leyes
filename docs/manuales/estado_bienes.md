@@ -3,8 +3,8 @@
 > Se actualiza **in place** cada vez que Laura diga "guarda el estado
 > [de Bienes]". Al decir "retoma Bienes" (o "empecemos Bienes"), leer
 > este archivo completo primero y resumir en pocas líneas dónde quedó
-> antes de seguir. Última actualización: 2026-11-28 (tramo 15a
-> aprobado; sigue el tramo 15b).
+> antes de seguir. Última actualización: 2026-11-28 (tramo 15b
+> aprobado; sigue el tramo 15c).
 
 ## Resumen para retomar (léelo primero)
 
@@ -111,7 +111,29 @@
   commit"), marcado Hecho en Airtable junto con el 14c sobrante.** Detalle en "Tramo 14b", más abajo.
 - **Tramo 15a (V.5.B.1 a B.4, p. 246-253): terminado y aprobado por
   Laura (2026-11-28, "ok haz el commit").** Detalle en "Siguiente paso
-  exacto". Sigue el 15b.
+  exacto".
+- **Tramo 15b (V.5.B.5 intro, 5.1 y 5.2, p. 253-258): informe
+  aprobado por Laura (2026-11-28, "todo sí, sin material propio") y
+  tramo redactado; aprobado por Laura ("ok, haz el commit"), marcado
+  Hecho en Airtable.** Sigue el 15c (V.5.B.5.3, p. 258-264). Lo hecho: intro con los cinco elementos
+  y PEÑAILILLO (cosa susceptible = supuesto); art. 2498 en `.ley`;
+  excepciones a)-f) con VIAL (BNUP), art. 2492 "ajenas" y enlace a
+  V.1.3.1 en e), breve de Eulogio (playa de Lebu); (iii) en a)-d), con
+  la regla 3ª del 2510 precisada (solo con título de mera tenencia) y
+  enlaces a V.5.A.2.4.2, V.4.D.2.7, V.5.A.5.4.3 y B.6; (iv) No confundir
+  corregido ("generalmente", con RDJ), posturas a) negativa (a.1-a.5,
+  VIAL), b) favorable (b.1-b.5) y c) intermedia (PEÑAILILLO), cuadro,
+  jurisprudencia con citas, caja "La casa de la abuela en Purranque"
+  (Clodomira, Rosamel, Belarmina, Leopoldino), dos preguntas clásicas;
+  5.2 con art. 2499 en `.ley`, mera facultad (Fidelmina y Rudecinda,
+  Tirúa) y mera tolerancia (Doroteo y Sinforosa, Caleta Tumbes),
+  observación del ganado (arts. 822 y 882), No confundir con el precario
+  (art. 2195 inc. 2º), Conexiones; enlace desde el uso inocuo de III.
+  Verificación: cero guiones largos, ids únicos, `href` resuelven,
+  etiquetas balanceadas, párrafo más largo 784, paráfrasis 8 de 182
+  sobre 70% contra Boetsch (títulos y citas atribuidas), 3.160 palabras
+  (antes 1.440; Boetsch 1.750), capturas revisadas, vista previa
+  actualizada. Respaldo `05_Bienes_antes_15b.html` en el tmp del job.
 
 ## Paso 0, obligatorio: leer las lecciones de Acto Jurídico
 
