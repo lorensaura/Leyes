@@ -28,10 +28,10 @@ así que no depende del repo:**
   los 4 tipos) publicada el 2026-11-28**: `publicado` y `Verificado` en
   Airtable, y sincronizada a Supabase (118 filas `acto_juridico` en
   `evaluacion_practica`, comprobado).
-  **Tanda 3, Error (120)** y **tanda 4, Causa, vicios en general,
-  ineficacia en general y ratificación (111)**: cargadas el 2026-11-28,
-  sin publicar, esperando la revisión de Laura (detalle en "Siguiente
-  paso exacto").
+  **Tanda 3, Error (120)**, **tanda 4, Causa, vicios en general,
+  ineficacia en general y ratificación (111)** y **tanda 5, Objeto y
+  objeto ilícito (128)**: cargadas el 2026-11-28, sin publicar,
+  esperando la revisión de Laura (detalle en "Siguiente paso exacto").
 - **Conexiones con otras materias:** 61, en Airtable (tabla Conexiones).
 - **Alternativas y Memorice de definiciones:** pendientes (ver "Por acordar").
 - **Infraestructura nueva (2026-10-09 y 10):** corrección flexible en la
@@ -210,19 +210,19 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Incapacidad absoluta | II.B.3.1 | | 3 | · | · | · | · | · | 4 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Incapacidad relativa | II.B.3.2 | | 2 | · | · | · | · | · | 4 | 1 | · |
 | &nbsp;&nbsp;&nbsp;Incapacidades particulares o especiales | II.B.3.3 | | 1 | · | · | · | · | · | 2 | · | · |
-| **13. Objeto: concepto y requisitos** | II.C.1-3 | **Alta** | **28 (35%)** | **·** | **·** | **·** | **·** | **·** | **12** | **·** | **2** |
-| &nbsp;&nbsp;&nbsp;Concepto de objeto | II.C.1 | | 15 | · | · | · | · | · | 3 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Objeto que recae sobre una cosa: real (existente o futura) | II.C.2.1 | | 5 | · | · | · | · | · | 3 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Cosa comerciable | II.C.2.2 | | 6 | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Cosa determinada o determinable | II.C.2.3 | | 3 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Objeto que recae sobre un hecho: determinado, física y moralmente posible | II.C.3 | | 10 | · | · | · | · | · | 3 | · | · |
-| **14. Objeto ilícito (1462 a 1466)** | II.C.4 | **Alta** | **24 (30%)** | **·** | **·** | **·** | **·** | **·** | **21** | **1** | **6** |
-| &nbsp;&nbsp;&nbsp;Concepto de objeto ilícito y casos en general | II.C.4 | | 14 | · | · | · | · | · | 3 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Actos contrarios al derecho público chileno | II.C.4.1 | | 3 | · | · | · | · | · | 2 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Pactos sobre sucesiones futuras | II.C.4.2 | | 13 | · | · | · | · | · | 3 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Enajenación del art. 1464 (cosas incomerciables, intransferibles, embargadas y litigiosas) | II.C.4.3 | | 11 | · | · | · | · | · | 10 | 1 | 1 |
-| &nbsp;&nbsp;&nbsp;Condonación del dolo futuro | II.C.4.4 | | 1 | · | · | · | · | · | 1 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Juego de azar, libros prohibidos y actos prohibidos por la ley | II.C.4.5-4.7 | | 1 | · | · | · | · | · | 2 | · | 1 |
+| **13. Objeto: concepto y requisitos** | II.C.1-3 | **Alta** | **28 (35%)** | **14** | **14** | **14** | **14** | **·** | **12** | **·** | **2** |
+| &nbsp;&nbsp;&nbsp;Concepto de objeto | II.C.1 | | 15 | 4 | 4 | 4 | 4 | · | 3 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Objeto que recae sobre una cosa: real (existente o futura) | II.C.2.1 | | 5 | 2 | 2 | 2 | 2 | · | 3 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Cosa comerciable | II.C.2.2 | | 6 | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Cosa determinada o determinable | II.C.2.3 | | 3 | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Objeto que recae sobre un hecho: determinado, física y moralmente posible | II.C.3 | | 10 | 4 | 4 | 4 | 4 | · | 3 | · | · |
+| **14. Objeto ilícito (1462 a 1466)** | II.C.4 | **Alta** | **24 (30%)** | **18** | **18** | **18** | **18** | **·** | **21** | **1** | **6** |
+| &nbsp;&nbsp;&nbsp;Concepto de objeto ilícito y casos en general | II.C.4 | | 14 | 4 | 4 | 4 | 4 | · | 3 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Actos contrarios al derecho público chileno | II.C.4.1 | | 3 | 2 | 2 | 2 | 2 | · | 2 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Pactos sobre sucesiones futuras | II.C.4.2 | | 13 | 4 | 4 | 4 | 4 | · | 3 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Enajenación del art. 1464 (cosas incomerciables, intransferibles, embargadas y litigiosas) | II.C.4.3 | | 11 | 4 | 4 | 4 | 4 | · | 10 | 1 | 1 |
+| &nbsp;&nbsp;&nbsp;Condonación del dolo futuro | II.C.4.4 | | 1 | 2 | 2 | 2 | 2 | · | 1 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Juego de azar, libros prohibidos y actos prohibidos por la ley | II.C.4.5-4.7 | | 1 | 2 | 2 | 2 | 2 | · | 2 | · | 1 |
 | **15. Causa** | II.D | **Alta** | **31 (38%)** | **20** | **20** | **20** | **20** | **·** | **17** | **1** | **1** |
 | &nbsp;&nbsp;&nbsp;Generalidades: causa eficiente, final y ocasional | II.D.1-2 | | 10 | 4 | 4 | 4 | 4 | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Doctrinas de la causa (clásica, italiana, móvil, anticausalista) | II.D.3 | | 1 | 2 | 2 | 2 | 2 | · | 3 | · | · |
@@ -300,7 +300,7 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Estados y efectos de la condición (suspensiva y resolutoria) | VI.A.3 | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Plazo: concepto, diferencias con la condición, clases y efectos | VI.B | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Modo | VI.C | | 3 | · | · | · | · | · | 1 | · | · |
-| **Total** | | | | **90** | **91** | **88** | **92** | **12** | **291** | **23** | **47** |
+| **Total** | | | | **122** | **123** | **120** | **124** | **12** | **291** | **23** | **47** |
 <!-- tablero:fin -->
 
 ## Dónde está cada cosa (al 2026-10-10)
@@ -643,9 +643,40 @@ viene). Lo que el manual atribuye a un autor (VIAL: la víctima no elige la
 nulidad absoluta, la presunción de causa, cómo busca el juez el motivo
 real) va como "la doctrina que ha tratado el punto". `aj-aplic-088`
 cambió de una cesión no notificada (dos ejemplos del manual) a una venta
-de cosa ajena. **Siguiente: tanda 5** (Objeto y objeto ilícito, temas 13 y 14).
-Próximos ids: `aj-aplic-091`, `aj-det-092`, `aj-just-089`, `aj-mc-093`.
-4. ~~Error (tema 9)~~ (tanda 3) y ~~Causa~~ (tanda 4) hechos. Sigue el
+de cosa ajena.
+
+**Tanda 5, Objeto (tema 13) y objeto ilícito (tema 14): hecha el
+2026-11-28, esperando la revisión de Laura.** 128 preguntas en la base
+I-III, sin publicar y en Revisar: `aj-aplic-091` a `122`
+(`lote_aplic5.py`), `aj-det-092` a `123` (`lote_det5.py`), `aj-just-089`
+a `120` (`lote_just5.py`) y `aj-mc-093` a `124` (`lote_mc6.py`; la
+numeración de los lotes MC va un número adelante). 32 por tipo: 4 en
+concepto de objeto, objeto que es un hecho, concepto de objeto ilícito,
+sucesiones futuras y art. 1464; 2 en los otros seis subtemas. Índice:
+`DERECHO LIBRE/Informes/Informe_AJ_tanda5_Objeto.html`, con los cuatro
+informes y 11 "Qué revisar" en cada uno (44 en total). Prueba propia en
+los tres tipos escritos (respuesta correcta en palabras propias aprueba,
+equivocada con vocabulario del tema no aprueba; en Detección, el párrafo
+del alumno no obtiene elementos): script temporal, no está en el repo.
+En MC, correcta 8 por letra, la más larga solo en 7 de 32, y las
+palabras absolutas también en opciones correctas. Una MC en negativo
+("¿cuál NO tiene objeto ilícito?", `aj-mc-110`), la primera de AJ:
+preguntarle a Laura si le gusta. Ajustes de una revisión antes de subir:
+quien pide la nulidad absoluta nunca es quien celebró el acto sabiendo el
+vicio (`aj-aplic-105`: un acreedor; `aj-aplic-116`: consulta el
+comprador; aceptación y repudiación en vida del causante preguntadas como
+"qué valor tienen", `aj-aplic-111` y `aj-mc-113`); se sacaron
+calificaciones de los casos (culpa grave, derecho intransferible, decreto
+nulo); se cambió un nombre y un ejemplo del manual (Trinidad, la red de
+pesca); y no se pregunta la devolución de lo pagado por un objeto ilícito
+(art. 1468, efectos de la nulidad). Si se corrige el caso o el enunciado
+de un ítem ya cargado, primero se parcha ese texto en Airtable por su id
+y luego se corre `--actualizar` (así se hizo con `aj-aplic-105`).
+**Siguiente: tanda 6** (Dolo, fuerza y lesión, temas 10, 11 y 23; la
+condonación del dolo como vicio, II.A.6.5, va ahí y no repite el art.
+1465 como objeto ilícito). Próximos ids: `aj-aplic-123`, `aj-det-124`,
+`aj-just-121`, `aj-mc-125`; el lote MC será `lote_mc7.py`.
+4. ~~Error (tema 9)~~ (tanda 3), ~~Causa~~ (tanda 4) y ~~Objeto~~ (tanda 5) hechos. Sigue el
    calendario de tandas de arriba; la sanción de la lesión va con el tema
    Lesión, y los requisitos de la fuerza y del dolo, con sus temas.
 
@@ -885,7 +916,7 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   de siempre: los manda Laura.
 - **Ids:** `aj-aplic-NNN`, `aj-det-NNN`, `aj-just-NNN`, `aj-mc-NNN`,
   `aj-fc-NNN`, `aj-alt-NNN`, `aj-def-NNN`, correlativos. Próximos libres:
-  `aj-aplic-091`, `aj-det-092`, `aj-just-089`, `aj-mc-093`, `aj-fc-292`,
+  `aj-aplic-123`, `aj-det-124`, `aj-just-121`, `aj-mc-125`, `aj-fc-292`,
   `aj-alt-013`, `aj-def-008`.
 - **Todo entra sin publicar** y en Revisar; nunca se marca Verificado sin
   que Laura lo confirme.
