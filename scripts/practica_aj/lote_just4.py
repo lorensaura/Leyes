@@ -289,7 +289,7 @@ ITEMS = [
  dict(sub='T16.4',
   caso='',
   enunciado='¿Por qué el Código exige que la causa sea real pero no obliga a expresarla? ¿Qué consecuencia tiene eso en materia de prueba?',
-  respuesta='Porque la ley presume que todo acto tiene una causa: la formada por los motivos que habitualmente llevan a celebrar ese tipo de acto. En una compraventa, por ejemplo, se presume que el vendedor quería procurarse dinero y el comprador, hacerse de la cosa. La ley presume, además, que ese motivo es lícito.\n\nComo lo normal es que haya causa, quien alega que falta debe probarlo, y lo mismo quien alega que es ilícita.',
+  respuesta='La doctrina lo explica así: la ley presume que todo acto tiene una causa: la formada por los motivos que habitualmente llevan a celebrar ese tipo de acto. En una compraventa, por ejemplo, se presume que el vendedor quería procurarse dinero y el comprador, hacerse de la cosa. La ley presume, además, que ese motivo es lícito.\n\nComo lo normal es que haya causa, quien alega que falta debe probarlo, y lo mismo quien alega que es ilícita.',
   elementos=[
    ('La ley presume que todo acto tiene causa: los motivos que habitualmente llevan a celebrarlo',
     ['presume', 'presuncion', 'motivos habituales', 'se presume', 'lo normal'],
@@ -329,7 +329,7 @@ ITEMS = [
  dict(sub='T16.5',
   caso='',
   enunciado='Si el legislador no exige expresar la causa, ¿por qué, cuando se alega que es ilícita, el juez debe averiguar el motivo concreto de los contratantes? ¿Cómo llega a él?',
-  respuesta='Al legislador no le interesa, en principio, el motivo concreto de cada contratante: le basta el motivo típico que se desprende de la naturaleza del contrato, que siempre es lícito, y por eso no exige expresar la causa. Que el motivo real no coincida con el típico, por lo general, no tiene importancia.\n\nLa cosa cambia cuando se alega ilicitud: solo el motivo real, individual y determinante, puede ser lícito o ilícito, porque el típico siempre es lícito. Para llegar a él no basta lo que diga el contrato, que puede no ser cierto, ni deducirlo de su naturaleza: el juez debe llegar al motivo real con las pruebas rendidas en el juicio, entre ellas las presunciones.',
+  respuesta='Según la doctrina que ha tratado el punto, al legislador no le interesa, en principio, el motivo concreto de cada contratante: le basta el motivo típico que se desprende de la naturaleza del contrato, que siempre es lícito, y por eso no exige expresar la causa. Que el motivo real no coincida con el típico, por lo general, no tiene importancia.\n\nLa cosa cambia cuando se alega ilicitud: solo el motivo real, individual y determinante, puede ser lícito o ilícito, porque el típico siempre es lícito. Para llegar a él no basta lo que diga el contrato, que puede no ser cierto, ni deducirlo de su naturaleza: el juez debe llegar al motivo real con las pruebas rendidas en el juicio, entre ellas las presunciones.',
   elementos=[
    ('En principio basta el motivo típico, que siempre es lícito',
     ['motivo tipico', 'siempre es licito', 'naturaleza del contrato', 'le basta', 'motivo habitual'],
@@ -463,7 +463,7 @@ ITEMS = [
  dict(sub='T16.7',
   caso='',
   enunciado='Si la fuerza o el dolo determinantes son el motivo principal que llevó a la víctima a contratar, ¿por qué la víctima no puede pedir la nulidad absoluta por causa ilícita?',
-  respuesta='Es cierto que, si la fuerza o el dolo son determinantes, son el motivo principal para contratar y, por tanto, también la causa del acto, y una causa contraria al derecho. La pregunta de qué reglas aplicar importa, porque los vicios del consentimiento se sancionan con nulidad relativa y la causa ilícita con nulidad absoluta, y cada una tiene reglas distintas sobre quién puede pedirla y cómo se sanea.\n\nLa respuesta es que la víctima no puede elegir: priman las normas sobre vicios del consentimiento, porque son especiales frente a las de la causa ilícita. Corresponde la nulidad relativa.',
+  respuesta='Es cierto que, si la fuerza o el dolo son determinantes, son el motivo principal para contratar y, por tanto, también la causa del acto, y una causa contraria al derecho. La pregunta de qué reglas aplicar importa, porque los vicios del consentimiento se sancionan con nulidad relativa y la causa ilícita con nulidad absoluta, y cada una tiene reglas distintas sobre quién puede pedirla y cómo se sanea.\n\nLa doctrina que ha tratado el punto responde que la víctima no puede elegir: priman las normas sobre vicios del consentimiento, porque son especiales frente a las de la causa ilícita. Corresponde la nulidad relativa.',
   elementos=[
    ('Las dos nulidades difieren en quién puede pedirlas y cómo se sanean, por eso importa la pregunta',
     ['quien puede pedirla', 'como se sanea', 'reglas distintas', 'titulares', 'saneamiento'],

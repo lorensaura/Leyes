@@ -634,7 +634,16 @@ todas en incorrectas); la sanción del fraude a la ley es discutida en el
 manual (IV.F.5), no darla por nulidad absoluta. Los ítems de ineficacia
 en general citan como respaldo `IV` (la introducción del capítulo), que
 el control lee como todo el capítulo: no llevan artículos y se revisaron
-a mano. **Siguiente: tanda 5** (Objeto y objeto ilícito, temas 13 y 14).
+a mano. **Relectura de fondo (ya cargada):** en los casos de nulidad
+absoluta, quien la pide **no puede ser quien celebró el acto sabiendo o
+debiendo saber el vicio** (art. 1683): que la pida un tercero, el fiscal
+judicial o la parte que no sabía, o que el vicio conste en el documento
+para que el juez la declare de oficio (vale para Objeto ilícito, que
+viene). Lo que el manual atribuye a un autor (VIAL: la víctima no elige la
+nulidad absoluta, la presunción de causa, cómo busca el juez el motivo
+real) va como "la doctrina que ha tratado el punto". `aj-aplic-088`
+cambió de una cesión no notificada (dos ejemplos del manual) a una venta
+de cosa ajena. **Siguiente: tanda 5** (Objeto y objeto ilícito, temas 13 y 14).
 Próximos ids: `aj-aplic-091`, `aj-det-092`, `aj-just-089`, `aj-mc-093`.
 4. ~~Error (tema 9)~~ (tanda 3) y ~~Causa~~ (tanda 4) hechos. Sigue el
    calendario de tandas de arriba; la sanción de la lesión va con el tema

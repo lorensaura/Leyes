@@ -273,7 +273,7 @@ ITEMS = [
  dict(sub='T16.4',
   caso='Un alumno escribe: "Como el art. 1467 exige una causa real, todo contrato debe expresar su causa, y si no lo hace es nulo. Además, quien demanda el cumplimiento de un contrato debe probar que tiene causa."',
   enunciado=ENUN,
-  respuesta='Hay dos errores.\n\nPrimero, el art. 1467 exige que la causa sea real y lícita, pero dice expresamente que no es necesario expresarla. Un contrato que no menciona su causa no es nulo por eso.\n\nSegundo, la carga de la prueba está al revés. La ley presume que todo acto tiene causa (la formada por los motivos que habitualmente llevan a celebrar ese tipo de acto) y que es lícita. Como lo normal es que haya causa, quien alega que falta debe probarlo, y lo mismo quien alega que es ilícita.',
+  respuesta='Hay dos errores.\n\nPrimero, el art. 1467 exige que la causa sea real y lícita, pero dice expresamente que no es necesario expresarla. Un contrato que no menciona su causa no es nulo por eso.\n\nSegundo, la carga de la prueba está al revés. La doctrina explica que la ley presume que todo acto tiene causa (la formada por los motivos que habitualmente llevan a celebrar ese tipo de acto) y que es lícita. Como lo normal es que haya causa, quien alega que falta debe probarlo, y lo mismo quien alega que es ilícita.',
   elementos=[
    ('No es necesario expresar la causa (art. 1467)',
     ['no es necesario expresarla', 'no hay que expresarla', 'no necesita expresarse', 'no exige expresarla', 'no es necesario'],
@@ -328,7 +328,7 @@ ITEMS = [
  dict(sub='T16.5',
   caso='Un alumno escribe: "Para saber si la causa de un contrato es ilícita, el juez debe atenerse a lo que el propio contrato dice sobre por qué se celebró. Si el contrato no dice nada, el juez debe deducir el motivo de la naturaleza del contrato."',
   enunciado=ENUN,
-  respuesta='Hay dos errores.\n\nPrimero, no basta con lo que diga el contrato sobre por qué se celebró, porque esa mención puede no ser cierta, menos todavía si la causa era ilícita.\n\nSegundo, tampoco basta con deducirlo de la naturaleza del contrato: de ella sale el motivo típico, que siempre es lícito. Cuando alguien alega que la causa es ilícita, el juez debe averiguar el motivo individual y determinante que llevó a contratar, porque solo ese motivo real puede ser lícito o ilícito, y debe llegar a él con las pruebas rendidas en el juicio, entre ellas las presunciones.',
+  respuesta='Hay dos errores, según la doctrina que ha tratado el punto.\n\nPrimero, no basta con lo que diga el contrato sobre por qué se celebró, porque esa mención puede no ser cierta, menos todavía si la causa era ilícita.\n\nSegundo, tampoco basta con deducirlo de la naturaleza del contrato: de ella sale el motivo típico, que siempre es lícito. Cuando alguien alega que la causa es ilícita, el juez debe averiguar el motivo individual y determinante que llevó a contratar, porque solo ese motivo real puede ser lícito o ilícito, y debe llegar a él con las pruebas rendidas en el juicio, entre ellas las presunciones.',
   elementos=[
    ('La mención del contrato no basta, porque puede no ser cierta',
     ['puede no ser cierta', 'puede ser falsa', 'no es confiable', 'no basta la mencion', 'puede mentir'],
@@ -364,7 +364,7 @@ ITEMS = [
  dict(sub='T16.5',
   caso='Un alumno escribe: "Cada vez que el motivo real de una parte es distinto del motivo habitual de ese tipo de contrato, el contrato es nulo, porque la causa no coincide con la que el legislador tuvo en vista."',
   enunciado=ENUN,
-  respuesta='El razonamiento es incorrecto. Al legislador no le interesa, en principio, el motivo concreto de cada contratante: le basta el motivo típico que se desprende de la naturaleza del contrato, que siempre es lícito. Que el motivo real no coincida con el típico, por lo general, no tiene importancia.\n\nEl motivo real solo pasa a importar cuando alguien alega que la causa es ilícita: entonces el juez debe averiguarlo para decidir si es contrario a la ley, a las buenas costumbres o al orden público. Si es lícito, el contrato vale.',
+  respuesta='El razonamiento es incorrecto. Según la doctrina, al legislador no le interesa, en principio, el motivo concreto de cada contratante: le basta el motivo típico que se desprende de la naturaleza del contrato, que siempre es lícito. Que el motivo real no coincida con el típico, por lo general, no tiene importancia.\n\nEl motivo real solo pasa a importar cuando alguien alega que la causa es ilícita: entonces el juez debe averiguarlo para decidir si es contrario a la ley, a las buenas costumbres o al orden público. Si es lícito, el contrato vale.',
   elementos=[
    ('Que el motivo real no coincida con el típico, por lo general, no tiene importancia',
     ['no tiene importancia', 'irrelevante', 'no importa', 'da lo mismo', 'no afecta'],
@@ -438,7 +438,7 @@ ITEMS = [
  dict(sub='T16.7',
   caso='Un alumno escribe: "Cuando la fuerza fue lo que llevó a la víctima a contratar, esa fuerza es también la causa del contrato. Por eso la víctima puede elegir: pedir la nulidad relativa por el vicio o la nulidad absoluta por causa ilícita, según cuál le convenga más."',
   enunciado=ENUN,
-  respuesta='La primera parte es correcta: si la fuerza o el dolo son determinantes, son el motivo principal para contratar y, por tanto, también la causa del acto, y una causa contraria al derecho.\n\nEl error está en la conclusión: la víctima no puede elegir. Priman las normas sobre vicios del consentimiento, porque son especiales frente a las de la causa ilícita. La sanción es la nulidad relativa. La pregunta importa porque cada nulidad tiene reglas distintas sobre quién puede pedirla y cómo se sanea.',
+  respuesta='La primera parte es correcta: si la fuerza o el dolo son determinantes, son el motivo principal para contratar y, por tanto, también la causa del acto, y una causa contraria al derecho.\n\nEl error está en la conclusión: la doctrina que ha tratado el punto responde que la víctima no puede elegir. Priman las normas sobre vicios del consentimiento, porque son especiales frente a las de la causa ilícita. La sanción es la nulidad relativa. La pregunta importa porque cada nulidad tiene reglas distintas sobre quién puede pedirla y cómo se sanea.',
   elementos=[
    ('La víctima no puede elegir',
     ['no puede elegir', 'no hay opcion', 'no es optativo', 'no elige', 'sin eleccion'],
