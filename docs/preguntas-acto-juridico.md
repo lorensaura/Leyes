@@ -10,9 +10,10 @@
 
 ## Estado por capítulo
 
-**Dónde quedó (al 2026-11-29). Lo último (revisión de Laura y pasada por
-toda Nulidad) está commiteado en la rama `worktree-aj-ejemplos-error`,
-por fusionar a `main` con GitHub Desktop. El contenido vive en Airtable,
+**Dónde quedó (al 2026-11-29). Lo último (tandas 6, 7 y 8, todas esperando
+la revisión de Laura) está commiteado en la rama `worktree-aj-ejemplos-error`,
+por fusionar a `main` con GitHub Desktop. Sigue la tanda 9 (voluntad,
+formación del consentimiento, capacidad y formalidades). El contenido vive en Airtable,
 así que no depende del repo:**
 - **Flashcards:** 291, revisadas contra el manual y **publicadas** (2026-10-09).
 - **Evaluación:** en curso, tema por tema (orden de relevancia) y tipo por
@@ -461,6 +462,12 @@ Por acordar con Laura:
    se generan** antes de seguir.
 4. Qué definiciones entran a Memorice (38 en el manual, 7 en el piloto).
    Memorice vive solo en Supabase.
+5. **Negaciones en la corrección de la app (encontrado en la tanda 8,
+   2026-11-29):** una respuesta que dice lo contrario con las mismas palabras
+   ("es traslaticia, no declarativa") aprobó en 12 de 15 pruebas, porque
+   `keywordPresente()` en `app/alternativas.html` no distingue "es" de "no
+   es". Afecta a todas las tandas; no se arregla con palabras clave. Decidir
+   con Laura si se le enseña a la app a detectar negaciones. No se ha tocado.
 
 ## Lotes de Flashcards (método acordado el 2026-10-07)
 
