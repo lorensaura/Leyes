@@ -697,7 +697,8 @@ párrafo del alumno no obtiene elementos): script temporal, no está en el
 repo. Salieron palabras clave que aprobaban negaciones ("presume el dolo"
 ante "la ley nunca lo presume") y palabras sueltas ("testamento",
 "herencia"), y se cambiaron. En MC, correcta 8/8/7/8 por letra, la más
-larga en 9 de 31, "siempre" y "nunca" también en correctas; ninguna en
+larga en 10 de 31, la semi correcta también rotada de letra (la A tiene la
+conclusión correcta en 16 de 31), "siempre" y "nunca" también en correctas; ninguna en
 negativo hasta que Laura opine de `aj-mc-110`. Decisiones: casos con
 hechos (no "doloso", "grave", "lesión enorme"); la sanción de la fuerza
 física, la simple mentira, la fuerza injusta de la doctrina moderna y la
@@ -961,7 +962,10 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   difiere, una de ellas se cambia por la conclusión correcta con una razón
   equivocada (2026-11-27, `lote_mc1.py`). Y por su forma: ninguna
   fórmula (como "…, pero solo si…") puede aparecer solo en opciones
-  incorrectas (2026-11-28).
+  incorrectas (2026-11-28). Y la semi correcta (misma conclusión que la
+  correcta) también cambia de letra: si siempre queda junto a la correcta,
+  esa letra delata la conclusión (tanda 6, `lote_mc7.py` rota las opciones
+  no correctas antes de `POSICION`; 2026-11-29).
 - Cero guiones largos y cero comillas angulares en cualquier campo.
 - **Figuras de otras materias en los casos (Laura, 2026-11-26):** la
   Práctica de AJ también la usa quien cursa AJ por primera vez, que aún

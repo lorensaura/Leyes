@@ -369,7 +369,7 @@ ITEMS = [
   caso='Elena vendió su local en mayo de 2018 bajo amenazas del comprador, que continuaron hasta que él se fue del país en mayo de 2023. Elena consulta en marzo de 2025.',
   enunciado='¿Puede todavía pedir la rescisión?',
   opciones=[
-   ('Sí: en la fuerza, los cuatro años siempre corren desde que cesó.',
+   ('Sí: en la fuerza, los cuatro años corren desde que cesó, no desde la venta.',
     'CORRECTO. La acción rescisoria por fuerza prescribe en cuatro años contados desde el día en que la fuerza hubiere cesado (art. 1691 inc. 2°). Elena tiene plazo hasta mayo de 2027.'),
    ('Sí: la acción por fuerza no prescribe mientras viva la víctima.',
     SEMI + 'la acción sí prescribe, en cuatro años; lo especial es que se cuentan desde que cesó la fuerza.'),
@@ -558,6 +558,18 @@ ITEMS = [
   respaldo=['IV.C.3']),
 ]
 
+# Las tres opciones no correctas se redactaron en el orden [semi correcta, incorrecta, incorrecta]:
+# se rotan según el número del ítem, para que la semi correcta (que comparte la conclusión de la
+# correcta) no quede siempre junto a ella en la misma letra.
+for _n, _it in enumerate(ITEMS):
+    _i = 'ABCD'.index(_it['correcta'])
+    _ops = list(_it['opciones'])
+    _ok = _ops.pop(_i)
+    _k = (_n * 2) % 3
+    _ops = _ops[_k:] + _ops[:_k]
+    _ops.insert(_i, _ok)
+    _it['opciones'] = _ops
+
 POSICION = 'CADBBDACDACBDBACABDCADBCBDACBDA'
 assert len(POSICION) == len(ITEMS)
 for _it, _destino in zip(ITEMS, POSICION):
@@ -588,5 +600,5 @@ INFORME['cobertura'] = [(it['objetivo'].replace('Evaluar si el alumno ', '').rst
 
 # Datos del informe (agregados al armar la tanda 6)
 INFORME['revisar'] = [('aj-mc-125', 'Punto discutido: la simple mentira. La correcta dice "en principio no".'), ('aj-mc-132', '"Aparezca claramente": el juez no tiene claro que el engaño fuera determinante.'), ('aj-mc-136', 'Quien solo se aprovechó del dolo responde hasta el provecho ($12.000.000 frente a $30.000.000).'), ('aj-mc-137', 'Quien cometió el dolo no puede pedir la rescisión. La "semi correcta" dice que solo puede pedirla el comprador.'), ('aj-mc-139', 'Sanción de la fuerza física: la correcta es "es discutido".'), ('aj-mc-141', 'Amenaza a una amiga que la ley no nombra: puede haber fuerza, pero sin presunción.'), ('aj-mc-143', 'Matrimonio y circunstancia externa: el caso es una pregunta de examen, sin hechos.'), ('aj-mc-145', 'Plazo de la fuerza cuando las amenazas siguieron cinco años.'), ('aj-mc-151', 'Posición minoritaria sobre la lesión, sin nombrar al autor.'), ('aj-mc-153', 'Mutuo: el distractor "se reduce al 30%" confunde el límite con el interés al que se reduce.'), ('aj-mc-154', 'Art. 1890: la semi correcta pone la facultad antes de la sentencia.')]
-INFORME['avisos'] = ['<b>Tanda 6, tres temas:</b> Dolo (tema 10), Fuerza (tema 11) y Lesión (tema 23). 124 preguntas nuevas entre los cuatro tipos, 31 por tipo. Este informe es el de un tipo; los otros tres están en la página índice de la tanda.', '<b>Cantidad:</b> 4 en el único subtema con 10 o más exámenes (cuándo el dolo vicia el consentimiento) y 2 en el resto. La condonación del dolo lleva 1 por tipo: el art. 1465 ya se preguntó en los cuatro tipos de la tanda 5 (objeto ilícito), y aquí solo cabe el ángulo del vicio (el perdón exige que la víctima ya conozca el engaño).', '<b>Revisión de 1 de cada 3:</b> la lista "Qué revisar" tiene 11 de las 31. Con lo que encuentres hago una pasada por las 124.', '<b>Posición de la correcta:</b> 8 en A, 8 en B, 7 en C y 8 en D. En cada pregunta una opción llega a la conclusión correcta por una razón equivocada (las "semi correctas").', '<b>Pistas de forma controladas:</b> la correcta es la opción más larga en 9 de 31 (por azar serían 8), y "siempre", "nunca", "solo", "todo" y "cualquier" aparecen también en opciones correctas.', '<b>Ninguna pregunta en negativo:</b> espero tu opinión sobre <code>aj-mc-110</code> (tanda 5) antes de usar ese formato otra vez.']
+INFORME['avisos'] = ['<b>Tanda 6, tres temas:</b> Dolo (tema 10), Fuerza (tema 11) y Lesión (tema 23). 124 preguntas nuevas entre los cuatro tipos, 31 por tipo. Este informe es el de un tipo; los otros tres están en la página índice de la tanda.', '<b>Cantidad:</b> 4 en el único subtema con 10 o más exámenes (cuándo el dolo vicia el consentimiento) y 2 en el resto. La condonación del dolo lleva 1 por tipo: el art. 1465 ya se preguntó en los cuatro tipos de la tanda 5 (objeto ilícito), y aquí solo cabe el ángulo del vicio (el perdón exige que la víctima ya conozca el engaño).', '<b>Revisión de 1 de cada 3:</b> la lista "Qué revisar" tiene 11 de las 31. Con lo que encuentres hago una pasada por las 124.', '<b>Posición de la correcta:</b> 8 en A, 8 en B, 7 en C y 8 en D. En cada pregunta una opción llega a la conclusión correcta por una razón equivocada (las "semi correctas"), y su letra también varía (8 en A, 7 en B, 10 en C y 6 en D): la opción A tiene la conclusión correcta en 16 de 31, no en todas.', '<b>Pistas de forma controladas:</b> la correcta es la opción más larga en 10 de 31 (por azar serían 8), y "siempre", "nunca", "solo", "todo" y "cualquier" aparecen también en opciones correctas.', '<b>Ninguna pregunta en negativo:</b> espero tu opinión sobre <code>aj-mc-110</code> (tanda 5) antes de usar ese formato otra vez.']
 INFORME['redundancia'] = 'Dentro de este tipo, ninguna pregunta repite el punto de otra, ni los de Nulidad o la tanda 5 (el perdón expreso del dolo ya cometido se preguntó en la tanda 5; aquí se pregunta la cláusula firmada sin conocer el engaño). Entre tipos sí hay puntos repetidos, por la decisión del 28 de noviembre.'
