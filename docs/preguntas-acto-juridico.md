@@ -34,6 +34,9 @@ así que no depende del repo:**
   esperando la revisión de Laura (detalle en "Siguiente paso exacto").
   **Tanda 6, Dolo, fuerza y lesión (124)**: cargada el 2026-11-29, sin
   publicar, esperando la revisión de Laura.
+  **Tanda 7, Cap. I sin clasificaciones y modalidades (114 nuevas + 6 del
+  borrador reescritas)**: cargada el 2026-11-29, sin publicar, esperando la
+  revisión de Laura.
 - **Conexiones con otras materias:** 61, en Airtable (tabla Conexiones).
 - **Alternativas y Memorice de definiciones:** pendientes (ver "Por acordar").
 - **Infraestructura nueva (2026-10-09 y 10):** corrección flexible en la
@@ -43,7 +46,7 @@ así que no depende del repo:**
 
 | Capítulo del manual | Estado |
 |---|---|
-| I. Teoría general del acto jurídico | **Flashcards: todos los subtemas cubiertos** (lote 2). Evaluación y Alternativas: lote 1 en borrador |
+| I. Teoría general del acto jurídico | **Flashcards: todos los subtemas cubiertos** (lote 2). **Evaluación: temas 1 a 4 cargados en la tanda 7** (sin publicar); clasificaciones (tema 5) en la tanda 8. Alternativas: lote 1 en borrador |
 | II. Requisitos (A voluntad, B capacidad, C objeto, D causa, E formalidades) | **Capítulo completo (temas 6 a 16): Flashcards de todos los subtemas cubiertas** (lotes 2 a 5) |
 | III. Efectos | **Flashcards de todos los subtemas cubiertas** (lote 5) |
 | IV. Ineficacia (A inexistencia, B nulidad, C lesión, D simulación, E inoponibilidad, F fraude a la ley, G otras) | **Capítulo completo (temas 18 a 27): Flashcards de todos los subtemas cubiertas** (lotes 6 a 9). **Evaluación: Nulidad (tema 20) · Aplicación completa, 30 aprobadas** (tandas 1 y 2), **Detección de error completa, 30 aprobadas** (tandas 1 y 2) **Justificación completa, 27 aprobadas** (tandas 1 y 2) y **Discriminación MC completa, 31**; **las 118 publicadas el 2026-11-28**; todo sin publicar |
@@ -141,22 +144,22 @@ la cuenta.
 
 | Tema / subtema | Sección | Relevancia | Exámenes (de 81) | Aplicación | Detección de error | Justificación | Discr. MC | Alternativas | Flashcards | Recuadros No confundir (ya incluidos en Flashcards) | Memorice |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **1. Concepto de acto jurídico; hechos jurídicos** | I.1-4 | **Baja** | **3 (4%)** | **·** | **1** | **1** | **·** | **3** | **7** | **1** | **1** |
-| &nbsp;&nbsp;&nbsp;La teoría del acto jurídico en el Código Civil | I.1-2 | | · | · | · | · | · | 1 | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Hechos jurídicos: concepto y clasificación | I.3 | | · | · | · | 1 | · | 1 | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Acto jurídico y negocio jurídico | I.3 (No confundir) | | · | · | 1 | · | · | · | 1 | 1 | · |
-| &nbsp;&nbsp;&nbsp;Concepto de acto jurídico y sus elementos | I.4 | | 2 | · | · | · | · | 1 | 4 | · | 1 |
-| **2. Autonomía de la voluntad y sus límites** | I.5 | **Media** | **9 (11%)** | **·** | **·** | **·** | **·** | **3** | **4** | **·** | **·** |
-| &nbsp;&nbsp;&nbsp;Concepto y fundamento de la autonomía de la voluntad | I.5.1 | | 2 | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Consecuencias de la autonomía de la voluntad | I.5.2 | | · | · | · | · | · | 1 | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Límites: orden público y buenas costumbres | I.5.3 | | 9 | · | · | · | · | 2 | 2 | · | · |
-| **3. Elementos esenciales, de la naturaleza y accidentales** | I.6 | **Media** | **10 (12%)** | **2** | **·** | **·** | **·** | **1** | **4** | **·** | **1** |
-| &nbsp;&nbsp;&nbsp;Elementos esenciales (generales y especiales) | I.6.1 | | 4 | 1 | · | · | · | · | 2 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Elementos de la naturaleza | I.6.2 | | 3 | 1 | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Elementos accidentales | I.6.3 | | 2 | · | · | · | · | 1 | 1 | · | · |
-| **4. Requisitos de existencia y de validez** | I.7 | **Alta** | **21 (26%)** | **·** | **1** | **1** | **·** | **·** | **4** | **·** | **1** |
-| &nbsp;&nbsp;&nbsp;Doctrina de los requisitos de existencia y de validez | I.7.1 | | 14 | · | 1 | · | · | · | 2 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Doctrina de los requisitos de eficacia | I.7.2 | | · | · | · | 1 | · | · | 2 | · | · |
+| **1. Concepto de acto jurídico; hechos jurídicos** | I.1-4 | **Baja** | **3 (4%)** | **5** | **5** | **5** | **5** | **3** | **7** | **1** | **1** |
+| &nbsp;&nbsp;&nbsp;La teoría del acto jurídico en el Código Civil | I.1-2 | | · | 1 | 1 | 1 | 1 | 1 | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Hechos jurídicos: concepto y clasificación | I.3 | | · | 1 | 1 | 1 | 1 | 1 | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Acto jurídico y negocio jurídico | I.3 (No confundir) | | · | 1 | 1 | 1 | 1 | · | 1 | 1 | · |
+| &nbsp;&nbsp;&nbsp;Concepto de acto jurídico y sus elementos | I.4 | | 2 | 2 | 2 | 2 | 2 | 1 | 4 | · | 1 |
+| **2. Autonomía de la voluntad y sus límites** | I.5 | **Media** | **9 (11%)** | **6** | **6** | **6** | **6** | **3** | **4** | **·** | **·** |
+| &nbsp;&nbsp;&nbsp;Concepto y fundamento de la autonomía de la voluntad | I.5.1 | | 2 | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Consecuencias de la autonomía de la voluntad | I.5.2 | | · | 2 | 2 | 2 | 2 | 1 | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Límites: orden público y buenas costumbres | I.5.3 | | 9 | 2 | 2 | 2 | 2 | 2 | 2 | · | · |
+| **3. Elementos esenciales, de la naturaleza y accidentales** | I.6 | **Media** | **10 (12%)** | **6** | **6** | **6** | **6** | **1** | **4** | **·** | **1** |
+| &nbsp;&nbsp;&nbsp;Elementos esenciales (generales y especiales) | I.6.1 | | 4 | 2 | 2 | 2 | 2 | · | 2 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Elementos de la naturaleza | I.6.2 | | 3 | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Elementos accidentales | I.6.3 | | 2 | 2 | 2 | 2 | 2 | 1 | 1 | · | · |
+| **4. Requisitos de existencia y de validez** | I.7 | **Alta** | **21 (26%)** | **5** | **5** | **5** | **5** | **·** | **4** | **·** | **1** |
+| &nbsp;&nbsp;&nbsp;Doctrina de los requisitos de existencia y de validez | I.7.1 | | 14 | 4 | 4 | 4 | 4 | · | 2 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Doctrina de los requisitos de eficacia | I.7.2 | | · | 1 | 1 | 1 | 1 | · | 2 | · | · |
 | **5. Clasificaciones de los actos jurídicos** | I.8 | **Media** | **9 (11%)** | **1** | **1** | **1** | **3** | **5** | **16** | **1** | **·** |
 | &nbsp;&nbsp;&nbsp;Unilaterales, bilaterales y plurilaterales (y convención/contrato) | I.8.1 | | 2 | · | 1 | 1 | 1 | 2 | 4 | 1 | · |
 | &nbsp;&nbsp;&nbsp;Patrimoniales y de familia | I.8.2 | | · | · | · | · | · | · | 1 | · | · |
@@ -297,12 +300,12 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Requisitos y efectos de la representación (contemplatio domini, poder) | V.6-7 | | 1 | · | · | · | · | · | 1 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Actos sin poder o con extralimitación y su ratificación | V.8-9 | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Estipulación para otro y promesa de hecho ajeno | V.10 | | · | · | · | · | · | · | 1 | · | · |
-| **29. Modalidades: condición, plazo y modo** | VI | **Baja** | **6 (7%)** | **·** | **·** | **·** | **·** | **·** | **5** | **·** | **·** |
-| &nbsp;&nbsp;&nbsp;Condición: concepto y clasificaciones | VI.A.1-2 | | 3 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Estados y efectos de la condición (suspensiva y resolutoria) | VI.A.3 | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Plazo: concepto, diferencias con la condición, clases y efectos | VI.B | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Modo | VI.C | | 3 | · | · | · | · | · | 1 | · | · |
-| **Total** | | | | **153** | **154** | **151** | **155** | **12** | **291** | **23** | **47** |
+| **29. Modalidades: condición, plazo y modo** | VI | **Baja** | **6 (7%)** | **8** | **8** | **8** | **8** | **·** | **5** | **·** | **·** |
+| &nbsp;&nbsp;&nbsp;Condición: concepto y clasificaciones | VI.A.1-2 | | 3 | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Estados y efectos de la condición (suspensiva y resolutoria) | VI.A.3 | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Plazo: concepto, diferencias con la condición, clases y efectos | VI.B | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Modo | VI.C | | 3 | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| **Total** | | | | **181** | **182** | **179** | **185** | **12** | **291** | **23** | **47** |
 <!-- tablero:fin -->
 
 ## Dónde está cada cosa (al 2026-10-10)
@@ -438,9 +441,15 @@ Por acordar con Laura:
 1. ~~Cómo trabajar Evaluación y cuántas preguntas~~ **decidido** (2026-10-09
    y 10, ver "Siguiente paso exacto").
 2. Qué hacer con el borrador del Cap. I (12 de Evaluación, 12
-   Alternativas y 7 definiciones, del 2026-10-07): revisarlo y ajustarlo o
-   descartarlo. Lo natural es revisarlo cuando la Evaluación llegue a los
-   temas del Cap. I, contra el prompt actual (corrección flexible).
+   Alternativas y 7 definiciones, del 2026-10-07). **Evaluación, en
+   curso:** las 6 que caen en los temas 1 a 4 (`aj-aplic-001` y `003`,
+   `aj-det-001` y `003`, `aj-just-001` y `002`) se reescribieron con los
+   criterios actuales en la tanda 7 (2026-11-29, `lote_<tipo>7p.py`,
+   conservan su id, informe de antes y después
+   `Informe_AJ_tanda7_borrador_reescrito.html`) y cuentan en la cantidad.
+   **Las otras 6 son de clasificaciones** (`aj-aplic-002`, `aj-det-002`,
+   `aj-just-003`, `aj-mc-001` a `003`): revisarlas igual en la tanda 8.
+   Alternativas y definiciones siguen pendientes (puntos 3 y 4).
 3. **Alternativas:** viven solo en Supabase (SQL que corre Laura,
    decisión del 2026-07-27). Laura pidió, cuando lleguemos, **revisar cómo
    se generan** antes de seguir.
@@ -699,19 +708,65 @@ ante "la ley nunca lo presume") y palabras sueltas ("testamento",
 "herencia"), y se cambiaron. En MC, correcta 8/8/7/8 por letra, la más
 larga en 10 de 31, la semi correcta también rotada de letra (la A tiene la
 conclusión correcta en 16 de 31), "siempre" y "nunca" también en correctas; ninguna en
-negativo hasta que Laura opine de `aj-mc-110`. Decisiones: casos con
+negativo (Laura aprobó el formato después, el 2026-11-29: ver Reglas). Decisiones: casos con
 hechos (no "doloso", "grave", "lesión enorme"); la sanción de la fuerza
 física, la simple mentira, la fuerza injusta de la doctrina moderna y la
 persona querida que el art. 1456 no nombra van como discutidos; el art.
 1890 se pregunta sin cifras (el manual lo resume); lo que Nulidad dejó
 para aquí (requisitos de fuerza y dolo, sanción de la lesión) quedó
 cubierto, sin repetir lo que Nulidad ya preguntó en cada tipo.
-**Siguiente: tanda 7** (Cap. I y modalidades, según el calendario de
-arriba). Próximos ids: `aj-aplic-154`, `aj-det-155`, `aj-just-152`,
-`aj-mc-156`; el lote MC será `lote_mc8.py`.
-4. ~~Error (tema 9)~~ (tanda 3), ~~Causa~~ (tanda 4), ~~Objeto~~ (tanda 5) y
-   ~~Dolo, fuerza y lesión~~ (tanda 6) hechos. Sigue el calendario de
-   tandas de arriba.
+
+**Tanda 7, Cap. I sin las clasificaciones (temas 1 a 4) y Modalidades
+(tema 29): hecha el 2026-11-29, esperando la revisión de Laura.** 114
+preguntas nuevas, sin publicar y en Revisar (temas 1 a 4 en la base I-III;
+modalidades en la IV-VI): `aj-aplic-154` a `181` (`lote_aplic7.py`),
+`aj-det-155` a `182` (`lote_det7.py`), `aj-just-152` a `179`
+(`lote_just7.py`) y `aj-mc-156` a `185` (`lote_mc8.py`). Más las 6 del
+borrador del 2026-10-07 que caen en estos temas, reescritas con su mismo id
+(`lote_aplic7p.py`, `lote_det7p.py`, `lote_just7p.py`; el texto anterior
+quedó en `generado/previas_tanda7_antes.json`). 30 por tipo contando el
+borrador: 4 en requisitos de existencia y de validez (único subtema con
+10+ exámenes), 2 en el resto y 1 en los cuatro subtemas muy chicos (la
+teoría en el Código, hechos jurídicos, acto y negocio jurídico, doctrina de
+los requisitos de eficacia). La introducción del Cap. VI (características
+de las modalidades, actos que no las admiten) no tiene subtema propio y va
+en "Condición: concepto y clasificaciones". Las clasificaciones (tema 5)
+van en la tanda 8, como dice el calendario. Índice:
+`DERECHO LIBRE/Informes/Informe_AJ_tanda7_Cap1_modalidades.html`, con los
+cuatro informes (10 "Qué revisar" en cada uno, 40 en total) y el de antes y
+después del borrador. Prueba propia en una muestra de 22 de los tres tipos
+escritos (correctas en palabras propias aprueban, equivocadas con el
+vocabulario del tema no; dos elementos de Justificación se endurecieron
+porque una enumeración en el grupo equivocado sacaba 2 de 3). En MC:
+correcta 8/7/7/8 por letra, semi correcta 7/8/8/7 (cada letra con la
+conclusión correcta en 15 de 30), la más larga en 8 de 30, absolutas
+también en correctas, y **tres en negativo** (`aj-mc-157`, `173`, `179`).
+Decisiones: los casos no usan ni los ejemplos ni los **nombres** de las
+personas de los ejemplos del manual. Una revisión después de cargar
+encontró nombres (Gonzalo, Rocío, Cristóbal, Constanza, Diego) y, peor,
+**ejemplos del manual con otros nombres** (testimonio comprado del Maxi,
+la donación de Gonzalo y la Antonia, los tres modos de VI.C.3, la tía que
+muere antes de cierta edad): se rehicieron y se parcharon en Airtable.
+**Control nuevo:** comparar los hechos del caso con los ejemplos de la
+sección (no solo los nombres); un script temporal busca además frases de 4
+palabras compartidas con el manual. También se cambió `aj-mc-157` (la
+caminata se descartaba sin saber derecho) por "¿cuál NO es un acto
+jurídico?" con cuatro conductas con efectos jurídicos, se quitaron unas
+comillas que delataban la cláusula en `aj-mc-179`, y la vaca muerta de
+`aj-mc-173` pasó a un auto quemado (Nulidad ya tiene un caballo muerto en
+MC, `aj-mc-022`); la condición suspensiva
+meramente potestativa del deudor va como "nula, según la jurisprudencia"
+sin citar el art. 1478, que el manual no trae; el art. 1802 como elemento
+accidental que afecta la existencia; no se preguntan los argumentos sobre
+la inexistencia (tema 20) ni los efectos de la condición resolutoria tácita
+(tema 27).
+**Siguiente: tanda 8** (clasificaciones y fraude a la ley, según el
+calendario de arriba), revisando además las 6 preguntas del borrador que son
+de clasificaciones. Próximos ids: `aj-aplic-182`, `aj-det-183`,
+`aj-just-180`, `aj-mc-186`; el lote MC será `lote_mc9.py`.
+4. ~~Error (tema 9)~~ (tanda 3), ~~Causa~~ (tanda 4), ~~Objeto~~ (tanda 5),
+   ~~Dolo, fuerza y lesión~~ (tanda 6) y ~~Cap. I y modalidades~~ (tanda 7)
+   hechos. Sigue el calendario de tandas de arriba.
 
 **Pendiente técnico resuelto:** el 2026-11-27 `tablero_cobertura_aj.py`
 falló porque el dominio de Supabase no resolvía; el 2026-11-28 volvió a
@@ -949,7 +1004,7 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   de siempre: los manda Laura.
 - **Ids:** `aj-aplic-NNN`, `aj-det-NNN`, `aj-just-NNN`, `aj-mc-NNN`,
   `aj-fc-NNN`, `aj-alt-NNN`, `aj-def-NNN`, correlativos. Próximos libres:
-  `aj-aplic-154`, `aj-det-155`, `aj-just-152`, `aj-mc-156`, `aj-fc-292`,
+  `aj-aplic-182`, `aj-det-183`, `aj-just-180`, `aj-mc-186`, `aj-fc-292`,
   `aj-alt-013`, `aj-def-008`.
 - **Todo entra sin publicar** y en Revisar; nunca se marca Verificado sin
   que Laura lo confirme.
@@ -998,6 +1053,17 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   punto o su escenario ya esté en otro tipo. La redundancia se controla
   solo dentro del mismo tipo. El tope de cada tipo lo fija la regla de
   cantidad, no lo que ya cubren los demás.
+- **Preguntas en negativo en Discriminación MC (Laura, 2026-11-29):** le
+  gusta el formato ("¿cuál NO tiene objeto ilícito?", `aj-mc-110`) y pidió
+  más desde la tanda 7, unas pocas por tanda. Pero la primera versión de la
+  110 era obvia: hechos como "embargada sin consentimiento" o un "tribunal"
+  entre comillas que ninguna ley reconoce se descartan sin saber derecho.
+  **Regla:** todos los hechos del caso deben parecer actos corrientes y
+  razonables (un precio, un pariente, una firma de conformidad); lo que los
+  hace ilícitos o válidos tiene que saberlo la alumna, no leerse en la
+  redacción. La 110 se rehízo así el 2026-11-29 (Inés, Pedro con la
+  conformidad de la abuela, Gabriel y la ruleta, Rosa y el derecho de
+  habitación) y se actualizó en Airtable.
 - **Opciones "semi correctas" (Laura, 2026-11-28):** le gustan mucho las
   opciones que llegan a la conclusión correcta por un camino equivocado
   (`aj-mc-020`); seguir usándolas en Discriminación MC y Alternativas.
