@@ -323,6 +323,8 @@ un tramo, actualizar también ahí.
 | 27a | 229-231 | IV.I.7.1 Acción prescriptible | Orrego X.3 a (p. 51-52) |  |
 | 27b | 231-234 | IV.I.7.2 Inactividad: interrupción natural y civil | Orrego X.3 c.1-c.2 (p. 59-63) |  |
 | 27c | 234-238 | IV.I.7.2 Efectos de la interrupción; suspensión | Orrego X.3 c.3-d (p. 63-68) |  |
+
+**Para 27b-27c (anotado 2026-11-29 desde Bienes 16a):** usar la discusión presentación/notificación de la demanda ya escrita en Bienes V.5.B.5.4 (iii) b) (Pleno CS 16-05-2024 rol 75.995-2021, 9 a 6 por la notificación; Pachon rol 175.332-2023; informes UDP 2022 y 2024-2025, casi todos de prescripción extintiva). Links en la tarea REVISAR de Airtable.
 | 28a | 238-242 | IV.I.7.3 Tiempo de prescripción (1) | Orrego X.3 e.1-e.3 (p. 68-71) |  |
 | 28b | 242-247 | IV.I.7.3 Tiempo de prescripción (2): prescripciones especiales | Orrego X.3 e.4 (p. 71-74) |  |
 | 28c | 247-250 | IV.I.8-9 Cláusulas; prescripción y caducidad | Orrego X.4 (p. 74-76); Clasificación de la prescripción extintiva |  |

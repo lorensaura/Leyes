@@ -2489,9 +2489,39 @@ debate completo del art. 2505 (ver "Tramo 13c").
    (ver el punto "Formato nuevo en todo el manual" del resumen y
    `formato.md`, "Regla por profundidad" y listados con (i)).
 2. **Sigue el tramo 16a: V.5.B.5.4 Interrupción y V.5.B.5.5 Suspensión
-   (p. 264-273 de Boetsch).** Hacer primero el informe en
-   `Informes/Informe_Bienes_tramo16a.html` y esperar la aprobación de
-   Laura antes de tocar el manual. Ajustar el corte por contenido
+   (p. 264-273 de Boetsch, corte confirmado: 6 empieza en la p. 274).**
+   **Informe** en `Informes/Informe_Bienes_tramo16a.html`, aprobado
+   por Laura (2026-11-29) con estas decisiones: dejar el fallo de 2016
+   y agregar los fundamentos (el POR QUÉ) de ambas tesis copiados de
+   fallos recientes; sin Pregunta clásica (la reemplaza el cuadro de
+   diferencias); jurisprudencia del 2502 Nº 1 y lectura de los fallos
+   de la notificación quedaron como **REVISAR en Airtable** (campo
+   nuevo "Marca", opción REVISAR en rojo, tabla Tareas; sin horas ni
+   fecha para no tocar "¿Voy a tiempo?"). **Tramo redactado
+   (2026-11-29), esperando revisión de Laura en la vista previa; sin
+   commit ni Hecho en Airtable todavía.** Lo hecho: 5.4 (i) a (iv) con
+   (iv) Efectos y alcance nuevo (`cV-5-B-5-4-iv`); arts. 2502, 2503 y
+   2509 en `.ley`; (ii) a) con a.1 (pierde o conserva, cierra
+   V.5.A.5.3.3) y a.2 (inscritos, SOMARRIVA); b) con b.1 (731, VIAL,
+   muebles) y b.2 (caso de VIAL); (iii) a) recurso judicial, b)
+   notificación con b.1/b.2, cuadro, tres cajas de Jurisprudencia
+   (2016; **Pleno CS 16-05-2024 rol 75.995-2021, 9 a 6 por la
+   notificación**, cons. 10, 11 y 15; Pachon rol 175.332-2023, cons. 6,
+   8 y 10), párrafo de CS rol 64.678-2023 (tres razones) y cifras UDP;
+   caja "La demanda que llegó tarde a Pichidegua"; c) con CPC 148, 150
+   y 152. 5.5 con dos situaciones de VIAL, art. 409, (ii) a)-d), (iii)
+   a)-c) con inc. 3º, (iv) con cuadro de lecturas y caja "El
+   departamento de Viña"; cuadro final de diferencias; Conexiones.
+   Enlaces retargeteados desde V.3.5.1, V.5.A.4.3.3, V.5.A.5.3.2,
+   V.5.A.5.3.3 y V.5.A.6.1.3. **Ojo:** las citas de los fallos 2024 y
+   2025 vienen de los informes UDP, no del texto original (ver la
+   tarea REVISAR). Verificación: cero guiones largos, ids únicos, `href`
+   resuelven, etiquetas balanceadas, párrafo más largo 1.172; paráfrasis
+   20 sobre 70% contra Boetsch (textos del Código, citas de fallos y
+   títulos; 3 de prosa reescritas), 7 contra Peñailillo, 10 contra
+   VIAL; unas 5.900 palabras (antes 1.570; Boetsch 3.800). Respaldo
+   `05_Bienes_antes_16a.html` en el tmp del job. Fuentes en tmp:
+   `b16.txt`, `udp_pdfs/`, `rchdp/`, script `p16a.py`. Ajustar el corte por contenido
    (revisar dónde termina 5.5 en la parte 16; el reparto dice 264-273).
    Fuentes: Boetsch parte 16 (falta extraer el texto: buscar el PDF de
    la parte 16 en `Apuntes/CIVIL/Bienes/` y pasarlo a `b16.txt` en el
