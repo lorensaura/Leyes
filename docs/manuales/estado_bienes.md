@@ -110,8 +110,7 @@
   235-245): terminado y aprobado por Laura (2026-11-28, "ok, haz el
   commit"), marcado Hecho en Airtable junto con el 14c sobrante.** Detalle en "Tramo 14b", más abajo.
 - **Tramo 15a (V.5.B.1 a B.4, p. 246-253): terminado y aprobado por
-  Laura (2026-11-28, "ok haz el commit").** Detalle en "Siguiente paso
-  exacto".
+  Laura (2026-11-28, "ok haz el commit").** Detalle en "Tramo 15a".
 - **Tramo 15b (V.5.B.5 intro, 5.1 y 5.2, p. 253-258): informe
   aprobado por Laura (2026-11-28, "todo sí, sin material propio") y
   tramo redactado; aprobado por Laura ("ok, haz el commit"), marcado
@@ -177,7 +176,7 @@
   regla tercera" (acción general restitutoria) con enlace a
   `cV-5-B-5-3-i-c`. 16a, suspensión entre cónyuges (recopilación nº 12).
 - **Formato nuevo en todo el manual (2026-11-29, pedido por Laura al
-  revisar V.5.A.5.4 y V.5.B.5.3), sin commit todavía.** Regla por
+  revisar V.5.A.5.4 y V.5.B.5.3), aprobado y con commit.** Regla por
   profundidad (ver `formato.md` y `decisiones.md`): los 10 `div.h7` (el
   `(i)` en cursiva gris) pasaron a `enum-i` (negrita sin subrayado);
   `a.1)` solo cursiva y corrido a la derecha (`sang1`) con sus párrafos;
@@ -190,8 +189,8 @@
   INSCRITOS; cuadro nuevo "requisito, prueba y garantía" al final de
   4.1 (iv) a) (artículos verificados contra el Código; respuestas de las
   otras posturas tomadas de b) a d)). Mismas reglas en
-  `app/manuales.html`. Respaldo previo `05_Bienes_antes_formato.html`
-  en el tmp del job (el 15c ya estaba aplicado). **Pendiente de decidir
+  `app/manuales.html`. Commit `7963a96` (2026-11-29). Respaldo previo
+  `05_Bienes_antes_formato.html` en el tmp del job. **Pendiente de decidir
   con Laura:** (1) ~~si se aplica igual a AJ y Obligaciones~~: sí
   (2026-11-29), aplicado (a.1) en cursiva sin subrayado y corrido, autores
   en negrita); (2) los
@@ -2440,63 +2439,93 @@ las excepciones de la lectura de TRUCCO van como "según quienes la
 aceptan con modificaciones"; e.2) remite también a ÁLVAREZ (4.1 (iv) d)),
 que admite poseer sin inscripción; motosierra de Policarpo (Peumo).
 
-## Siguiente paso exacto (2026-11-28, vigente)
+## Tramo 15a: hecho y aprobado (2026-11-28)
 
-1. Tramo 13b aprobado (2026-11-27, "sigamos con el tramo 13c").
-2. Tramo 14a aprobado (2026-11-28) y marcado Hecho en Airtable.
-   Tramo 14b aprobado (2026-11-28) y marcado Hecho en Airtable (también
-   el 14c sobrante). **Tramo 15a (B.1 a B.4, p. 246-253): informe
-   aprobado ("todo sí, sin material propio") y tramo redactado
-   (2026-11-28), aprobado por Laura ("ok haz el commit").** Marcado
-   Hecho en Airtable; renombrados 15b (B.5 intro, 5.1 y 5.2, p. 253-258) y 15c (5.3, p. 258-264).
-   Lo hecho: art. 2492 en `.ley`; B.1 con PEÑAILILLO (actividad del
-   poseedor, otros códigos, tratamiento unificado); B.2 sin "Dato de
-   grado" (LAURENT en el texto), críticas morales, VIAL, fundamentos
-   subjetivos (i) y objetivos (ii) con breve de Albina y Ubaldo
-   (Paredones), conflicto constitucional (art. 19 Nº 24 y 26, enlace a
-   III.3 y V.4.D.2.3.14); B.3 con derivativo, derechos reales de quien no
-   es dueño (Exequiel y Jesusa, Pelluhue), derechos personales y VIAL
-   (enlace a A.1.9), universalidades de hecho (Cupertino y Margarita);
-   B.4.1 en (i)-(iv) con arts. 441 y 442 CPC (texto Ley 21.394),
-   caducidad, fallos, cuatro posturas a)-d) con autores y cuadro, caja
-   B.4.2 en
-   (i)-(v) con art. 2494 en `.ley`, dos caminos de nulidad, crítica y
-   caso de PEÑAILILLO (Casimira y Malaquías), No confundir "no alegar no
-   es renunciar", curadora (Ismenia y Delfina, art. 393); B.4.3 con art.
-   2497 en `.ley`, acción rescisoria (Heriberto, Ránquil); dos preguntas
-   clásicas; caja "El bote de Cobquecura" (Rigoberta y Celestino);
-   Conexiones. Verificación: cero guiones largos, ids únicos, `href`
-   resuelven, etiquetas balanceadas, párrafo más largo 955, paráfrasis
-   15 de 249 sobre 70% contra Boetsch y 12 contra Peñailillo (títulos,
-   citas y referencias; se reescribieron tres), unas 5.000 palabras
-   (antes 1.500; Boetsch 3.000). Respaldo `05_Bienes_antes_15a.html`.
-   **Pendiente para el 16b (B.6, art. 2505):** sentencia CS rol
-   28.754-2021 (12-07-2022, "Sánchez con Vega"), fuente nueva de Laura en
-   `Apuntes/CIVIL/Bienes/Sentencias/`: la promitente compradora que ocupa
-   un inmueble inscrito sin inscripción a su favor es mera tenedora y no
-   prescribe contra el título inscrito (arts. 686, 696, 724, 728, 730
-   inc. 2º, 924 y 2505); se alegó por demanda reconvencional. Laura
-   decidió (2026-11-28) no usarla en el 15a.
-   (V.5.B.1-B.3 prescripción adquisitiva: nociones, fundamento,
-   características, p. 246-253). Fuentes a revisar: Boetsch parte 15
-   (`Bienes_principal_15_prescripción_elementos_boetsch (dragged).pdf`),
-   PEÑAILILLO 2010 nº 197 en adelante (en el tmp del job,
-   `pena2010.txt`), VIAL "La tradición y la prescripción" p. 79 en
-   adelante (`vial.txt`), recopilación de discusiones nº 10 (art. 2505) y
-   el libro de 3600 preguntas. De PEÑAILILLO no usar solo la prueba de la
-   posesión de inmuebles (nº 278). Pendiente arrastrado para el 15-16: el
-   debate completo del art. 2505 (ver "Tramo 13c").
-3. ~~Pendiente de VIAL sobre el art. 703 y la tradición de quien no es
-   dueño~~: resuelto en el 11b, V.5.A.2.2.2 (iii).
-4. ~~Pendiente para el tramo 14: VIAL y el art. 683 en inmuebles; la
-   pregunta clásica "¿Cómo se cancela la posesión inscrita?"~~: resueltos
-   en el 14b.
-5. Pendiente para el tramo 19: VI.4.6.2 Servidumbres legales sigue con
-   el marcado antiguo (b.1 a b.7 en `h5`). Laura corrigió en vista previa
-   (2026-11-23) que a) y b) iban en negrita y subrayado (`h4`): ya pasaron
-   a negrita sin subrayado (`enum-i`), conservando a)/b). Al trabajar el
-   tramo 19, ordenar todo el 6.2 según la escalera. Igual en VII (tramos
-   20a-20c): quedan `h4` sin número ("Cosas susceptibles de
-   reivindicarse", "Ser poseedor", etc.).
-6. Pendiente para el tramo 16b: V.5.B.6 y V.5.B.8 contra el texto
+**V.5.B.1 a B.4, p. 246-253.** Informe aprobado ("todo sí, sin material
+propio"), tramo aprobado por Laura ("ok haz el commit") y marcado Hecho
+en Airtable. Lo hecho: art. 2492 en `.ley`; B.1 con PEÑAILILLO (actividad del
+poseedor, otros códigos, tratamiento unificado); B.2 sin "Dato de
+grado" (LAURENT en el texto), críticas morales, VIAL, fundamentos
+subjetivos (i) y objetivos (ii) con breve de Albina y Ubaldo
+(Paredones), conflicto constitucional (art. 19 Nº 24 y 26, enlace a
+III.3 y V.4.D.2.3.14); B.3 con derivativo, derechos reales de quien no
+es dueño (Exequiel y Jesusa, Pelluhue), derechos personales y VIAL
+(enlace a A.1.9), universalidades de hecho (Cupertino y Margarita);
+B.4.1 en (i)-(iv) con arts. 441 y 442 CPC (texto Ley 21.394),
+caducidad, fallos, cuatro posturas a)-d) con autores y cuadro, caja
+B.4.2 en
+(i)-(v) con art. 2494 en `.ley`, dos caminos de nulidad, crítica y
+caso de PEÑAILILLO (Casimira y Malaquías), No confundir "no alegar no
+es renunciar", curadora (Ismenia y Delfina, art. 393); B.4.3 con art.
+2497 en `.ley`, acción rescisoria (Heriberto, Ránquil); dos preguntas
+clásicas; caja "El bote de Cobquecura" (Rigoberta y Celestino);
+Conexiones. Verificación: cero guiones largos, ids únicos, `href`
+resuelven, etiquetas balanceadas, párrafo más largo 955, paráfrasis
+15 de 249 sobre 70% contra Boetsch y 12 contra Peñailillo (títulos,
+citas y referencias; se reescribieron tres), unas 5.000 palabras
+(antes 1.500; Boetsch 3.000). Respaldo `05_Bienes_antes_15a.html`.
+**Pendiente para el 16b (B.6, art. 2505):** sentencia CS rol
+28.754-2021 (12-07-2022, "Sánchez con Vega"), fuente nueva de Laura en
+`Apuntes/CIVIL/Bienes/Sentencias/`: la promitente compradora que ocupa
+un inmueble inscrito sin inscripción a su favor es mera tenedora y no
+prescribe contra el título inscrito (arts. 686, 696, 724, 728, 730
+inc. 2º, 924 y 2505); se alegó por demanda reconvencional. Laura
+decidió (2026-11-28) no usarla en el 15a.
+(V.5.B.1-B.3 prescripción adquisitiva: nociones, fundamento,
+características, p. 246-253). Fuentes a revisar: Boetsch parte 15
+(`Bienes_principal_15_prescripción_elementos_boetsch (dragged).pdf`),
+PEÑAILILLO 2010 nº 197 en adelante (en el tmp del job,
+`pena2010.txt`), VIAL "La tradición y la prescripción" p. 79 en
+adelante (`vial.txt`), recopilación de discusiones nº 10 (art. 2505) y
+el libro de 3600 preguntas. De PEÑAILILLO no usar solo la prueba de la
+posesión de inmuebles (nº 278). Pendiente arrastrado para el 15-16: el
+debate completo del art. 2505 (ver "Tramo 13c").
+
+## Siguiente paso exacto (2026-11-29, vigente)
+
+1. **Tramos 1a a 15c aprobados, con commit y marcados Hecho en
+   Airtable.** Último commit de contenido: `e4a1dab` (15c). Después,
+   commit `7963a96` con el formato nuevo de Bienes, AJ y Obligaciones
+   (ver el punto "Formato nuevo en todo el manual" del resumen y
+   `formato.md`, "Regla por profundidad" y listados con (i)).
+2. **Sigue el tramo 16a: V.5.B.5.4 Interrupción y V.5.B.5.5 Suspensión
+   (p. 264-273 de Boetsch).** Hacer primero el informe en
+   `Informes/Informe_Bienes_tramo16a.html` y esperar la aprobación de
+   Laura antes de tocar el manual. Ajustar el corte por contenido
+   (revisar dónde termina 5.5 en la parte 16; el reparto dice 264-273).
+   Fuentes: Boetsch parte 16 (falta extraer el texto: buscar el PDF de
+   la parte 16 en `Apuntes/CIVIL/Bienes/` y pasarlo a `b16.txt` en el
+   tmp del job; las p. 264 en adelante del 5.4 ya están al final de
+   `b15.txt`), PEÑAILILLO 2010 nº 207 (interrupción) y nº 209-210
+   (suspensión, cónyuges) en `pena2010.txt`, VIAL "sección tercera" en
+   adelante (`vial.txt`), recopilación nº 12 (suspensión entre cónyuges
+   en la extraordinaria) y el libro de 3600 preguntas (nº 785 y
+   cercanas). De PEÑAILILLO no usar solo la prueba de la posesión de
+   inmuebles (nº 278). Formato: aplicar la regla por profundidad desde
+   la redacción (en 5.4 y 5.5 los subpuntos son `h3 (i)`, así que lo que
+   cuelga va con a) en negrita y a.1) subrayado).
+3. **Pendientes para el 16b (B.6 a B.9, p. 273-283):** debate completo
+   del art. 2505 (prescripción contra título inscrito: recopilación
+   nº 10, autores de cada lado, ver "Tramo 13c" y 5.3 c.6, que solo
+   enlaza); sentencia CS rol 28.754-2021 (12-07-2022, "Sánchez con
+   Vega"), fuente nueva de Laura en `Apuntes/CIVIL/Bienes/Sentencias/`:
+   la promitente compradora que ocupa un inmueble inscrito sin
+   inscripción a su favor es mera tenedora y no prescribe contra el
+   título inscrito (arts. 686, 696, 724, 728, 730 inc. 2º, 924 y 2505),
+   alegada por demanda reconvencional; V.5.B.6 y V.5.B.8 contra el texto
    vigente del DL 2.695 (ver "Tramo 9c").
+4. **Pendiente para el 17c (VI.1 propiedad fiduciaria):** fideicomiso y
+   prescripción (3600 nº 906: CLARO SOLAR sí; ALESSANDRI y la mayoría
+   no; VIAL dice que la única excepción son las servidumbres discontinuas
+   e inaparentes, no presentarlo como resuelto). Laura decidió
+   (2026-11-28) no mencionarlo en el 15c.
+5. **Pendiente para el tramo 19:** VI.4.6.2 Servidumbres legales sigue
+   con el marcado antiguo (b.1 a b.7 en `h5`); ordenar todo el 6.2 según
+   la escalera. Borrar el Excurso del derecho real de conservación
+   (`cVI-Excurso`).
+6. **Pendiente para los tramos 20a-20c (VII):** quedan `h4` sin número
+   ("Cosas susceptibles de reivindicarse", "Ser poseedor", etc.);
+   matizar la frase "el mero tenedor puede alegar la prescripción del
+   art. 2510, regla tercera" (acción general restitutoria) con enlace a
+   `cV-5-B-5-3-i-c`; ordenar VII.3.A.5 "Prueba de la posesión" con A.6.2
+   sin borrar lo que A.6.2 no tiene (ver "Tramo 14b").
