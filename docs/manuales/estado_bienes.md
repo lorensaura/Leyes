@@ -199,7 +199,10 @@
   capítulos de Bienes no se tocaron: unos 8 en II, 3 en III, 1 en IV, 5
   en V fuera de B, 11 en VI y 3 en VII. Laura pidió un ejemplo antes de
   decidir: `Informes/Ejemplo_Bienes_a_en_negrita.html` (III 6.1 y II.A
-  3.). En AJ hay 6 casos (todos en II) y en Obligaciones 3.
+  3.). En AJ hay 6 casos (todos en II) y en Obligaciones 3. **Resuelto
+  (2026-11-29):** Laura pidió que esos listados vayan con (i), no con
+  a); aplicado en los 34 de Bienes, 6 de AJ y 3 de Obligaciones
+  (referencias "V.5.A.4.3.2 a)/b)" corregidas a (i)/(ii)).
 
 ## Paso 0, obligatorio: leer las lecciones de Acto Jurídico
 
