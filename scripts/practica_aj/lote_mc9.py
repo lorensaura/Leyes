@@ -79,13 +79,13 @@ ITEMS = [
 
  # T05.04 Administración y disposición (0 exámenes: 2). En negativo.
  dict(sub='T05.04',
-  caso='Claudia es tutora de su sobrina Emilia, de 12 años (la tutora administra los bienes de la niña, que no puede hacerlo por sí misma). En un mismo mes quiere: hipotecar la casa que Emilia heredó de sus padres; vender el violín de la madre de Emilia, que la niña guarda con cariño; dejar en prenda las joyas de la familia para conseguir un préstamo; y cobrar las rentas del local comercial de Emilia.',
+  caso='Claudia es tutora de su sobrina Emilia, de 12 años (la tutora administra los bienes de la niña, que no puede hacerlo por sí misma). En un mismo mes quiere: hipotecar la casa que Emilia heredó de sus padres; vender el violín de la madre de Emilia, que la niña guarda con cariño; dejar en prenda las joyas de la familia para conseguir un préstamo; y contratar con $900.000 de Emilia un seguro contra incendio para esa misma casa.',
   enunciado='¿Para cuál de estos actos NO necesita autorización judicial?',
   opciones=[
-   ('Cobrar las rentas: conserva el patrimonio de Emilia.',
-    'CORRECTO. Cobrar las rentas es un acto de administración: conserva el patrimonio. El tutor puede y debe administrar los bienes de su pupilo (art. 391). Para hipotecar, y para vender o empeñar muebles de valor o de afección, necesita autorización judicial previa (art. 393).'),
-   ('Cobrar las rentas: el local de Emilia no es un bien raíz.',
-    SEMI + 'el local comercial sí es un inmueble. Cobrar sus rentas no requiere autorización porque es un acto de administración.'),
+   ('Contratar el seguro: es un gasto que conserva el patrimonio.',
+    'CORRECTO. Contratar el seguro es un acto de administración: aunque cueste dinero, conserva el patrimonio. El tutor puede y debe administrar los bienes de su pupilo (art. 391). Para hipotecar, y para vender o empeñar muebles de valor o de afección, necesita autorización judicial previa (art. 393).'),
+   ('Contratar el seguro: la tutora puede gastar libremente el dinero.',
+    SEMI + 'la tutora no puede gastar libremente: necesita autorización para disponer. El seguro no la requiere porque es un acto de administración, que conserva el patrimonio.'),
    ('Vender el violín: es un mueble, y solo los inmuebles se protegen.',
     'Incorrecto. El art. 393 también exige autorización judicial para vender los muebles de valor o de afección del pupilo.'),
    ('Dejar las joyas en prenda: así no salen del patrimonio.',
@@ -96,11 +96,11 @@ ITEMS = [
   respaldo=['I.8.4']),
 
  dict(sub='T05.04',
-  caso='El techo de la casa de don Ernesto, que está declarado en interdicción, se llueve. Su curadora, Marta (la persona que administra sus bienes), dice que no lo hará reparar mientras un juez no la autorice, porque la reparación cuesta $3.000.000 del dinero de don Ernesto.',
-  enunciado='¿Necesita Marta autorización judicial para hacer reparar el techo?',
+  caso='El techo de la casa de don Fidel, que está declarado en interdicción, se llueve. Su curadora, Estela (la persona que administra sus bienes), dice que no lo hará reparar mientras un juez no la autorice, porque la reparación cuesta $3.000.000 del dinero de don Fidel.',
+  enunciado='¿Necesita Estela autorización judicial para hacer reparar el techo?',
   opciones=[
    ('No: reparar es administrar, y eso el curador puede hacerlo solo.',
-    'CORRECTO. Reparar el techo conserva el patrimonio de don Ernesto: es un acto de administración. El curador puede y debe administrar los bienes de su pupilo (art. 391); la autorización judicial se exige para disponer, como enajenar o hipotecar (art. 393).'),
+    'CORRECTO. Reparar el techo conserva el patrimonio de don Fidel: es un acto de administración. El curador puede y debe administrar los bienes de su pupilo (art. 391); la autorización judicial se exige para disponer, como enajenar o hipotecar (art. 393).'),
    ('No: la autorización solo se pide cuando el gasto supera cierto monto.',
     SEMI + 'la ley no fija un monto. Lo que decide es la clase de acto: reparar es administrar, y eso el curador puede y debe hacerlo (art. 391).'),
    ('Sí: todo gasto del dinero del pupilo disminuye su patrimonio.',
@@ -114,7 +114,7 @@ ITEMS = [
 
  # T05.05 Entre vivos y por causa de muerte (2 exámenes: 1)
  dict(sub='T05.05',
-  caso='Don Raúl le pide a su amigo Iván que, el día que él muera, retire de su departamento las cartas de su juventud y se las entregue a su primer amor. Iván acepta el encargo (un mandato).',
+  caso='Don Orlando le pide a su amigo Saúl que, el día que él muera, retire de su departamento las cartas de su juventud y se las entregue a su primer amor. Saúl acepta el encargo (un mandato).',
   enunciado='¿Cómo se clasifica este mandato según la distinción entre actos entre vivos y por causa de muerte?',
   opciones=[
    ('Por causa de muerte: necesita esa muerte para producir efectos.',
@@ -149,7 +149,7 @@ ITEMS = [
   respaldo=['I.8.6']),
 
  dict(sub='T05.06',
-  caso='Rafael le vende a Cristina un terreno en Los Andes por $30.000.000. Firman un documento privado ante dos testigos, ella paga y él le entrega el terreno. Nunca otorgan escritura pública.',
+  caso='Rafael le vende a Viviana un terreno en Los Andes por $30.000.000. Firman un documento privado ante dos testigos, ella paga y él le entrega el terreno. Nunca otorgan escritura pública.',
   enunciado='¿Qué sanción corresponde a esta venta?',
   opciones=[
    ('No vale: es nula absolutamente o inexistente, según la postura.',
@@ -167,7 +167,7 @@ ITEMS = [
 
  # T05.07 Consensuales y reales (0 exámenes: 2)
  dict(sub='T05.07',
-  caso='El martes, Pilar le promete a su compañero de oficina prestarle gratis su kayak el fin de semana, y él acepta. El viernes, Pilar se arrepiente y no se lo entrega.',
+  caso='El martes, Priscila le promete a su compañero de oficina prestarle gratis su kayak el fin de semana, y él acepta. El viernes, Priscila se arrepiente y no se lo entrega.',
   enunciado='¿Llegó a perfeccionarse el comodato del kayak?',
   opciones=[
    ('No: es un acto real, y nunca hubo entrega del kayak.',
@@ -185,13 +185,13 @@ ITEMS = [
 
  # En negativo.
  dict(sub='T05.07',
-  caso='Cuatro acuerdos de Benito en Linares: le presta $500.000 a su hermana, que se los devolverá en junio; le deja su perro a una vecina para que se lo cuide durante sus vacaciones; le entrega su reloj a un prestamista en garantía de un préstamo; y acuerda con un amigo arrendarle su departamento desde el mes siguiente.',
+  caso='Cuatro acuerdos de Benito en Linares: le presta $500.000 a su hermana, que se los devolverá en junio; le deja su perro a una vecina para que se lo cuide durante sus vacaciones; le entrega su reloj a un prestamista en garantía de un préstamo; y le arrienda su departamento a un amigo, a quien le entrega las llaves ese mismo día.',
   enunciado='¿Cuál de estos acuerdos NO necesita la entrega de una cosa para perfeccionarse?',
   opciones=[
    ('El arriendo: todo arriendo se perfecciona por el solo acuerdo.',
     'CORRECTO. El arrendamiento es un acto consensual: se perfecciona por el solo consentimiento. El préstamo de dinero (mutuo), el cuidado del perro (depósito) y el reloj en garantía (prenda) son actos reales: necesitan la entrega de la cosa (art. 1443).'),
-   ('El arriendo: el departamento se entrega recién el mes siguiente.',
-    SEMI + 'que la entrega se haga después no es lo que decide: el arriendo es consensual, y se perfecciona por el solo consentimiento.'),
+   ('El arriendo: entregar las llaves no es entregar el departamento.',
+    SEMI + 'que se entreguen las llaves no es lo que decide: el arriendo es consensual, y se perfecciona por el solo consentimiento, haya o no entrega.'),
    ('El préstamo: el dinero no es una cosa que se pueda entregar.',
     'Incorrecto. El mutuo es un acto real: se perfecciona con la entrega del dinero.'),
    ('La prenda: el reloj solo garantiza la deuda, no se presta.',
@@ -256,13 +256,13 @@ ITEMS = [
   respaldo=['I.8.11']),
 
  dict(sub='T05.11',
-  caso='Cuatro hermanos heredaron un fundo cuando murió su padre, en 2018. En 2025 hacen la partición, y el fundo completo se le adjudica a Lucía.',
-  enunciado='¿Desde cuándo se entiende que Lucía es la única dueña del fundo?',
+  caso='Cuatro hermanos heredaron un fundo cuando murió su padre, en 2018. En 2025 hacen la partición, y el fundo completo se le adjudica a Lidia.',
+  enunciado='¿Desde cuándo se entiende que Lidia es la única dueña del fundo?',
   opciones=[
    ('Desde 2018: la partición opera con efecto retroactivo.',
     'CORRECTO. La partición es un acto declarativo, y los actos declarativos suelen operar retroactivamente: sus efectos se retrotraen al momento en que nació la relación jurídica, el origen de la comunidad, y no al momento en que se reconoció.'),
    ('Desde 2018: sus hermanos le vendieron sus cuotas ese año.',
-    SEMI + 'no hubo ninguna venta: la partición no transfiere nada entre los comuneros. Lucía es dueña desde 2018 porque la partición es declarativa y opera retroactivamente.'),
+    SEMI + 'no hubo ninguna venta: la partición no transfiere nada entre los comuneros. Lidia es dueña desde 2018 porque la partición es declarativa y opera retroactivamente.'),
    ('Desde 2025: los actos producen efectos desde que se celebran.',
     'Incorrecto. Los actos declarativos, como la partición, suelen operar retroactivamente: sus efectos se retrotraen al origen de la comunidad.'),
    ('Desde 2025: sus hermanos le transfirieron sus cuotas ese año.',
@@ -344,7 +344,7 @@ ITEMS = [
   respaldo=['IV.F.4.1']),
 
  dict(sub='T26.1',
-  caso='Fermín sabe que sus acreedores lo van a demandar y, para que no le embarguen nada, le regala su casa a su hermana, que sabe por qué lo hace. No hay ningún procedimiento concursal abierto contra Fermín (el juicio que reúne a todos los acreedores de un deudor insolvente).',
+  caso='Fermín sabe que sus acreedores lo van a demandar y, para que no le embarguen nada, le regala a su hermana sus acciones en una sociedad, y ella sabe por qué lo hace. No hay ningún procedimiento concursal abierto contra Fermín (el juicio que reúne a todos los acreedores de un deudor insolvente).',
   enunciado='¿Qué sanción corresponde a esa donación frente a los acreedores?',
   opciones=[
    ('Inoponibilidad: la donación vale, pero no afecta a los acreedores.',
@@ -406,6 +406,6 @@ INFORME = dict(
 INFORME['cobertura'] = [(it['objetivo'].replace('Evaluar si el alumno ', '').rstrip('.'), it['sub']) for it in ITEMS]
 
 # Datos del informe (agregados al armar la tanda 8)
-INFORME['revisar'] = [('aj-mc-186', 'En negativo: ¿cuál NO es un contrato? Compra, pago del precio, arriendo y donación aceptada; la correcta es el pago.'), ('aj-mc-189', 'En negativo: ¿para cuál NO necesita autorización judicial la tutora? Hipotecar, vender un mueble de afección, dejar joyas en prenda y cobrar rentas.'), ('aj-mc-195', 'En negativo: ¿cuál NO necesita la entrega de una cosa? Mutuo, depósito, prenda y arriendo.'), ('aj-mc-193', 'Terreno vendido por documento privado: la correcta presenta la sanción como discutida.'), ('aj-mc-196', 'Solidaridad pactada: el acto no es puro y simple para la doctrina.'), ('aj-mc-203', 'Fraude a la ley frente a la simulación: pregunta conceptual, sin caso con hechos.'), ('aj-mc-204', 'Fraude a los acreedores sin concurso: inoponibilidad. La semi correcta dice que es la única sanción.')]
+INFORME['revisar'] = [('aj-mc-186', 'En negativo: ¿cuál NO es un contrato? Compra, pago del precio, arriendo y donación aceptada; la correcta es el pago.'), ('aj-mc-189', 'En negativo: ¿para cuál NO necesita autorización judicial la tutora? Hipotecar, vender un mueble de afección, dejar joyas en prenda y contratar con dinero de la niña un seguro contra incendio (la correcta: un gasto que conserva el patrimonio, para que no se elija por parecer inofensivo).'), ('aj-mc-195', 'En negativo: ¿cuál NO necesita la entrega de una cosa? Mutuo, depósito, prenda y arriendo; en los cuatro hay entrega (el arriendo, con las llaves), para que no se adivine leyendo.'), ('aj-mc-193', 'Terreno vendido por documento privado: la correcta presenta la sanción como discutida.'), ('aj-mc-196', 'Solidaridad pactada: el acto no es puro y simple para la doctrina.'), ('aj-mc-203', 'Fraude a la ley frente a la simulación: pregunta conceptual, sin caso con hechos.'), ('aj-mc-204', 'Fraude a los acreedores sin concurso: inoponibilidad. La semi correcta dice que es la única sanción.')]
 INFORME['avisos'] = ['<b>Tanda 8, Clasificaciones y fraude a la ley:</b> las trece clasificaciones de los actos jurídicos (tema 5) y el fraude a la ley (tema 26). 82 preguntas nuevas entre los cuatro tipos, más las 6 del borrador del 7 de octubre reescritas, 88 en total. Este informe es el de un tipo; los otros están en la página índice de la tanda.', '<b>Cantidad:</b> ningún subtema llega a 10 exámenes, así que el techo es 2 por tipo; llevan 1 los cuatro subtemas de un párrafo o menos (patrimoniales y de familia, entre vivos y por causa de muerte, puros y simples y sujetos a modalidad, instantáneos, diferidos y de tracto sucesivo). Por eso la tanda tiene 88 y no las 110 a 135 del calendario: llenar ese número obligaba a repetir.', '<b>Actos causales y abstractos (I.8.9) no lleva preguntas nuevas:</b> el manual solo define y remite a la causa, y la tanda 4 ya tiene 2 preguntas de actos abstractos en cada tipo (tema 16). Una más repetía esas.', '<b>El fraude a la ley lleva 2 por tipo</b>, aunque la sección es larga: es un solo subtema y salió en 1 de los 81 exámenes.', '<b>Revisión de 1 de cada 3:</b> la lista "Qué revisar" tiene 7 de las de este informe. Con lo que encuentres hago una pasada por las 88.', '<b>Escenarios propios:</b> ningún caso usa los ejemplos del manual (las hermanas Fuentealba y el tío Checho, los primos Soto y el furgón, la tía Chela y los gatos, el caso Bauffremont, el caso Mandel, el tío Lucho, el Gastón y la Antonia, la venta por interpósita persona entre cónyuges) ni los nombres de sus personajes.', '<b>Puntos discutidos presentados como tales:</b> la sanción de la solemnidad de existencia (inexistencia o nulidad absoluta, según la postura), la sanción del fraude a la ley en los casos que la ley no normó y el elemento intencional del fraude.', '<b>Fronteras:</b> las formalidades en sí son del tema 17 (tanda 9), la causa y los actos abstractos del tema 16 (tanda 4), las modalidades en detalle del tema 29 (tanda 7: por eso aquí no se pregunta el modo frente a la condición) y la simulación del tema 24 (tanda 10: el fraude se compara con ella solo desde el fraude). La relación del fraude con la causa ilícita ya está en la tanda 4.', '<b>Palabras clave del criterio, no solo de la etiqueta:</b> en las clasificaciones es fácil aprobar nombrando las dos categorías ("oneroso", "bilateral"). Donde se pudo, las palabras clave piden el criterio (partes y no personas, centro de interés, beneficio de ambas, necesita de otro para subsistir).', '<b>Tres preguntas en negativo</b> (<code>aj-mc-186</code>, <code>189</code> y <code>195</code>): todos los hechos parecen actos corrientes, y lo que distingue a la correcta tiene que saberlo la alumna.', '<b>Posición de la correcta</b> (contando las 3 del borrador): 6 en A, 5 en B, 5 en C y 6 en D. La semi correcta también rota (6, 5, 7 y 4).', '<b>Pistas de forma controladas:</b> la correcta es la opción más larga en 5 de 22 (por azar serían 5 o 6), y "siempre", "solo", "todo", "nunca" y "cualquier" aparecen también en opciones correctas.']
 INFORME['redundancia'] = 'Dentro de este tipo, ninguna pregunta repite el punto de otra ni el de las tres del borrador (aj-mc-001, la fianza como caución; aj-mc-002, partes y personas; aj-mc-003, la renta vitalicia como aleatorio). Entre tipos sí hay puntos repetidos, por la decisión del 28 de noviembre.'

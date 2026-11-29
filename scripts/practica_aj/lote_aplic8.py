@@ -26,9 +26,9 @@ PREFIJO = 'aj-aplic'
 ITEMS = [
  # T05.01 Unilaterales, bilaterales y plurilaterales (2 exámenes: 2)
  dict(sub='T05.01',
-  caso='Hugo y su esposa Paula, junto con la madre de Hugo, compran un departamento en Antofagasta a la Inmobiliaria Costa Norte, que actúa por medio de sus dos gerentes. Firman la escritura cinco personas. Una semana después, los compradores pagan el saldo del precio. El abogado de Hugo sostiene: "Como intervinieron cinco voluntades, la compraventa es un acto plurilateral; y el pago del saldo es un segundo contrato entre las mismas personas".',
+  caso='Anselmo y su esposa Paula, junto con la madre de Anselmo, compran un departamento en Antofagasta a la Inmobiliaria Costa Norte, que actúa por medio de su gerente. Firman la escritura cuatro personas. Una semana después, los compradores pagan el saldo del precio. El abogado de Anselmo sostiene: "Como intervinieron cuatro voluntades, la compraventa es un acto plurilateral; y el pago del saldo es un segundo contrato entre las mismas personas".',
   enunciado='¿Tiene razón el abogado en sus dos afirmaciones? Fundamente.',
-  respuesta='No tiene razón en ninguna de las dos.\n\nLa clasificación entre actos unilaterales, bilaterales y plurilaterales mira cuántas partes, no cuántas personas, necesitan manifestar su voluntad para que el acto se forme. Una parte puede estar compuesta por varias personas, si comparten un mismo centro de interés (art. 1438). Los tres compradores comparten el interés de comprar y forman una sola parte; la inmobiliaria, que actúa por sus gerentes, es la otra. Hay dos partes: la compraventa es bilateral. Para que fuera plurilateral se necesitaría la voluntad de más de dos partes, como en la novación por cambio de acreedor.\n\nEl pago del saldo tampoco es un contrato. Todo acto bilateral es una convención, pero solo es contrato la convención dirigida a crear obligaciones. El pago no crea una obligación nueva: extingue la de pagar el precio, que nació de la compraventa. Es una convención, pero no un contrato.',
+  respuesta='No tiene razón en ninguna de las dos.\n\nLa clasificación entre actos unilaterales, bilaterales y plurilaterales mira cuántas partes, no cuántas personas, necesitan manifestar su voluntad para que el acto se forme. Una parte puede estar compuesta por varias personas, si comparten un mismo centro de interés (art. 1438). Los tres compradores comparten el interés de comprar y forman una sola parte; la inmobiliaria, que actúa por su gerente, es la otra. Hay dos partes: la compraventa es bilateral. Para que fuera plurilateral se necesitaría la voluntad de más de dos partes, como en la novación por cambio de acreedor.\n\nEl pago del saldo tampoco es un contrato. Todo acto bilateral es una convención, pero solo es contrato la convención dirigida a crear obligaciones. El pago no crea una obligación nueva: extingue la de pagar el precio, que nació de la compraventa. Es una convención, pero no un contrato.',
   elementos=[
    ('Se cuentan partes y no personas: los tres compradores comparten un centro de interés y son una sola parte (art. 1438)',
     ['centro de interes', '1438', 'una sola parte', 'partes y no personas', 'mismo interes'],
@@ -44,11 +44,11 @@ ITEMS = [
   respaldo=['I.8.1']),
 
  dict(sub='T05.01',
-  caso='Sofía tiene un pacto con su socio Renato: durante todo 2026, ella puede exigirle que le compre sus acciones de la empresa en $40.000.000 (una opción de venta, que en el mercado se llama opción put). El 3 de marzo Sofía le envía a Renato una carta en que le comunica que ejerce la opción, y Renato la recibe y la lee ese mismo día. El 5 de marzo las acciones suben mucho de valor, y Sofía le escribe: "Me retracto de mi carta del 3; ya no quiero vender".',
-  enunciado='¿Puede Sofía retractarse? Clasifique el acto por el cual ejerció la opción y explique qué consecuencia tiene esa clasificación.',
-  respuesta='No puede. Ejercer la opción es un acto jurídico unilateral: se forma con la sola voluntad de Sofía, su autora. Además es recepticio, porque su eficacia depende de que se comunique a un destinatario determinado, Renato.\n\nLa consecuencia práctica de esa clasificación es que el acto unilateral recepticio deja de poder modificarse tan pronto el destinatario toma conocimiento de él: se vuelve irrevocable desde ese momento. Antes, Sofía todavía podía arrepentirse y revocarlo. Como Renato leyó la carta el 3 de marzo, la retractación del 5 llega tarde.\n\nDistinto es el acto no recepticio, que produce sus efectos sin necesidad de llegar a conocimiento de nadie más.',
+  caso='Romina tiene un pacto con su socio Renato: durante todo 2026, ella puede exigirle que le compre sus acciones de la empresa en $40.000.000 (una opción de venta, que en el mercado se llama opción put). El 3 de marzo Romina le envía a Renato una carta en que le comunica que ejerce la opción, y Renato la recibe y la lee ese mismo día. El 5 de marzo las acciones suben mucho de valor, y Romina le escribe: "Me retracto de mi carta del 3; ya no quiero vender".',
+  enunciado='¿Puede Romina retractarse? Clasifique el acto por el cual ejerció la opción y explique qué consecuencia tiene esa clasificación.',
+  respuesta='No puede. Ejercer la opción es un acto jurídico unilateral: se forma con la sola voluntad de Romina, su autora. Además es recepticio, porque su eficacia depende de que se comunique a un destinatario determinado, Renato.\n\nLa consecuencia práctica de esa clasificación es que el acto unilateral recepticio deja de poder modificarse tan pronto el destinatario toma conocimiento de él: se vuelve irrevocable desde ese momento. Antes, Romina todavía podía arrepentirse y revocarlo. Como Renato leyó la carta el 3 de marzo, la retractación del 5 llega tarde.\n\nDistinto es el acto no recepticio, que produce sus efectos sin necesidad de llegar a conocimiento de nadie más.',
   elementos=[
-   ('Ejercer la opción es un acto unilateral: basta la voluntad de Sofía',
+   ('Ejercer la opción es un acto unilateral: basta la voluntad de Romina',
     ['unilateral', 'sola voluntad', 'una sola parte', 'basta su voluntad', 'solo de ella'],
     '¿Cuántas partes deben manifestar su voluntad para que el ejercicio de la opción se forme?'),
    ('Es recepticio: su eficacia depende de que se comunique a un destinatario determinado',
@@ -56,7 +56,7 @@ ITEMS = [
     '¿Necesita esa declaración llegar a alguien en particular para producir efectos?'),
    ('Se volvió irrevocable cuando Renato la conoció, el 3 de marzo: la retractación llega tarde',
     ['irrevocable', 'llega tarde', 'desde que la leyo', 'desde que la conocio', 'ya era definitiva'],
-    '¿Desde qué momento Sofía pierde la posibilidad de arrepentirse?')],
+    '¿Desde qué momento Romina pierde la posibilidad de arrepentirse?')],
   articulos='',
   objetivo='Evaluar si el alumno identifica un acto unilateral recepticio y aplica su consecuencia: se vuelve irrevocable desde que el destinatario lo conoce.',
   respaldo=['I.8.1']),
@@ -100,9 +100,9 @@ ITEMS = [
   respaldo=['I.8.3']),
 
  dict(sub='T05.03',
-  caso='Dos compras de paltas en Quillota, firmadas en agosto. (1) Iván le compra a un agricultor toda la cosecha que dé su huerto el verano siguiente, sea mucha o poca, por $8.000.000 que paga ese mismo día. (2) Germán le compra a otro agricultor 4.000 kilos de paltas de la próxima cosecha, a $2.000 el kilo, pagaderos al recibirlas. En el verano, una helada arruina casi toda la producción de la zona, y el huerto de Iván da apenas 300 kilos.',
+  caso='Dos compras de paltas en Quillota, firmadas en agosto. (1) Teodoro le compra a un agricultor toda la cosecha que dé su huerto el verano siguiente, sea mucha o poca, por $8.000.000 que paga ese mismo día. (2) Germán le compra a otro agricultor 4.000 kilos de paltas de la próxima cosecha, a $2.000 el kilo, pagaderos al recibirlas. En el verano, una helada arruina casi toda la producción de la zona, y el huerto de Teodoro da apenas 300 kilos.',
   enunciado='Clasifique las dos compras y explique qué papel juega la cosecha en cada una.',
-  respuesta='Las dos son onerosas: ambas partes reciben una ventaja a cambio de la que dan. Pero dentro de lo oneroso se distinguen.\n\nLa de Germán es conmutativa: la ventaja que recibe cada parte se mira como equivalente a lo que entrega, una cantidad determinada de kilos por un precio determinado. La helada no altera esa clasificación.\n\nLa de Iván es aleatoria: el equivalente de lo que pagó depende de un hecho incierto, cuánto dé la cosecha. Iván aceptó desde el principio que podía recibir mucho o poco; que la helada redujera la producción es justamente la incertidumbre que formaba parte del acto.',
+  respuesta='Las dos son onerosas: ambas partes reciben una ventaja a cambio de la que dan. Pero dentro de lo oneroso se distinguen.\n\nLa de Germán es conmutativa: la ventaja que recibe cada parte se mira como equivalente a lo que entrega, una cantidad determinada de kilos por un precio determinado. La helada no altera esa clasificación.\n\nLa de Teodoro es aleatoria: el equivalente de lo que pagó depende de un hecho incierto, cuánto dé la cosecha. Teodoro aceptó desde el principio que podía recibir mucho o poco; que la helada redujera la producción es justamente la incertidumbre que formaba parte del acto.',
   elementos=[
    ('Ambas son onerosas: las dos partes reciben una ventaja',
     ['onerosa', 'ambas partes', 'las dos partes', 'beneficio reciproco', 'ventaja para ambas'],
@@ -110,9 +110,9 @@ ITEMS = [
    ('La de Germán es conmutativa: la ventaja se mira como equivalente a lo que se da',
     ['conmutativa', 'equivalente', 'cantidad fija', 'cantidad determinada', 'proporcional'],
     '¿Sabía Germán desde el principio cuánto recibiría por lo que paga?'),
-   ('La de Iván es aleatoria: el equivalente depende de un hecho incierto, la cosecha',
+   ('La de Teodoro es aleatoria: el equivalente depende de un hecho incierto, la cosecha',
     ['aleatoria', 'hecho incierto', 'incertidumbre', 'azar', 'depende de la suerte'],
-    '¿Sabía Iván, al firmar, cuántos kilos recibiría?')],
+    '¿Sabía Teodoro, al firmar, cuántos kilos recibiría?')],
   articulos='',
   objetivo='Evaluar si el alumno distingue, dentro de los actos onerosos, el conmutativo del aleatorio según si el equivalente depende de un hecho incierto.',
   respaldo=['I.8.3']),
@@ -141,7 +141,7 @@ ITEMS = [
 
  # T05.05 Entre vivos y por causa de muerte (2 exámenes: 1; el subtema es una frase)
  dict(sub='T05.05',
-  caso='Don Héctor, que vive en Puerto Montt, firma en una misma semana tres documentos: (1) una escritura en que le regala hoy a su nieta Josefina un terreno en Frutillar, que ella acepta; (2) un testamento en que deja su colección de monedas a su sobrino; y (3) un encargo a su amigo Ricardo para que, cuando don Héctor muera, reparta sus cartas personales entre sus hijos y queme sus diarios de vida (un mandato).',
+  caso='Don Héctor, que vive en Puerto Montt, firma en una misma semana tres documentos: (1) una escritura en que le regala hoy a su nieta Ignacia un terreno en Frutillar, que ella acepta; (2) un testamento en que deja su colección de monedas a su sobrino; y (3) un encargo a su amigo Ricardo para que, cuando don Héctor muera, reparta sus cartas personales entre sus hijos y queme sus diarios de vida (un mandato).',
   enunciado='Clasifique los tres actos como entre vivos o por causa de muerte, y fundamente.',
   respuesta='Un acto es entre vivos si no necesita de la muerte de su autor o de una de las partes para producir sus efectos, y por causa de muerte si sí la necesita.\n\n(1) La donación del terreno es un acto entre vivos: produce sus efectos de inmediato, sin esperar la muerte de don Héctor.\n\n(2) El testamento es un acto por causa de muerte por definición (art. 999).\n\n(3) El mandato a Ricardo también es por causa de muerte: está pensado para ejecutarse después de que muera el mandante, y necesita esa muerte para producir los efectos que don Héctor buscó.',
   elementos=[
@@ -163,9 +163,9 @@ ITEMS = [
 
  # T05.06 Solemnes y no solemnes (0 exámenes: 2)
  dict(sub='T05.06',
-  caso='En Rancagua, Patricia le vende a Nicolás una casa por $95.000.000 y, el mismo día, le vende también el refrigerador y los muebles del living por $1.500.000. Ambas ventas constan en un solo documento privado, firmado por los dos ante dos testigos, que nunca se lleva a una notaría. Nicolás paga todo y recibe las llaves.',
+  caso='En Rancagua, Patricia le vende a Octavio una casa por $95.000.000 y, el mismo día, le vende también el refrigerador y los muebles del living por $1.500.000. Ambas ventas constan en un solo documento privado, firmado por los dos ante dos testigos, que nunca se lleva a una notaría. Octavio paga todo y recibe las llaves.',
   enunciado='¿Qué valor tienen las dos ventas? Fundamente con la distinción que corresponde.',
-  respuesta='La venta de los muebles es válida: es un acto no solemne, porque la ley no exige para ella ninguna forma en particular.\n\nLa venta de la casa, en cambio, es un acto solemne: la compraventa de un inmueble debe constar en escritura pública. Un documento privado firmado ante testigos no es escritura pública, así que la venta de la casa no vale. Qué sanción le corresponde depende de cómo se mire esa solemnidad: si se exigía para la validez del acto, es nula absolutamente (art. 1682); si se exigía para su existencia, es inexistente o nula absolutamente, según la postura que se adopte frente a la inexistencia.\n\nQue Nicolás haya pagado y recibido las llaves no cambia la conclusión: solo una solemnidad voluntaria admite que las partes la renuncien con su conducta.',
+  respuesta='La venta de los muebles es válida: es un acto no solemne, porque la ley no exige para ella ninguna forma en particular.\n\nLa venta de la casa, en cambio, es un acto solemne: la compraventa de un inmueble debe constar en escritura pública. Un documento privado firmado ante testigos no es escritura pública, así que la venta de la casa no vale. Qué sanción le corresponde depende de cómo se mire esa solemnidad: si se exigía para la validez del acto, es nula absolutamente (art. 1682); si se exigía para su existencia, es inexistente o nula absolutamente, según la postura que se adopte frente a la inexistencia.\n\nQue Octavio haya pagado y recibido las llaves no cambia la conclusión: solo una solemnidad voluntaria admite que las partes la renuncien con su conducta.',
   elementos=[
    ('La venta de los muebles es no solemne: la ley no exige forma, y vale',
     ['no solemne', 'ninguna forma', 'sin formalidad', 'vale la venta de los muebles', 'consensual'],
@@ -181,9 +181,9 @@ ITEMS = [
   respaldo=['I.8.6']),
 
  dict(sub='T05.06',
-  caso='Fabiola le vende a Eduardo un cuadro de un pintor chileno en $12.000.000. En un correo acuerdan que "la venta no se entenderá perfecta mientras no se firme escritura pública". Nunca la firman: Eduardo transfiere el precio, Fabiola le entrega el cuadro y él lo cuelga en su oficina. Ocho meses después el cuadro sube de valor, y Fabiola le pide que se lo devuelva: "Sin escritura, nunca hubo venta".',
+  caso='Fabiola le vende a Gregorio un cuadro de un pintor chileno en $12.000.000. En un correo acuerdan que "la venta no se entenderá perfecta mientras no se firme escritura pública". Nunca la firman: Gregorio transfiere el precio, Fabiola le entrega el cuadro y él lo cuelga en su oficina. Ocho meses después el cuadro sube de valor, y Fabiola le pide que se lo devuelva: "Sin escritura, nunca hubo venta".',
   enunciado='¿Tiene razón Fabiola? Fundamente.',
-  respuesta='No tiene razón. La ley no exige ninguna formalidad para vender un mueble como un cuadro: la escritura pública es aquí una solemnidad voluntaria, que las partes se impusieron ellas mismas, como permite el art. 1802.\n\nOmitir una solemnidad voluntaria no tiene la misma consecuencia que omitir una legal. Si la solemnidad fuera legal, su omisión acarrearía la sanción que corresponda según su clase. Siendo voluntaria, el acto puede igual producir efectos si las partes actúan de un modo que implique renunciar a esa exigencia.\n\nEso es lo que hicieron: Eduardo pagó el precio y Fabiola entregó el cuadro sin la escritura. Con esa conducta renunciaron a ella, y la venta produce sus efectos.',
+  respuesta='No tiene razón. La ley no exige ninguna formalidad para vender un mueble como un cuadro: la escritura pública es aquí una solemnidad voluntaria, que las partes se impusieron ellas mismas, como permite el art. 1802.\n\nOmitir una solemnidad voluntaria no tiene la misma consecuencia que omitir una legal. Si la solemnidad fuera legal, su omisión acarrearía la sanción que corresponda según su clase. Siendo voluntaria, el acto puede igual producir efectos si las partes actúan de un modo que implique renunciar a esa exigencia.\n\nEso es lo que hicieron: Gregorio pagó el precio y Fabiola entregó el cuadro sin la escritura. Con esa conducta renunciaron a ella, y la venta produce sus efectos.',
   elementos=[
    ('La escritura es una solemnidad voluntaria: la ley no la exige para un mueble (art. 1802)',
     ['solemnidad voluntaria', 'voluntaria', '1802', 'la ley no la exige', 'se la impusieron'],
@@ -193,14 +193,14 @@ ITEMS = [
     '¿Qué consecuencia tiene no cumplir una formalidad que solo pactaron los contratantes?'),
    ('Pagar y entregar sin escritura implica renunciarla: la venta vale',
     ['pago y entrega', 'pagar y entregar', 'con su conducta', 'tacitamente', 'la venta vale', 'ejecutaron'],
-    '¿Qué hicieron Eduardo y Fabiola después del correo, y qué significa eso?')],
+    '¿Qué hicieron Gregorio y Fabiola después del correo, y qué significa eso?')],
   articulos='1802',
   objetivo='Evaluar si el alumno identifica una solemnidad voluntaria y aplica la regla de que su omisión no impide los efectos si las partes la renuncian con su conducta.',
   respaldo=['I.8.6']),
 
  # T05.07 Consensuales y reales (0 exámenes: 2)
  dict(sub='T05.07',
-  caso='El lunes, Benjamín le dice a su vecina Amanda: "El sábado te presto gratis mi taladro para que cuelgues tus repisas", y ella acepta. Ese mismo lunes, Benjamín también acuerda con otro vecino arrendarle su escalera por $5.000 diarios durante el fin de semana. El viernes, Benjamín se arrepiente de los dos acuerdos y no entrega ninguna de las dos cosas.',
+  caso='El lunes, Benjamín le dice a su vecina Celeste: "El sábado te presto gratis mi taladro para que cuelgues tus repisas", y ella acepta. Ese mismo lunes, Benjamín también acuerda con otro vecino arrendarle su escalera por $5.000 diarios durante el fin de semana. El viernes, Benjamín se arrepiente de los dos acuerdos y no entrega ninguna de las dos cosas.',
   enunciado='¿Se perfeccionó algún contrato el lunes? Fundamente con la clasificación que corresponde.',
   respuesta='Solo el arriendo de la escalera. El arrendamiento es un acto consensual: se perfecciona por el solo consentimiento de las partes, sin importar cómo se exprese, de palabra, por escrito o por señas. El lunes Benjamín y su vecino se pusieron de acuerdo, y ahí quedó perfecto el contrato.\n\nEl préstamo gratuito del taladro es un comodato, que es un acto real: además de la voluntad, necesita la entrega de la cosa para perfeccionarse. Como Benjamín nunca entregó el taladro, falta la entrega y el comodato no llegó a perfeccionarse. El art. 1443 recoge esta distinción para los contratos.',
   elementos=[
@@ -218,9 +218,9 @@ ITEMS = [
   respaldo=['I.8.7']),
 
  dict(sub='T05.07',
-  caso='Dos situaciones en Iquique. (1) Ximena le vende de palabra a un coleccionista su bicicleta antigua en $900.000; no firman nada, y quedan en que él la retira y paga el viernes. El jueves, Ximena recibe una oferta mejor y le dice al coleccionista que "no hubo venta, porque no firmamos nada ni te la entregué". (2) Sergio deja su moto guardada en la bodega de un amigo mientras viaja, y el amigo la recibe. Al volver, el amigo le dice: "Nunca hubo contrato entre nosotros, porque no firmamos nada".',
-  enunciado='¿Tienen razón Ximena y el amigo de Sergio? Fundamente.',
-  respuesta='Ninguno tiene razón, por razones distintas.\n\n(1) La compraventa de un mueble es un acto consensual: se perfecciona por el solo consentimiento de las partes, sin importar cómo se exprese, de palabra, por escrito o por señas. Basta un acuerdo verbal: Ximena y el coleccionista se pusieron de acuerdo, y la venta quedó perfecta en ese momento. El retiro de la bicicleta y el pago son el cumplimiento de un contrato que ya existe, no un requisito para que nazca.\n\n(2) Guardar la moto de Sergio es un depósito, que es un acto real: necesita, además de la voluntad, la entrega de la cosa. Esa entrega ocurrió cuando el amigo recibió la moto, así que el depósito se perfeccionó aunque no hayan firmado nada (art. 1443).',
+  caso='Dos situaciones en Iquique. (1) Ximena le vende de palabra a un coleccionista su bicicleta antigua en $900.000; no firman nada, y quedan en que él la retira y paga el viernes. El jueves, Ximena recibe una oferta mejor y le dice al coleccionista que "no hubo venta, porque no firmamos nada ni te la entregué". (2) Damián deja su moto guardada en la bodega de un amigo mientras viaja, y el amigo la recibe. Al volver, el amigo le dice: "Nunca hubo contrato entre nosotros, porque no firmamos nada".',
+  enunciado='¿Tienen razón Ximena y el amigo de Damián? Fundamente.',
+  respuesta='Ninguno tiene razón, por razones distintas.\n\n(1) La compraventa de un mueble es un acto consensual: se perfecciona por el solo consentimiento de las partes, sin importar cómo se exprese, de palabra, por escrito o por señas. Basta un acuerdo verbal: Ximena y el coleccionista se pusieron de acuerdo, y la venta quedó perfecta en ese momento. El retiro de la bicicleta y el pago son el cumplimiento de un contrato que ya existe, no un requisito para que nazca.\n\n(2) Guardar la moto de Damián es un depósito, que es un acto real: necesita, además de la voluntad, la entrega de la cosa. Esa entrega ocurrió cuando el amigo recibió la moto, así que el depósito se perfeccionó aunque no hayan firmado nada (art. 1443).',
   elementos=[
    ('La compraventa de un mueble es consensual: basta el acuerdo, aunque sea verbal',
     ['consensual', 'solo consentimiento', 'basta el acuerdo', 'verbal', 'aunque sea oral'],
@@ -230,7 +230,7 @@ ITEMS = [
     '¿Qué papel tienen el retiro y el pago acordados para el viernes?'),
    ('El depósito es un acto real y se perfeccionó con la entrega de la moto (art. 1443)',
     ['deposito', '1443', 'acto real', 'contrato real', 'se perfecciono'],
-    '¿Qué contrato celebraron Sergio y su amigo, y qué necesitaba para formarse?')],
+    '¿Qué contrato celebraron Damián y su amigo, y qué necesitaba para formarse?')],
   articulos='1443',
   objetivo='Evaluar si el alumno aplica la distinción entre actos consensuales y reales a una compraventa verbal de un mueble y a un depósito sin documento.',
   respaldo=['I.8.7']),
@@ -256,7 +256,7 @@ ITEMS = [
 
  # T05.10 Principales y accesorios (1 examen: 2; la MC del borrador, aj-mc-001, es de este subtema)
  dict(sub='T05.10',
-  caso='Dos deudores en Concepción. (1) Leonardo paga completo el préstamo que le dio el Banco del Sur, garantizado con hipoteca sobre su departamento (la hipoteca permite al acreedor hacer vender el inmueble si la deuda no se paga), pero el banco sostiene que la hipoteca sigue en pie mientras no la alce por escritura. (2) Rebeca tiene otro préstamo del mismo banco, también con hipoteca; el banco acepta alzarla, es decir, renunciar a ella, y Rebeca deja de pagar las cuotas, porque "sin hipoteca ya no hay deuda".',
+  caso='Dos deudores en Concepción. (1) Leonardo paga completo el préstamo que le dio el Banco del Sur, garantizado con hipoteca sobre su departamento (la hipoteca permite al acreedor hacer vender el inmueble si la deuda no se paga), pero el banco sostiene que la hipoteca sigue vigente, porque es un contrato distinto e independiente del préstamo. (2) Rebeca tiene otro préstamo del mismo banco, también con hipoteca; el banco acepta alzarla, es decir, renunciar a ella, y Rebeca deja de pagar las cuotas, porque "sin hipoteca ya no hay deuda".',
   enunciado='¿Qué ocurre con la hipoteca de Leonardo y con la deuda de Rebeca? Fundamente con la clasificación que corresponde.',
   respuesta='El préstamo es un acto principal: no necesita de otro para subsistir. La hipoteca es un acto accesorio, de los de garantía, que el art. 46 llama cauciones: asegura el cumplimiento de una obligación principal.\n\nLa utilidad práctica de esta clasificación aparece en la extinción: lo accesorio sigue la suerte de lo principal, pero no al revés.\n\n(1) Pagado el préstamo de Leonardo, se extingue la obligación principal, y con ella se extingue la hipoteca, que no puede subsistir sin lo que garantizaba.\n\n(2) Que se extinga la hipoteca de Rebeca no afecta a la deuda: lo principal no sigue la suerte de lo accesorio. La deuda subsiste, y Rebeca sigue debiendo el préstamo, aunque ya sin esa garantía.',
   elementos=[
@@ -267,16 +267,16 @@ ITEMS = [
     ['sigue la suerte', 'suerte de lo principal', 'se extingue la hipoteca', 'extinguida la deuda', 'cae con la deuda'],
     '¿Qué pasa con la garantía cuando se paga lo que garantizaba?'),
    ('Pero no al revés: extinguida la hipoteca, Rebeca sigue debiendo',
-    ['no al reves', 'sigue debiendo', 'la deuda subsiste', 'sigue vigente', 'debe pagar igual'],
+    ['no al reves', 'sigue debiendo', 'la deuda subsiste', 'la deuda continua', 'debe pagar igual'],
     '¿Depende el préstamo de que exista la hipoteca?')],
   articulos='46',
   objetivo='Evaluar si el alumno aplica la clasificación entre actos principales y accesorios a la extinción: lo accesorio sigue la suerte de lo principal, y no al revés.',
   respaldo=['I.8.10']),
 
  dict(sub='T05.10',
-  caso='Dos situaciones en Talca. (1) En marzo, Catalina y Felipe, que se casarán en diciembre, firman capitulaciones matrimoniales (un pacto sobre cómo se regirán sus bienes en el matrimonio). En octubre terminan y no se casan. Felipe sostiene que las capitulaciones lo siguen obligando. (2) En enero, una empresa constituye hipoteca sobre su bodega para garantizar los créditos que un banco le otorgue durante el año; el primer crédito se le da en mayo. La empresa sostiene que la hipoteca es nula, porque en enero "no había ninguna deuda que garantizar".',
-  enunciado='Clasifique las capitulaciones y la hipoteca dentro de los actos accesorios. ¿Tienen razón Felipe y la empresa?',
-  respuesta='Ambos son actos accesorios: necesitan de otro para subsistir. Pero son de distinta clase.\n\nLa hipoteca es un acto accesorio de garantía (una caución, art. 46): asegura el cumplimiento de obligaciones principales. Las capitulaciones matrimoniales son un acto dependiente: están subordinadas al matrimonio sin cumplir una función de garantía.\n\n(1) Felipe no tiene razón: las capitulaciones no valen si el matrimonio no se celebra (art. 1716).\n\n(2) La empresa tampoco: un acto accesorio puede existir incluso antes que el principal, como la hipoteca constituida para caucionar obligaciones que todavía no existen (art. 2413).',
+  caso='Dos situaciones en Talca. (1) En marzo, Catalina y Julián, que se casarán en diciembre, firman capitulaciones matrimoniales (un pacto sobre cómo se regirán sus bienes en el matrimonio). En octubre terminan y no se casan. Julián sostiene que las capitulaciones lo siguen obligando. (2) En enero, una empresa constituye hipoteca sobre su bodega para garantizar los créditos que un banco le otorgue durante el año; el primer crédito se le da en mayo. La empresa sostiene que la hipoteca es nula, porque en enero "no había ninguna deuda que garantizar".',
+  enunciado='Clasifique las capitulaciones y la hipoteca dentro de los actos accesorios. ¿Tienen razón Julián y la empresa?',
+  respuesta='Ambos son actos accesorios: necesitan de otro para subsistir. Pero son de distinta clase.\n\nLa hipoteca es un acto accesorio de garantía (una caución, art. 46): asegura el cumplimiento de obligaciones principales. Las capitulaciones matrimoniales son un acto dependiente: están subordinadas al matrimonio sin cumplir una función de garantía.\n\n(1) Julián no tiene razón: las capitulaciones no valen si el matrimonio no se celebra (art. 1716).\n\n(2) La empresa tampoco: un acto accesorio puede existir incluso antes que el principal, como la hipoteca constituida para caucionar obligaciones que todavía no existen (art. 2413).',
   elementos=[
    ('Las capitulaciones son un acto dependiente, no de garantía',
     ['dependiente', 'subordinadas', 'sin garantizar', 'sin funcion de garantia', 'acto dependiente'],
@@ -284,7 +284,7 @@ ITEMS = [
    ('La hipoteca es de garantía: una caución (art. 46)',
     ['caucion', '46', 'asegura el cumplimiento', 'asegura obligaciones'],
     '¿Qué función cumple la hipoteca respecto de los créditos?'),
-   ('Felipe no tiene razón: sin matrimonio, las capitulaciones no valen (art. 1716)',
+   ('Julián no tiene razón: sin matrimonio, las capitulaciones no valen (art. 1716)',
     ['1716', 'quedan sin valor', 'sin matrimonio', 'pierden valor', 'carecen de valor'],
     '¿Qué ocurre con las capitulaciones cuando la boda no llega a realizarse?'),
    ('La empresa no tiene razón: lo accesorio puede existir antes que lo principal (art. 2413)',
@@ -389,9 +389,9 @@ ITEMS = [
 
  # T26.1 Fraude a la ley (1 examen: 2)
  dict(sub='T26.1',
-  caso='Gabriela y Rodrigo, chilenos, vivieron casados en Santiago hasta enero de 2025. Ese mes se trasladan a un país donde el divorcio se obtiene en pocas semanas, fijan allí su domicilio y, en mayo de 2025, obtienen una sentencia de divorcio. Ambos reconocen que dejaron de convivir hace cuatro años. Vuelven a Chile y piden que esa sentencia produzca efectos aquí.',
+  caso='Gabriela y Horacio, chilenos, vivieron casados en Santiago hasta enero de 2025. Ese mes se trasladan a un país donde el divorcio se obtiene en pocas semanas, fijan allí su domicilio y, en mayo de 2025, obtienen una sentencia de divorcio. Ambos reconocen que dejaron de convivir hace cuatro años. Vuelven a Chile y piden que esa sentencia produzca efectos aquí.',
   enunciado='¿Producirá efectos en Chile esa sentencia de divorcio? Fundamente.',
-  respuesta='No. El art. 83 de la Ley de Matrimonio Civil desconoce valor a las sentencias de divorcio obtenidas en fraude a la ley chilena. Se entiende que hay fraude cuando el divorcio se declaró bajo una jurisdicción distinta de la chilena pese a que los cónyuges tuvieron domicilio en Chile durante cualquiera de los tres años anteriores a la sentencia, si ambos aceptan que su convivencia cesó al menos ese lapso (o durante cualquiera de los cinco años anteriores, si discrepan sobre el plazo de cese).\n\nGabriela y Rodrigo están de acuerdo en el cese y tuvieron domicilio en Chile hasta enero de 2025, dentro de los tres años anteriores a la sentencia de mayo de 2025. Es el caso que la norma considera fraudulento: cada paso (trasladarse, fijar domicilio, divorciarse allá) es en apariencia lícito, pero juntos buscan eludir la ley chilena.',
+  respuesta='No. El art. 83 de la Ley de Matrimonio Civil desconoce valor a las sentencias de divorcio obtenidas en fraude a la ley chilena. Se entiende que hay fraude cuando el divorcio se declaró bajo una jurisdicción distinta de la chilena pese a que los cónyuges tuvieron domicilio en Chile durante cualquiera de los tres años anteriores a la sentencia, si ambos aceptan que su convivencia cesó al menos ese lapso (o durante cualquiera de los cinco años anteriores, si discrepan sobre el plazo de cese).\n\nGabriela y Horacio están de acuerdo en el cese y tuvieron domicilio en Chile hasta enero de 2025, dentro de los tres años anteriores a la sentencia de mayo de 2025. Es el caso que la norma considera fraudulento: cada paso (trasladarse, fijar domicilio, divorciarse allá) es en apariencia lícito, pero juntos buscan eludir la ley chilena.',
   elementos=[
    ('El art. 83 de la Ley de Matrimonio Civil desconoce las sentencias de divorcio obtenidas en fraude a la ley chilena',
     ['83', 'matrimonio civil', 'fraude a la ley', 'desconoce valor', 'no se reconoce'],
@@ -407,16 +407,16 @@ ITEMS = [
   respaldo=['IV.F.2']),
 
  dict(sub='T26.1',
-  caso='Joaquín les debe $60.000.000 a varios proveedores, que ya le anunciaron que lo demandarán. Para que no le embarguen nada, le regala su casa a su hijo y su camioneta a su hermano, y ambos saben para qué lo hace. Ningún tribunal ha abierto un procedimiento concursal en su contra (el juicio en que se reúnen todos los acreedores de un deudor insolvente y se le quita la administración de sus bienes). Uno de los proveedores consulta qué sanción tienen esas donaciones.',
+  caso='Remigio les debe $60.000.000 a varios proveedores, que ya le anunciaron que lo demandarán. Para que no le embarguen nada, le regala a su hijo sus acciones en una sociedad pesquera y a su hermano su lancha, y ambos saben para qué lo hace. Ningún tribunal ha abierto un procedimiento concursal en su contra (el juicio en que se reúnen todos los acreedores de un deudor insolvente y se le quita la administración de sus bienes). Uno de los proveedores consulta qué sanción tienen esas donaciones.',
   enunciado='¿Qué sanción corresponde a las donaciones? ¿Cambiaría la respuesta si ya se hubiera abierto el procedimiento concursal?',
-  respuesta='No hay una sanción única para el acto en fraude a la ley: según la hipótesis, puede ser inoponible, nulo o dar derecho a indemnización, y para los casos que la ley no normó la doctrina discute. En el fraude a los acreedores conviene mirar el caso concreto.\n\nMientras no se abra un concurso, el espíritu general de la legislación apunta a la inoponibilidad, sobre todo el art. 2468, que consagra la acción pauliana: las donaciones siguen siendo válidas entre Joaquín y sus parientes, pero sin efecto frente a los proveedores, que pueden alegar la inoponibilidad.\n\nSi el concurso ya estuviera abierto, la respuesta cambia: el deudor queda desasido de sus bienes y la ley prohíbe derechamente los actos de enajenación, así que la sanción pasa a ser la nulidad (arts. 1578 Nº 3 y 2467).\n\nEn ambos escenarios queda abierta, además, la indemnización de los perjuicios que cause el fraude (arts. 1662 y 2317).',
+  respuesta='No hay una sanción única para el acto en fraude a la ley: según la hipótesis, puede ser inoponible, nulo o dar derecho a indemnización, y para los casos que la ley no normó la doctrina discute. En el fraude a los acreedores conviene mirar el caso concreto.\n\nMientras no se abra un concurso, el espíritu general de la legislación apunta a la inoponibilidad, sobre todo el art. 2468, que consagra la acción pauliana: las donaciones siguen siendo válidas entre Remigio y sus parientes, pero sin efecto frente a los proveedores, que pueden alegar la inoponibilidad.\n\nSi el concurso ya estuviera abierto, la respuesta cambia: el deudor queda desasido de sus bienes y la ley prohíbe derechamente los actos de enajenación, así que la sanción pasa a ser la nulidad (arts. 1578 Nº 3 y 2467).\n\nEn ambos escenarios queda abierta, además, la indemnización de los perjuicios que cause el fraude (arts. 1662 y 2317).',
   elementos=[
    ('Sin concurso, la sanción es la inoponibilidad (acción pauliana, art. 2468)',
     ['inoponibilidad', 'inoponibles', '2468', 'pauliana', 'revocatoria'],
     '¿Qué remedio da la ley a los acreedores mientras el deudor conserva la administración de sus bienes?'),
    ('Las donaciones siguen siendo válidas, pero sin efecto frente a los proveedores',
     ['siguen siendo validas', 'validas entre', 'sin efecto frente', 'no les afectan', 'frente a los proveedores'],
-    '¿Qué pasa con las donaciones entre Joaquín y sus parientes?'),
+    '¿Qué pasa con las donaciones entre Remigio y sus parientes?'),
    ('Abierto el concurso, la sanción pasa a ser la nulidad (arts. 1578 Nº 3 y 2467)',
     ['nulidad', 'nulas', '1578', '2467', 'desasido'],
     '¿Qué cambia cuando el deudor ya perdió la administración de sus bienes?'),

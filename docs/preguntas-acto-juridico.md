@@ -797,7 +797,17 @@ equivocada que aprobaba (`aj-det-196`: "no garantizan" y "no valen" calzaban
 con "garantizan... aunque no haya boda") y se cambió, junto con su gemela
 `aj-aplic-195`. **Ojo con las palabras clave que empiezan con "no"**: en las
 clasificaciones la respuesta equivocada suele tener un "no" cerca de la misma
-palabra. En MC: correcta 6/5/5/6 por letra (contando el borrador), semi
+palabra. **Pendiente para decidir con Laura (límite de la app, no de la
+tanda):** una prueba con respuestas que dicen lo contrario con las mismas
+palabras ("es traslaticia, no declarativa") aprobó en 12 de 15, porque
+`keywordPresente()` no distingue "es" de "no es"; afecta a todas las tandas y
+solo se arregla enseñándole a la app a detectar negaciones. Revisión antes de
+entregar (ya cargada): `aj-mc-195` (solo el arriendo venía sin entrega; ahora
+se entregan las llaves), `aj-mc-189` (la correcta pasó de cobrar rentas a
+contratar un seguro), `aj-aplic-194` (el banco dice algo claramente
+equivocado), los bienes donados de `aj-aplic-202` y `aj-mc-204` (se parecían
+al ejemplo del Gastón) y 21 nombres que el manual usa en sus ejemplos
+(**revisar los nombres contra todo el manual, no solo la sección**). En MC: correcta 6/5/5/6 por letra (contando el borrador), semi
 correcta 6/5/7/4, la más larga en 5 de 22 (al principio era 12 de 19: se
 acortaron las correctas), "siempre" y "todo" también en correctas, y **tres
 en negativo** (`aj-mc-186`, `189`, `195`). Fronteras: formalidades (tema 17),

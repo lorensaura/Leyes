@@ -4,7 +4,7 @@
 # opciones "Conclusión: razón", una semi correcta (antes 001 y 003 no la tenían y la correcta se
 # adivinaba por descarte), sin comillas simples. Además: el caso de 002 era el ejemplo del manual
 # (las hermanas que venden juntas) con otros nombres, y se cambió por otra estructura (varios
-# compradores que contratan un servicio); el de 003 decía cuánto podía pagar Matías si Rosa vivía
+# compradores que contratan un servicio); el de 003 decía cuánto podía pagar Tadeo si Aurora vivía
 # poco o mucho, que es la calificación que la alumna debe hacer, y se quitó. Se cargan con
 # subir_eval.py lote_mc9p --actualizar (conservan su id); los casos de 002 y 003 se parchan antes
 # en Airtable por su id. La posición de la correcta se reparte junto con lote_mc9.py.
@@ -49,17 +49,17 @@ ITEMS = [
   respaldo=['I.8.1']),
 
  dict(sub='T05.03',
-  caso='Rosa, de 78 años, transfiere a su sobrino Matías la propiedad de un departamento. A cambio, Matías se obliga a pagarle una pensión de $500.000 mensuales mientras ella viva.',
+  caso='Aurora, de 78 años, transfiere a su sobrino Tadeo la propiedad de un departamento. A cambio, Tadeo se obliga a pagarle una pensión de $500.000 mensuales mientras ella viva.',
   enunciado='¿Cómo se clasifica este acto, atendiendo al beneficio que reciben las partes?',
   opciones=[
-   ('Oneroso aleatorio: el equivalente depende de cuánto viva Rosa.',
-    'CORRECTO. Ambas partes se benefician y se gravan recíprocamente (art. 1440), pero el equivalente de lo que cada una recibe depende de un hecho incierto, la duración de la vida de Rosa. Es la estructura de la renta vitalicia, ejemplo de acto aleatorio.'),
-   ('Oneroso aleatorio: Matías no sabe cuánto vale el departamento.',
-    SEMI + 'el valor del departamento se puede tasar. Lo incierto es cuánto tiempo pagará Matías la pensión, porque depende de la vida de Rosa.'),
+   ('Oneroso aleatorio: el equivalente depende de cuánto viva Aurora.',
+    'CORRECTO. Ambas partes se benefician y se gravan recíprocamente (art. 1440), pero el equivalente de lo que cada una recibe depende de un hecho incierto, la duración de la vida de Aurora. Es la estructura de la renta vitalicia, ejemplo de acto aleatorio.'),
+   ('Oneroso aleatorio: Tadeo no sabe cuánto vale el departamento.',
+    SEMI + 'el valor del departamento se puede tasar. Lo incierto es cuánto tiempo pagará Tadeo la pensión, porque depende de la vida de Aurora.'),
    ('Oneroso conmutativo: cada parte da algo a cambio de lo que recibe.',
     'Incorrecto. Acierta en que es oneroso, pero en el acto conmutativo la ventaja se mira como equivalente a lo entregado. Aquí el equivalente depende de un hecho incierto.'),
-   ('Gratuito: Rosa transfiere un bien de alto valor a un familiar.',
-    'Incorrecto. En el acto gratuito solo una parte recibe una ventaja sin dar nada a cambio; aquí Matías también se grava, al obligarse a pagar la pensión (art. 1440).')],
+   ('Gratuito: Aurora transfiere un bien de alto valor a un familiar.',
+    'Incorrecto. En el acto gratuito solo una parte recibe una ventaja sin dar nada a cambio; aquí Tadeo también se grava, al obligarse a pagar la pensión (art. 1440).')],
   correcta='A',
   articulos='1440',
   objetivo='Evaluar si el alumno distingue gratuito de oneroso por el beneficio de ambas partes, y dentro de lo oneroso, conmutativo de aleatorio según si el equivalente depende de un hecho incierto.',
