@@ -699,7 +699,7 @@ ante "la ley nunca lo presume") y palabras sueltas ("testamento",
 "herencia"), y se cambiaron. En MC, correcta 8/8/7/8 por letra, la más
 larga en 10 de 31, la semi correcta también rotada de letra (la A tiene la
 conclusión correcta en 16 de 31), "siempre" y "nunca" también en correctas; ninguna en
-negativo hasta que Laura opine de `aj-mc-110`. Decisiones: casos con
+negativo (Laura aprobó el formato después, el 2026-11-29: ver Reglas). Decisiones: casos con
 hechos (no "doloso", "grave", "lesión enorme"); la sanción de la fuerza
 física, la simple mentira, la fuerza injusta de la doctrina moderna y la
 persona querida que el art. 1456 no nombra van como discutidos; el art.
@@ -998,6 +998,17 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   punto o su escenario ya esté en otro tipo. La redundancia se controla
   solo dentro del mismo tipo. El tope de cada tipo lo fija la regla de
   cantidad, no lo que ya cubren los demás.
+- **Preguntas en negativo en Discriminación MC (Laura, 2026-11-29):** le
+  gusta el formato ("¿cuál NO tiene objeto ilícito?", `aj-mc-110`) y pidió
+  más desde la tanda 7, unas pocas por tanda. Pero la primera versión de la
+  110 era obvia: hechos como "embargada sin consentimiento" o un "tribunal"
+  entre comillas que ninguna ley reconoce se descartan sin saber derecho.
+  **Regla:** todos los hechos del caso deben parecer actos corrientes y
+  razonables (un precio, un pariente, una firma de conformidad); lo que los
+  hace ilícitos o válidos tiene que saberlo la alumna, no leerse en la
+  redacción. La 110 se rehízo así el 2026-11-29 (Inés, Pedro con la
+  conformidad de la abuela, Gabriel y la ruleta, Rosa y el derecho de
+  habitación) y se actualizó en Airtable.
 - **Opciones "semi correctas" (Laura, 2026-11-28):** le gustan mucho las
   opciones que llegan a la conclusión correcta por un camino equivocado
   (`aj-mc-020`); seguir usándolas en Discriminación MC y Alternativas.
