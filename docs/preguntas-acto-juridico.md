@@ -734,16 +734,27 @@ en "Condición: concepto y clasificaciones". Las clasificaciones (tema 5)
 van en la tanda 8, como dice el calendario. Índice:
 `DERECHO LIBRE/Informes/Informe_AJ_tanda7_Cap1_modalidades.html`, con los
 cuatro informes (10 "Qué revisar" en cada uno, 40 en total) y el de antes y
-después del borrador. Prueba propia en una muestra de 21 de los tres tipos
+después del borrador. Prueba propia en una muestra de 22 de los tres tipos
 escritos (correctas en palabras propias aprueban, equivocadas con el
 vocabulario del tema no; dos elementos de Justificación se endurecieron
 porque una enumeración en el grupo equivocado sacaba 2 de 3). En MC:
 correcta 8/7/7/8 por letra, semi correcta 7/8/8/7 (cada letra con la
-conclusión correcta en 15 de 30), la más larga en 9 de 30, absolutas
+conclusión correcta en 15 de 30), la más larga en 8 de 30, absolutas
 también en correctas, y **tres en negativo** (`aj-mc-157`, `173`, `179`).
 Decisiones: los casos no usan ni los ejemplos ni los **nombres** de las
-personas de los ejemplos del manual (se cambiaron Gonzalo, Rocío,
-Cristóbal, Constanza y Diego después de cargar); la condición suspensiva
+personas de los ejemplos del manual. Una revisión después de cargar
+encontró nombres (Gonzalo, Rocío, Cristóbal, Constanza, Diego) y, peor,
+**ejemplos del manual con otros nombres** (testimonio comprado del Maxi,
+la donación de Gonzalo y la Antonia, los tres modos de VI.C.3, la tía que
+muere antes de cierta edad): se rehicieron y se parcharon en Airtable.
+**Control nuevo:** comparar los hechos del caso con los ejemplos de la
+sección (no solo los nombres); un script temporal busca además frases de 4
+palabras compartidas con el manual. También se cambió `aj-mc-157` (la
+caminata se descartaba sin saber derecho) por "¿cuál NO es un acto
+jurídico?" con cuatro conductas con efectos jurídicos, se quitaron unas
+comillas que delataban la cláusula en `aj-mc-179`, y la vaca muerta de
+`aj-mc-173` pasó a un auto quemado (Nulidad ya tiene un caballo muerto en
+MC, `aj-mc-021`); la condición suspensiva
 meramente potestativa del deudor va como "nula, según la jurisprudencia"
 sin citar el art. 1478, que el manual no trae; el art. 1802 como elemento
 accidental que afecta la existencia; no se preguntan los argumentos sobre

@@ -42,20 +42,20 @@ ITEMS = [
 
  # T01.2 Hechos jurídicos (0 exámenes: 1). En negativo.
  dict(sub='T01.2',
-  caso='Cuatro cosas que le pasan a Joaquín un mismo día en Talca: nace su hija; sale a caminar una hora por el parque; compra pan en el almacén de la esquina; y muere su abuelo, de quien es heredero.',
-  enunciado='¿Cuál de estos hechos NO es un hecho jurídico?',
+  caso='Cuatro cosas que hace Joaquín un mismo día en Talca: compra pan en el almacén de la esquina; firma su testamento ante notario; choca por descuido el auto estacionado de un vecino; y acepta la herencia de su abuelo, que murió el mes pasado.',
+  enunciado='¿Cuál de estas conductas NO es un acto jurídico?',
   opciones=[
-   ('La caminata: es un simple hecho material, sin ninguna consecuencia para el derecho.',
-    'CORRECTO. Un hecho es jurídico cuando tiene consecuencias para el derecho; si no las tiene, es un simple hecho material. El nacimiento y la muerte son hechos jurídicos naturales, y la compra del pan es un acto jurídico, un hecho humano y lícito.'),
-   ('La caminata: solo los hechos de la naturaleza son hechos jurídicos.',
-    SEMI + 'los hechos jurídicos pueden ser naturales o humanos. La compra del pan es un hecho humano, y es jurídico: es un acto jurídico.'),
-   ('El nacimiento: lo produce la naturaleza y no la voluntad de una persona.',
-    'Incorrecto. Los hechos de la naturaleza también son hechos jurídicos si tienen consecuencias para el derecho, y el nacimiento marca el comienzo de la existencia legal.'),
-   ('La compra del pan: es un acto tan menor que el derecho no lo toma en cuenta.',
-    'Incorrecto. La compra del pan es una compraventa: un hecho humano y lícito que produce efectos jurídicos, es decir, un acto jurídico.')],
+   ('El choque: es un hecho humano ilícito, aunque obligue a indemnizar.',
+    'CORRECTO. El acto jurídico es un hecho jurídico humano y lícito. El choque causado por descuido también tiene consecuencias jurídicas (la obligación de indemnizar), pero es un hecho ilícito, un cuasidelito. La compra, el testamento y la aceptación de la herencia son actos jurídicos.'),
+   ('El choque: no hubo ningún contrato entre Joaquín y su vecino.',
+    SEMI + 'no solo los contratos son actos jurídicos: el testamento y la aceptación de la herencia también lo son. El choque no lo es porque es un hecho ilícito.'),
+   ('El testamento: es unilateral, y solo los contratos son actos jurídicos.',
+    'Incorrecto. El testamento es un acto jurídico unilateral: un hecho humano y lícito que produce los efectos queridos por su autor.'),
+   ('La aceptación: la herencia la produce la muerte, un hecho natural.',
+    'Incorrecto. La muerte del abuelo es un hecho natural, pero aceptar la herencia es una manifestación de voluntad de Joaquín: un acto jurídico.')],
   correcta='A',
   articulos='',
-  objetivo='Evaluar si el alumno distingue el simple hecho material de los hechos jurídicos naturales y humanos.',
+  objetivo='Evaluar si el alumno sabe que el acto jurídico es un hecho humano lícito y lo distingue del hecho ilícito (pregunta en negativo).',
   respaldo=['I.3']),
 
  # T01.3 Acto jurídico y negocio jurídico (0 exámenes: 1)
@@ -323,14 +323,14 @@ ITEMS = [
 
  # T04.1 Doctrina de los requisitos de existencia y de validez (14 exámenes: 4). La primera en negativo.
  dict(sub='T04.1',
-  caso='Tres ventas en Los Ángeles: Lucía, de 16 años, compra una bicicleta sin autorización de sus padres; Mario vende una vaca que, sin que ninguno de los dos lo supiera, había muerto esa mañana; y Sonia vende su departamento firmando un documento privado con el comprador.',
+  caso='Tres ventas en Los Ángeles: Lucía, de 16 años, compra una bicicleta sin autorización de sus padres; Mario vende un auto que, sin que ninguno de los dos lo supiera, se había quemado entero esa madrugada; y Sonia vende su departamento firmando un documento privado con el comprador.',
   enunciado='Según la doctrina que distingue requisitos de existencia y de validez, ¿en cuál de estas ventas NO falta un requisito de existencia?',
   opciones=[
    ('La de Lucía: la capacidad es un requisito de validez, no de existencia.',
     'CORRECTO. Los requisitos de existencia son la voluntad, el objeto, la causa y, para algunos, las solemnidades de existencia. A la venta de Mario le falta el objeto y a la de Sonia la solemnidad (la escritura pública). La de Lucía nace, aunque expuesta a la nulidad.'),
    ('La de Lucía: los menores pueden comprar libremente cualquier mueble.',
     SEMI + 'Lucía es incapaz. No falta un requisito de existencia porque la capacidad es de validez: el acto nace, pero viciado.'),
-   ('La de Mario: la vaca existió hasta muy poco antes de la venta.',
+   ('La de Mario: el auto existió hasta muy poco antes de la venta.',
     'Incorrecto. Lo que importa es que la cosa no existía al celebrarse la venta: falta el objeto, requisito de existencia.'),
    ('La de Sonia: para vender basta el acuerdo en la cosa y el precio.',
     'Incorrecto. La venta de un inmueble exige escritura pública, una solemnidad que para esta doctrina es requisito de existencia.')],
@@ -374,7 +374,7 @@ ITEMS = [
   respaldo=['I.7.1']),
 
  dict(sub='T04.1',
-  caso='Dos contratos firmados en Valdivia: en uno, Marta se obliga a entregar "algo", sin ninguna otra precisión; en el otro, Damián se obliga a pagar $3.000.000 a cambio de un testimonio falso en un juicio.',
+  caso='Dos contratos firmados en Valdivia: en uno, Marta se obliga a entregar "algo", sin ninguna otra precisión; en el otro, Damián se obliga a pagarle $3.000.000 a su primo a cambio de los derechos que al primo le corresponderán en la herencia de su madre, que está viva.',
   enunciado='Según la doctrina que distingue requisitos de existencia y de validez, ¿qué sanción tiene cada contrato?',
   opciones=[
    ('Inexistente el primero y nulo el segundo: falta objeto y falta licitud.',
@@ -427,7 +427,7 @@ ITEMS = [
   respaldo=['VI.A.2.4']),
 
  dict(sub='T29.1',
-  caso='Cuatro actos con un plazo o una condición, en Temuco: Carla arrienda una oficina hasta diciembre; Javier le dona un auto a su sobrino si se titula; Ester acepta la herencia de su padre, pero "a partir del próximo año"; y Mateo compra un terreno pagando el precio en un año.',
+  caso='Cuatro actos con un plazo o una condición, en Temuco: Carla arrienda una oficina hasta diciembre; Javier le dona un auto a su sobrino si se titula; Ester acepta la herencia de su padre a contar del próximo año; y Mateo compra un terreno pagando el precio en un año.',
   enunciado='¿Cuál de estos actos NO admite una modalidad?',
   opciones=[
    ('La de Ester: la aceptación de una herencia no admite condición ni plazo.',
@@ -532,16 +532,16 @@ ITEMS = [
   respaldo=['VI.C.1']),
 
  dict(sub='T29.4',
-  caso='Doña Teresa deja en su testamento $15.000.000 a su nieto "para que se compre un auto y vaya más cómodo al trabajo". El testamento no dice nada más. El nieto gasta el dinero en un viaje.',
-  enunciado='¿Qué consecuencia tiene que el nieto no se compre el auto?',
+  caso='Doña Teresa deja en su testamento a su nieto una parcela en Olmué "para que construya ahí su casa y viva tranquilo". El testamento no dice nada más. El nieto vende la parcela.',
+  enunciado='¿Qué consecuencia tiene que el nieto no construya su casa en la parcela?',
   opciones=[
    ('Ninguna: el modo en su solo beneficio no lo obliga (art. 1092).',
     'CORRECTO. Si el modo está establecido únicamente en beneficio del propio asignatario, no genera ninguna obligación, salvo que se haya pactado cláusula resolutoria (art. 1092).'),
    ('Ninguna: el incumplimiento de un modo nunca tiene consecuencias.',
     SEMI + 'quien se beneficia con un modo puede exigir su cumplimiento ante los tribunales. Aquí no hay consecuencias porque el modo beneficia solo al nieto.'),
-   ('Pierde el dinero: todo modo lleva cláusula resolutoria.',
+   ('Pierde la parcela: todo modo lleva cláusula resolutoria.',
     'Incorrecto. La cláusula resolutoria no se presume: si el testador no la expresa, la asignación no la lleva (art. 1090).'),
-   ('Debe devolver el dinero, con intereses, a los herederos.',
+   ('Debe pagarles a los herederos el valor de la parcela.',
     'Incorrecto. El modo en beneficio exclusivo del asignatario no lo obliga, y sin cláusula resolutoria no hay restitución (arts. 1090 y 1092).')],
   correcta='A',
   articulos='1090, 1092',
@@ -590,6 +590,6 @@ INFORME = dict(
 INFORME['cobertura'] = [(it['objetivo'].replace('Evaluar si el alumno ', '').rstrip('.'), it['sub']) for it in ITEMS]
 
 # Datos del informe (agregados al armar la tanda 7)
-INFORME['revisar'] = [('aj-mc-157', 'En negativo: ¿cuál NO es un hecho jurídico? Los cuatro hechos son corrientes (nacer, caminar, comprar pan, morir).'), ('aj-mc-173', 'En negativo: ¿en cuál NO falta un requisito de existencia? Una menor que compra, una vaca muerta sin que nadie lo sepa, una venta por documento privado.'), ('aj-mc-179', 'En negativo: ¿cuál NO admite una modalidad? Un arriendo, una donación, una aceptación de herencia y una compra, todos con plazo o condición.'), ('aj-mc-163', 'Tarjeta enviada con "si no la devuelve, acepta": se resuelve con "nadie está obligado a obligarse" (el silencio es del tema 6).'), ('aj-mc-168', 'Comodato que degenera en arrendamiento por el pago.'), ('aj-mc-169', 'Defecto oculto de un departamento: el saneamiento rige en silencio. No se preguntan los requisitos del vicio redhibitorio.'), ('aj-mc-176', 'Falta de objeto frente a objeto ilícito. La semi correcta dice que ambos se ratifican (la nulidad absoluta no se ratifica).'), ('aj-mc-178', 'Condición suspensiva meramente potestativa del deudor y resolutoria del mismo tipo.'), ('aj-mc-182', 'Pago antes del plazo (art. 1495). La semi correcta dice que lo pagado por error nunca se devuelve.'), ('aj-mc-185', 'Modo en beneficio exclusivo del asignatario (art. 1092).')]
-INFORME['avisos'] = ['<b>Tanda 7, Capítulo I y modalidades:</b> concepto de acto jurídico y hechos jurídicos (tema 1), autonomía de la voluntad (tema 2), elementos del acto (tema 3), requisitos de existencia y de validez (tema 4) y modalidades (tema 29). 114 preguntas nuevas entre los cuatro tipos, más 6 del borrador del 7 de octubre reescritas. Este informe es el de un tipo; los otros están en la página índice de la tanda.', '<b>Las clasificaciones de los actos (tema 5) no están aquí:</b> van en la tanda 8, con el fraude a la ley, según el calendario.', '<b>Cantidad:</b> 4 en el único subtema con 10 o más exámenes (requisitos de existencia y de validez, 14) y 2 en el resto, salvo 1 en los cuatro subtemas muy chicos (la teoría del acto en el Código, hechos jurídicos, acto y negocio jurídico, doctrina de los requisitos de eficacia). 30 por tipo, contando las del borrador.', '<b>Revisión de 1 de cada 3:</b> la lista "Qué revisar" tiene 10 de las de este informe. Con lo que encuentres hago una pasada por las 120.', '<b>Escenarios propios:</b> ningún caso usa los ejemplos del manual (don Pato y su huerto, el quincho del Nacho, la Coni y el Kevin, la Vale y el Mati, la carpa del tío Hernán, la Jose y el Tomi, el Kike y el Lucas, el tío Walter, Gonzalo y la Antonia, Bastián y la Fernanda, la estatua, las escuelas, Camila, Constanza, la sobrina de don Hernán, el lago Llanquihue, el Maxi y el Pipe).', '<b>Puntos discutidos presentados como tales:</b> el propósito del acto jurídico (jurídico o práctico), la solemnidad como requisito aparte o como forma de la voluntad, y las dos doctrinas sobre los requisitos (existencia y validez, o solo eficacia). La condición suspensiva meramente potestativa del deudor va como "nula, según la jurisprudencia", sin citar artículos que el manual no trae.', '<b>Fronteras:</b> los argumentos del Código sobre la inexistencia y sus diferencias con la nulidad son del tema 20 (tanda 10), y los efectos de la condición resolutoria tácita, de la resolución (tema 27); aquí no se preguntan.', '<b>Tres preguntas en negativo</b> (<code>aj-mc-157</code>, <code>173</code> y <code>179</code>), como pediste: todos los hechos parecen actos corrientes, y lo que distingue a la correcta tiene que saberlo la alumna.', '<b>Posición de la correcta:</b> 8 en A, 7 en B, 7 en C y 8 en D. La semi correcta también rota (7, 8, 8 y 7), de modo que cada letra tiene la conclusión correcta en 15 de 30.', '<b>Pistas de forma controladas:</b> la correcta es la opción más larga en 9 de 30 (por azar serían 7 u 8), y "siempre", "nunca", "solo", "todo" y "cualquier" aparecen también en opciones correctas.']
+INFORME['revisar'] = [('aj-mc-157', 'En negativo: ¿cuál NO es un acto jurídico? Las cuatro conductas tienen efectos jurídicos (comprar pan, testar, chocar por descuido, aceptar una herencia), así que no se descarta ninguna sin saber derecho.'), ('aj-mc-173', 'En negativo: ¿en cuál NO falta un requisito de existencia? Una menor que compra, un auto que se quemó sin que nadie lo supiera, una venta por documento privado.'), ('aj-mc-179', 'En negativo: ¿cuál NO admite una modalidad? Un arriendo, una donación, una aceptación de herencia y una compra, todos con plazo o condición.'), ('aj-mc-163', 'Tarjeta enviada con "si no la devuelve, acepta": se resuelve con "nadie está obligado a obligarse" (el silencio es del tema 6).'), ('aj-mc-168', 'Comodato que degenera en arrendamiento por el pago: es la misma estructura del ejemplo del manual (no hay otra forma de mostrarlo), con otro escenario.'), ('aj-mc-169', 'Defecto oculto de un departamento: el saneamiento rige en silencio. No se preguntan los requisitos del vicio redhibitorio.'), ('aj-mc-176', 'Falta de objeto frente a objeto ilícito. La semi correcta dice que ambos se ratifican (la nulidad absoluta no se ratifica).'), ('aj-mc-178', 'Condición suspensiva meramente potestativa del deudor y resolutoria del mismo tipo.'), ('aj-mc-182', 'Pago antes del plazo (art. 1495). La semi correcta dice que lo pagado por error nunca se devuelve.'), ('aj-mc-185', 'Modo en beneficio exclusivo del asignatario (art. 1092).')]
+INFORME['avisos'] = ['<b>Tanda 7, Capítulo I y modalidades:</b> concepto de acto jurídico y hechos jurídicos (tema 1), autonomía de la voluntad (tema 2), elementos del acto (tema 3), requisitos de existencia y de validez (tema 4) y modalidades (tema 29). 114 preguntas nuevas entre los cuatro tipos, más 6 del borrador del 7 de octubre reescritas. Este informe es el de un tipo; los otros están en la página índice de la tanda.', '<b>Las clasificaciones de los actos (tema 5) no están aquí:</b> van en la tanda 8, con el fraude a la ley, según el calendario.', '<b>Cantidad:</b> 4 en el único subtema con 10 o más exámenes (requisitos de existencia y de validez, 14) y 2 en el resto, salvo 1 en los cuatro subtemas muy chicos (la teoría del acto en el Código, hechos jurídicos, acto y negocio jurídico, doctrina de los requisitos de eficacia). 30 por tipo, contando las del borrador.', '<b>Revisión de 1 de cada 3:</b> la lista "Qué revisar" tiene 10 de las de este informe. Con lo que encuentres hago una pasada por las 120.', '<b>Escenarios propios:</b> ningún caso usa los ejemplos del manual ni los nombres de sus personajes (don Pato y su huerto, el quincho del Nacho, la Coni y el Kevin, la Vale y el Mati, la carpa del tío Hernán, la Jose y el Tomi, el Kike y el Lucas, el tío Walter, Gonzalo y la Antonia, Bastián y la Fernanda, la estatua, las escuelas, Camila, Constanza, la sobrina de don Hernán, el lago Llanquihue, el Maxi y el Pipe). Donde el punto admite una sola estructura (el préstamo gratuito que pasa a ser arriendo porque se paga, la permuta que las partes llaman compraventa), el escenario es otro, pero la estructura es la del manual.', '<b>Puntos discutidos presentados como tales:</b> el propósito del acto jurídico (jurídico o práctico), la solemnidad como requisito aparte o como forma de la voluntad, y las dos doctrinas sobre los requisitos (existencia y validez, o solo eficacia). La condición suspensiva meramente potestativa del deudor va como "nula, según la jurisprudencia", sin citar artículos que el manual no trae.', '<b>Fronteras:</b> los argumentos del Código sobre la inexistencia y sus diferencias con la nulidad son del tema 20 (tanda 10), y los efectos de la condición resolutoria tácita, de la resolución (tema 27); aquí no se preguntan.', '<b>Tres preguntas en negativo</b> (<code>aj-mc-157</code>, <code>173</code> y <code>179</code>), como pediste: todos los hechos parecen actos corrientes, y lo que distingue a la correcta tiene que saberlo la alumna.', '<b>Posición de la correcta:</b> 8 en A, 7 en B, 7 en C y 8 en D. La semi correcta también rota (7, 8, 8 y 7), de modo que cada letra tiene la conclusión correcta en 15 de 30.', '<b>Pistas de forma controladas:</b> la correcta es la opción más larga en 8 de 30 (por azar serían 7 u 8), y "siempre", "nunca", "solo", "todo" y "cualquier" aparecen también en opciones correctas.']
 INFORME['redundancia'] = 'Dentro de este tipo, ninguna pregunta repite el punto de otra. Entre tipos sí hay puntos repetidos, por la decisión del 28 de noviembre.'
