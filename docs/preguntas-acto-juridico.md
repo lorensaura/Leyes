@@ -10,7 +10,7 @@
 
 ## Estado por capítulo
 
-**Dónde quedó (al 2026-11-28). Lo último (revisión de Laura y pasada por
+**Dónde quedó (al 2026-11-29). Lo último (revisión de Laura y pasada por
 toda Nulidad) está commiteado en la rama `worktree-aj-ejemplos-error`,
 por fusionar a `main` con GitHub Desktop. El contenido vive en Airtable,
 así que no depende del repo:**
@@ -32,6 +32,8 @@ así que no depende del repo:**
   ineficacia en general y ratificación (111)** y **tanda 5, Objeto y
   objeto ilícito (128)**: cargadas el 2026-11-28, sin publicar,
   esperando la revisión de Laura (detalle en "Siguiente paso exacto").
+  **Tanda 6, Dolo, fuerza y lesión (124)**: cargada el 2026-11-29, sin
+  publicar, esperando la revisión de Laura.
 - **Conexiones con otras materias:** 61, en Airtable (tabla Conexiones).
 - **Alternativas y Memorice de definiciones:** pendientes (ver "Por acordar").
 - **Infraestructura nueva (2026-10-09 y 10):** corrección flexible en la
@@ -192,19 +194,19 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Error en la persona | II.A.5.3 (iv) | | 12 | 4 | 4 | 4 | 4 | · | 3 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Error en actos bilaterales y unilaterales | II.A.5.4-5.5 | | · | 2 | 2 | 2 | 2 | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Error común | II.A.5.6 | | 2 | 2 | 2 | 2 | 2 | · | 1 | · | · |
-| **10. Dolo** | II.A.6 | **Alta** | **22 (27%)** | **·** | **·** | **·** | **·** | **·** | **11** | **·** | **3** |
-| &nbsp;&nbsp;&nbsp;Concepto de dolo, sus ámbitos y elementos | II.A.6.1 | | 7 | · | · | · | · | · | 2 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Clases de dolo (bueno/malo, positivo/negativo, principal/incidental) | II.A.6.2 | | 5 | · | · | · | · | · | 3 | · | · |
-| &nbsp;&nbsp;&nbsp;Cuándo vicia el consentimiento (bilaterales y unilaterales) | II.A.6.3 | | 10 | · | · | · | · | · | 1 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Prueba del dolo | II.A.6.4 | | · | · | · | · | · | · | 2 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Condonación o renuncia del dolo | II.A.6.5 | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Sanción del dolo y acción de dolo | II.A.6.6-6.7 | | 3 | · | · | · | · | · | 2 | · | · |
-| **11. Fuerza** | II.A.7 | **Media** | **17 (21%)** | **·** | **·** | **·** | **·** | **·** | **8** | **1** | **3** |
-| &nbsp;&nbsp;&nbsp;Concepto y clases de fuerza (física y moral) | II.A.7.1-7.2 | | 5 | · | · | · | · | · | 1 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Requisitos: injusta, grave y determinante | II.A.7.3 | | 8 | · | · | · | · | · | 3 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Persona que ejerce la fuerza | II.A.7.4 | | 2 | · | · | · | · | · | 2 | 1 | 1 |
-| &nbsp;&nbsp;&nbsp;Prueba, efectos y prescripción de la acción | II.A.7.5-7.7 | | 1 | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Temor reverencial | II.A.7.8 | | · | · | · | · | · | · | 1 | · | · |
+| **10. Dolo** | II.A.6 | **Alta** | **22 (27%)** | **13** | **13** | **13** | **13** | **·** | **11** | **·** | **3** |
+| &nbsp;&nbsp;&nbsp;Concepto de dolo, sus ámbitos y elementos | II.A.6.1 | | 7 | 2 | 2 | 2 | 2 | · | 2 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Clases de dolo (bueno/malo, positivo/negativo, principal/incidental) | II.A.6.2 | | 5 | 2 | 2 | 2 | 2 | · | 3 | · | · |
+| &nbsp;&nbsp;&nbsp;Cuándo vicia el consentimiento (bilaterales y unilaterales) | II.A.6.3 | | 10 | 4 | 4 | 4 | 4 | · | 1 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Prueba del dolo | II.A.6.4 | | · | 2 | 2 | 2 | 2 | · | 2 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Condonación o renuncia del dolo | II.A.6.5 | | · | 1 | 1 | 1 | 1 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Sanción del dolo y acción de dolo | II.A.6.6-6.7 | | 3 | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| **11. Fuerza** | II.A.7 | **Media** | **17 (21%)** | **10** | **10** | **10** | **10** | **·** | **8** | **1** | **3** |
+| &nbsp;&nbsp;&nbsp;Concepto y clases de fuerza (física y moral) | II.A.7.1-7.2 | | 5 | 2 | 2 | 2 | 2 | · | 1 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Requisitos: injusta, grave y determinante | II.A.7.3 | | 8 | 2 | 2 | 2 | 2 | · | 3 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Persona que ejerce la fuerza | II.A.7.4 | | 2 | 2 | 2 | 2 | 2 | · | 2 | 1 | 1 |
+| &nbsp;&nbsp;&nbsp;Prueba, efectos y prescripción de la acción | II.A.7.5-7.7 | | 1 | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Temor reverencial | II.A.7.8 | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | **12. Capacidad e incapacidades** | II.B | **Media** | **9 (11%)** | **·** | **·** | **·** | **·** | **·** | **13** | **1** | **3** |
 | &nbsp;&nbsp;&nbsp;Concepto y clases de capacidad (goce y ejercicio) | II.B.1-2 | | · | · | · | · | · | · | 3 | · | 2 |
 | &nbsp;&nbsp;&nbsp;Incapacidad absoluta | II.B.3.1 | | 3 | · | · | · | · | · | 4 | · | 1 |
@@ -265,11 +267,11 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Efectos de la nulidad entre las partes (restituciones mutuas) | IV.B.4.1-2 | | 1 | · | · | · | · | · | 5 | · | 2 |
 | &nbsp;&nbsp;&nbsp;Efectos respecto de terceros y acción reivindicatoria | IV.B.4.3-4 | | 1 | · | · | · | · | · | 8 | · | 1 |
 | &nbsp;&nbsp;&nbsp;La conversión del acto nulo | IV.B.4.5 | | · | · | · | · | · | · | 7 | 2 | · |
-| **23. Lesión** | IV.C | **Baja** | **6 (7%)** | **·** | **·** | **·** | **·** | **·** | **5** | **·** | **·** |
-| &nbsp;&nbsp;&nbsp;Concepto de lesión | IV.C.1 | | 2 | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;¿Es la lesión un vicio del consentimiento? | IV.C.2 | | 3 | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Casos de lesión en el Código Civil | IV.C.3 | | 2 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Sanción de la lesión | IV.C.4 | | 1 | · | · | · | · | · | 1 | · | · |
+| **23. Lesión** | IV.C | **Baja** | **6 (7%)** | **8** | **8** | **8** | **8** | **·** | **5** | **·** | **·** |
+| &nbsp;&nbsp;&nbsp;Concepto de lesión | IV.C.1 | | 2 | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;¿Es la lesión un vicio del consentimiento? | IV.C.2 | | 3 | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Casos de lesión en el Código Civil | IV.C.3 | | 2 | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Sanción de la lesión | IV.C.4 | | 1 | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | **24. Simulación** | IV.D | **Media** | **8 (10%)** | **·** | **·** | **·** | **·** | **·** | **6** | **·** | **1** |
 | &nbsp;&nbsp;&nbsp;Concepto de simulación y su reconocimiento en Chile | IV.D.1-2 | | 6 | · | · | · | · | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Simulación lícita e ilícita y sus requisitos | IV.D.3-4.1 | | 2 | · | · | · | · | · | 1 | · | · |
@@ -300,7 +302,7 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Estados y efectos de la condición (suspensiva y resolutoria) | VI.A.3 | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Plazo: concepto, diferencias con la condición, clases y efectos | VI.B | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Modo | VI.C | | 3 | · | · | · | · | · | 1 | · | · |
-| **Total** | | | | **122** | **123** | **120** | **124** | **12** | **291** | **23** | **47** |
+| **Total** | | | | **153** | **154** | **151** | **155** | **12** | **291** | **23** | **47** |
 <!-- tablero:fin -->
 
 ## Dónde está cada cosa (al 2026-10-10)
@@ -676,13 +678,39 @@ pesca); y no se pregunta la devolución de lo pagado por un objeto ilícito
 (art. 1468, efectos de la nulidad). Si se corrige el caso o el enunciado
 de un ítem ya cargado, primero se parcha ese texto en Airtable por su id
 y luego se corre `--actualizar` (así se hizo con `aj-aplic-105`).
-**Siguiente: tanda 6** (Dolo, fuerza y lesión, temas 10, 11 y 23; la
-condonación del dolo como vicio, II.A.6.5, va ahí y no repite el art.
-1465 como objeto ilícito). Próximos ids: `aj-aplic-123`, `aj-det-124`,
-`aj-just-121`, `aj-mc-125`; el lote MC será `lote_mc7.py`.
-4. ~~Error (tema 9)~~ (tanda 3), ~~Causa~~ (tanda 4) y ~~Objeto~~ (tanda 5) hechos. Sigue el
-   calendario de tandas de arriba; la sanción de la lesión va con el tema
-   Lesión, y los requisitos de la fuerza y del dolo, con sus temas.
+
+**Tanda 6, Dolo (tema 10), Fuerza (tema 11) y Lesión (tema 23): hecha el
+2026-11-29, esperando la revisión de Laura.** 124 preguntas, sin publicar
+y en Revisar (dolo y fuerza en la base I-III; lesión en la IV-VI):
+`aj-aplic-123` a `153` (`lote_aplic6.py`), `aj-det-124` a `154`
+(`lote_det6.py`), `aj-just-121` a `151` (`lote_just6.py`) y `aj-mc-125` a
+`155` (`lote_mc7.py`). 31 por tipo: 4 en cuándo el dolo vicia el
+consentimiento (único subtema con 10+ exámenes), 2 en el resto, y **1 en
+la condonación del dolo**: el art. 1465 ya estaba en los cuatro tipos de
+la tanda 5, y aquí solo cabe el ángulo del vicio (el perdón exige que la
+víctima conozca el engaño). Requisitos de la fuerza tiene 8 exámenes, así
+que lleva 2. Índice: `DERECHO LIBRE/Informes/Informe_AJ_tanda6_Dolo_fuerza_lesion.html`,
+con los cuatro informes y 11 "Qué revisar" en cada uno (44 en total).
+Prueba propia en los tres tipos escritos (respuesta correcta en palabras
+propias aprueba; equivocada con vocabulario del tema no; en Detección, el
+párrafo del alumno no obtiene elementos): script temporal, no está en el
+repo. Salieron palabras clave que aprobaban negaciones ("presume el dolo"
+ante "la ley nunca lo presume") y palabras sueltas ("testamento",
+"herencia"), y se cambiaron. En MC, correcta 8/8/7/8 por letra, la más
+larga en 9 de 31, "siempre" y "nunca" también en correctas; ninguna en
+negativo hasta que Laura opine de `aj-mc-110`. Decisiones: casos con
+hechos (no "doloso", "grave", "lesión enorme"); la sanción de la fuerza
+física, la simple mentira, la fuerza injusta de la doctrina moderna y la
+persona querida que el art. 1456 no nombra van como discutidos; el art.
+1890 se pregunta sin cifras (el manual lo resume); lo que Nulidad dejó
+para aquí (requisitos de fuerza y dolo, sanción de la lesión) quedó
+cubierto, sin repetir lo que Nulidad ya preguntó en cada tipo.
+**Siguiente: tanda 7** (Cap. I y modalidades, según el calendario de
+arriba). Próximos ids: `aj-aplic-154`, `aj-det-155`, `aj-just-152`,
+`aj-mc-156`; el lote MC será `lote_mc8.py`.
+4. ~~Error (tema 9)~~ (tanda 3), ~~Causa~~ (tanda 4), ~~Objeto~~ (tanda 5) y
+   ~~Dolo, fuerza y lesión~~ (tanda 6) hechos. Sigue el calendario de
+   tandas de arriba.
 
 **Pendiente técnico resuelto:** el 2026-11-27 `tablero_cobertura_aj.py`
 falló porque el dominio de Supabase no resolvía; el 2026-11-28 volvió a
@@ -920,7 +948,7 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   de siempre: los manda Laura.
 - **Ids:** `aj-aplic-NNN`, `aj-det-NNN`, `aj-just-NNN`, `aj-mc-NNN`,
   `aj-fc-NNN`, `aj-alt-NNN`, `aj-def-NNN`, correlativos. Próximos libres:
-  `aj-aplic-123`, `aj-det-124`, `aj-just-121`, `aj-mc-125`, `aj-fc-292`,
+  `aj-aplic-154`, `aj-det-155`, `aj-just-152`, `aj-mc-156`, `aj-fc-292`,
   `aj-alt-013`, `aj-def-008`.
 - **Todo entra sin publicar** y en Revisar; nunca se marca Verificado sin
   que Laura lo confirme.
