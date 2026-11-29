@@ -247,6 +247,12 @@
       text-align: right;
       margin-top: 0.35rem;
     }
+    .aviso-grado {
+      font-size: 0.8rem;
+      color: var(--d-muted);
+      font-style: italic;
+      margin: -0.25rem 0 0.6rem;
+    }
     .recall-hint {
       font-size: 0.85rem;
       color: var(--d-accent);
@@ -965,15 +971,70 @@ const bancoTransversal = [
       if (/^\d+$/.test(p) || /^\d+$/.test(w) || p.length <= 3 || w.length <= 3) return p === w;
       return p.slice(0, 5) === w.slice(0, 5);
     }
+    // Negaciones (2026-11-29): una keyword no cuenta si su última palabra con
+    // significado está negada en la respuesta, para que "es traslaticia, no
+    // declarativa" no obtenga "declarativa". La negación ("no", "nunca",
+    // "jamás", "tampoco", "ni") alcanza hasta 4 palabras con significado y se
+    // corta en la puntuación, en conectores ("sino", "pero", "que", "y"...;
+    // salvo en "no es cierto que", donde sigue) y
+    // en un "es/fue/era" que no va pegado al "no" ("para no molestar es
+    // válido"). "No solo", "no obstante", "no cabe duda" y "no hay duda" no
+    // niegan. Si la keyword ya es negativa ("no se presume", "ninguna forma",
+    // "sin culpa"), no se revisa. Se mira la última palabra porque suele ser la
+    // que decide ("nulidad RELATIVA" en "no es la absoluta sino la relativa").
+    // Misma regla en scripts/prueba_correccion_flexible.py: mantener las dos iguales.
+    const NEGADORES = new Set(['no', 'nunca', 'jamas', 'tampoco', 'ni']);
+    const NEG_KW = new Set([...NEGADORES, 'sin', 'ningun', 'ninguno', 'ninguna', 'nada', 'nadie']);
+    const NO_NIEGA = new Set(['solo', 'solamente', 'unicamente', 'obstante']);
+    const CORTES_NEG = new Set('sino pero aunque porque que y e mientras cuando si pues'.split(' '));
+    const COPULAS = new Set('es son fue fueron era eran sera seria sea estan estaba'.split(' '));
+    const ALCANCE_NEG = 4;
+    const NIEGA_LO_QUE_SIGUE = new Set('cierto efectivo verdad correcto exacto efectiva correcta exacta'.split(' '));
+    // Palabras del texto (ya en minúsculas y sin tildes) con su marca de negada.
+    function marcarNegaciones(t) {
+      const ms = [...t.matchAll(/[a-z0-9]+|[^a-z0-9\s]/g)];
+      const out = [];
+      let quedan = 0;
+      for (let i = 0; i < ms.length; i++) {
+        const w = ms[i][0];
+        if (!/^[a-z0-9]/.test(w)) { quedan = 0; continue; }
+        // "no es cierto que haya error": la negación sigue después del "que"
+        if (w === 'que' && quedan && out.length && NIEGA_LO_QUE_SIGUE.has(out[out.length - 1].w)) quedan = ALCANCE_NEG;
+        else if (CORTES_NEG.has(w)) quedan = 0;
+        if (COPULAS.has(w) && quedan && (quedan < ALCANCE_NEG || (out.length && !NEGADORES.has(out[out.length - 1].w)))) quedan = 0;
+        const fin = ms[i].index + w.length;
+        if (NEGADORES.has(w)) {
+          const s1 = ms[i + 1] && ms[i + 1][0], s2 = ms[i + 2] && ms[i + 2][0];
+          const noNiega = w === 'no' && s1 && (NO_NIEGA.has(s1) || ((s1 === 'cabe' || s1 === 'hay') && s2 === 'duda'));
+          out.push({ w, neg: false, fin });
+          quedan = noNiega ? 0 : ALCANCE_NEG;
+          continue;
+        }
+        out.push({ w, neg: quedan > 0, fin });
+        if (quedan && !PALABRAS_VACIAS.has(w)) quedan--;
+      }
+      return out;
+    }
     function keywordPresente(kw, textoNormalizado) {
-      if (textoNormalizado.includes(quitarTildes(kw.toLowerCase()))) return 'literal';
+      const k = quitarTildes(kw.toLowerCase());
       const pal = palabrasConSignificado(kw);
+      const revisar = pal.length > 0 && !(k.match(/[a-z0-9]+/g) || []).some(w => NEG_KW.has(w));
+      const toks = marcarNegaciones(textoNormalizado);
+      const negadaEnFin = new Map(toks.map(x => [x.fin, x.neg]));
+      for (let i = textoNormalizado.indexOf(k); i !== -1; i = textoNormalizado.indexOf(k, i + 1)) {
+        if (!revisar) return 'literal';
+        let ult = null;
+        for (const m of k.matchAll(/[a-z0-9]+/g)) if (!PALABRAS_VACIAS.has(m[0])) ult = i + m.index + m[0].length;
+        if (ult === null || !negadaEnFin.get(ult)) return 'literal';
+      }
       if (pal.length === 0) return null;
-      const ws = palabrasConSignificado(textoNormalizado);
+      const ws = toks.filter(x => !PALABRAS_VACIAS.has(x.w));
+      const ultima = pal[pal.length - 1];
       const ancho = Math.max(pal.length, 8);
       for (let i = 0; i < ws.length; i++) {
         const trozo = ws.slice(i, i + ancho);
-        if (pal.every(p => trozo.some(w => mismaPalabra(p, w)))) return 'flexible';
+        if (pal.every(p => trozo.some(x => mismaPalabra(p, x.w))) &&
+            (!revisar || trozo.some(x => mismaPalabra(ultima, x.w) && !x.neg))) return 'flexible';
       }
       return null;
     }
@@ -1623,6 +1684,7 @@ const bancoTransversal = [
           ${item.caso ? `<div class="caso-box"><span class="caso-label">Caso</span>${item.caso}</div>` : ''}
           <div class="pregunta-text">${item.enunciado}</div>
           <div class="step-label"><div class="step-num-badge">1</div>Recuperación libre — ${instruccion}</div>
+          ${item.tipo !== 'discriminacion_mc' ? `<div class="aviso-grado">Responde como si estuvieras en el examen de grado: completo y fundamentado. Una respuesta muy corta, aunque vaya bien encaminada, puede dejar fuera elementos que se exigen para aprobar.</div>` : ''}
           <textarea id="recall-text" placeholder="Escribe aquí tu respuesta desde cero…" oninput="updateChar()" onpaste="return false;" ondrop="return false;"></textarea>
           <div class="char-count"><span id="char-count">0</span> caracteres</div>
           <div id="recall-hint" class="recall-hint"></div>
