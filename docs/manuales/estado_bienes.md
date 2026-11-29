@@ -3,8 +3,8 @@
 > Se actualiza **in place** cada vez que Laura diga "guarda el estado
 > [de Bienes]". Al decir "retoma Bienes" (o "empecemos Bienes"), leer
 > este archivo completo primero y resumir en pocas líneas dónde quedó
-> antes de seguir. Última actualización: 2026-11-28 (tramo 15c
-> aprobado 2026-11-29; formato nuevo aplicado; sigue el tramo 16a).
+> antes de seguir. Última actualización: 2026-11-29 (tramo 16a
+> aprobado y con commit; sigue el tramo 16b).
 
 ## Resumen para retomar (léelo primero)
 
@@ -2497,9 +2497,10 @@ debate completo del art. 2505 (ver "Tramo 13c").
    diferencias); jurisprudencia del 2502 Nº 1 y lectura de los fallos
    de la notificación quedaron como **REVISAR en Airtable** (campo
    nuevo "Marca", opción REVISAR en rojo, tabla Tareas; sin horas ni
-   fecha para no tocar "¿Voy a tiempo?"). **Tramo redactado
-   (2026-11-29), esperando revisión de Laura en la vista previa; sin
-   commit ni Hecho en Airtable todavía.** Lo hecho: 5.4 (i) a (iv) con
+   fecha para no tocar "¿Voy a tiempo?"). **Tramo redactado y
+   aprobado por Laura (2026-11-29, "ok commit"), commit `7dcbb69`,
+   marcado Hecho en Airtable (16b renombrado a p. 274-283). Sigue el
+   16b (B.6 a B.9 y V.6.A, p. 274-283), con los pendientes del punto 3.** Lo hecho: 5.4 (i) a (iv) con
    (iv) Efectos y alcance nuevo (`cV-5-B-5-4-iv`); arts. 2502, 2503 y
    2509 en `.ley`; (ii) a) con a.1 (pierde o conserva, cierra
    V.5.A.5.3.3) y a.2 (inscritos, SOMARRIVA); b) con b.1 (731, VIAL,
