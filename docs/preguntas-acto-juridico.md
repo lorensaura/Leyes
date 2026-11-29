@@ -10,9 +10,10 @@
 
 ## Estado por capítulo
 
-**Dónde quedó (al 2026-11-29). Lo último (revisión de Laura y pasada por
-toda Nulidad) está commiteado en la rama `worktree-aj-ejemplos-error`,
-por fusionar a `main` con GitHub Desktop. El contenido vive en Airtable,
+**Dónde quedó (al 2026-11-29). Lo último (tandas 6, 7 y 8, todas esperando
+la revisión de Laura) está commiteado en la rama `worktree-aj-ejemplos-error`,
+por fusionar a `main` con GitHub Desktop. Sigue la tanda 9 (voluntad,
+formación del consentimiento, capacidad y formalidades). El contenido vive en Airtable,
 así que no depende del repo:**
 - **Flashcards:** 291, revisadas contra el manual y **publicadas** (2026-10-09).
 - **Evaluación:** en curso, tema por tema (orden de relevancia) y tipo por
@@ -37,6 +38,9 @@ así que no depende del repo:**
   **Tanda 7, Cap. I sin clasificaciones y modalidades (114 nuevas + 6 del
   borrador reescritas)**: cargada el 2026-11-29, sin publicar, esperando la
   revisión de Laura.
+  **Tanda 8, Clasificaciones y fraude a la ley (82 nuevas + 6 del borrador
+  reescritas)**: cargada el 2026-11-29, sin publicar, esperando la revisión
+  de Laura.
 - **Conexiones con otras materias:** 61, en Airtable (tabla Conexiones).
 - **Alternativas y Memorice de definiciones:** pendientes (ver "Por acordar").
 - **Infraestructura nueva (2026-10-09 y 10):** corrección flexible en la
@@ -46,10 +50,10 @@ así que no depende del repo:**
 
 | Capítulo del manual | Estado |
 |---|---|
-| I. Teoría general del acto jurídico | **Flashcards: todos los subtemas cubiertos** (lote 2). **Evaluación: temas 1 a 4 cargados en la tanda 7** (sin publicar); clasificaciones (tema 5) en la tanda 8. Alternativas: lote 1 en borrador |
+| I. Teoría general del acto jurídico | **Flashcards: todos los subtemas cubiertos** (lote 2). **Evaluación: temas 1 a 4 cargados en la tanda 7 y clasificaciones (tema 5) en la tanda 8** (sin publicar). Alternativas: lote 1 en borrador |
 | II. Requisitos (A voluntad, B capacidad, C objeto, D causa, E formalidades) | **Capítulo completo (temas 6 a 16): Flashcards de todos los subtemas cubiertas** (lotes 2 a 5) |
 | III. Efectos | **Flashcards de todos los subtemas cubiertas** (lote 5) |
-| IV. Ineficacia (A inexistencia, B nulidad, C lesión, D simulación, E inoponibilidad, F fraude a la ley, G otras) | **Capítulo completo (temas 18 a 27): Flashcards de todos los subtemas cubiertas** (lotes 6 a 9). **Evaluación: Nulidad (tema 20) · Aplicación completa, 30 aprobadas** (tandas 1 y 2), **Detección de error completa, 30 aprobadas** (tandas 1 y 2) **Justificación completa, 27 aprobadas** (tandas 1 y 2) y **Discriminación MC completa, 31**; **las 118 publicadas el 2026-11-28**; todo sin publicar |
+| IV. Ineficacia (A inexistencia, B nulidad, C lesión, D simulación, E inoponibilidad, F fraude a la ley, G otras) | **Capítulo completo (temas 18 a 27): Flashcards de todos los subtemas cubiertas** (lotes 6 a 9). **Evaluación: Nulidad (tema 20) · Aplicación completa, 30 aprobadas** (tandas 1 y 2), **Detección de error completa, 30 aprobadas** (tandas 1 y 2) **Justificación completa, 27 aprobadas** (tandas 1 y 2) y **Discriminación MC completa, 31**; **las 118 publicadas el 2026-11-28**. Fraude a la ley (tema 26) en la tanda 8, sin publicar |
 | V. Representación | **Flashcards de todos los subtemas cubiertas** (lote 10, con pocas tarjetas) |
 | VI. Modalidades | **Flashcards de todos los subtemas cubiertas** (lote 10, con pocas tarjetas) |
 
@@ -160,20 +164,20 @@ la cuenta.
 | **4. Requisitos de existencia y de validez** | I.7 | **Alta** | **21 (26%)** | **5** | **5** | **5** | **5** | **·** | **4** | **·** | **1** |
 | &nbsp;&nbsp;&nbsp;Doctrina de los requisitos de existencia y de validez | I.7.1 | | 14 | 4 | 4 | 4 | 4 | · | 2 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Doctrina de los requisitos de eficacia | I.7.2 | | · | 1 | 1 | 1 | 1 | · | 2 | · | · |
-| **5. Clasificaciones de los actos jurídicos** | I.8 | **Media** | **9 (11%)** | **1** | **1** | **1** | **3** | **5** | **16** | **1** | **·** |
-| &nbsp;&nbsp;&nbsp;Unilaterales, bilaterales y plurilaterales (y convención/contrato) | I.8.1 | | 2 | · | 1 | 1 | 1 | 2 | 4 | 1 | · |
-| &nbsp;&nbsp;&nbsp;Patrimoniales y de familia | I.8.2 | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Gratuitos y onerosos (conmutativos y aleatorios) | I.8.3 | | 1 | · | · | · | 1 | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Administración y disposición | I.8.4 | | · | 1 | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Entre vivos y por causa de muerte | I.8.5 | | 2 | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Solemnes y no solemnes | I.8.6 | | · | · | · | · | · | 1 | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Consensuales y reales | I.8.7 | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Puros y simples y sujetos a modalidad | I.8.8 | | · | · | · | · | · | · | 1 | · | · |
+| **5. Clasificaciones de los actos jurídicos** | I.8 | **Media** | **9 (11%)** | **20** | **20** | **20** | **20** | **5** | **16** | **1** | **·** |
+| &nbsp;&nbsp;&nbsp;Unilaterales, bilaterales y plurilaterales (y convención/contrato) | I.8.1 | | 2 | 2 | 2 | 2 | 2 | 2 | 4 | 1 | · |
+| &nbsp;&nbsp;&nbsp;Patrimoniales y de familia | I.8.2 | | · | 1 | 1 | 1 | 1 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Gratuitos y onerosos (conmutativos y aleatorios) | I.8.3 | | 1 | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Administración y disposición | I.8.4 | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Entre vivos y por causa de muerte | I.8.5 | | 2 | 1 | 1 | 1 | 1 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Solemnes y no solemnes | I.8.6 | | · | 2 | 2 | 2 | 2 | 1 | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Consensuales y reales | I.8.7 | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Puros y simples y sujetos a modalidad | I.8.8 | | · | 1 | 1 | 1 | 1 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Causales y abstractos | I.8.9 | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Principales y accesorios | I.8.10 | | 1 | · | · | · | 1 | 1 | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Constitutivos, declarativos y traslaticios | I.8.11 | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Instantáneos, de ejecución diferida y de tracto sucesivo | I.8.12 | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Típicos y atípicos | I.8.13 | | 3 | · | · | · | · | 1 | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Principales y accesorios | I.8.10 | | 1 | 2 | 2 | 2 | 2 | 1 | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Constitutivos, declarativos y traslaticios | I.8.11 | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Instantáneos, de ejecución diferida y de tracto sucesivo | I.8.12 | | · | 1 | 1 | 1 | 1 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Típicos y atípicos | I.8.13 | | 3 | 2 | 2 | 2 | 2 | 1 | 1 | · | · |
 | **6. Voluntad: requisitos, manifestación y silencio** | II.A.1-2 | **Baja** | **4 (5%)** | **·** | **·** | **·** | **·** | **·** | **5** | **1** | **·** |
 | &nbsp;&nbsp;&nbsp;Conceptos generales y seriedad de la voluntad | II.A.1-2.1 | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Manifestación expresa y tácita | II.A.2.2 (i)-(ii) | | 1 | · | · | · | · | · | 2 | · | · |
@@ -285,8 +289,8 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Inoponibilidades de forma y de fondo (incluida la acción pauliana) | IV.E.2 | | 2 | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Inoponibilidad derivada de la nulidad o resolución | IV.E.3 | | 1 | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Cómo se hace valer y diferencias con la nulidad | IV.E.4-5 | | · | · | · | · | · | · | 1 | · | · |
-| **26. Fraude a la ley** | IV.F | **Baja** | **1 (1%)** | **·** | **·** | **·** | **·** | **·** | **2** | **·** | **·** |
-| &nbsp;&nbsp;&nbsp;Fraude a la ley: concepto, requisitos, figuras afines y sanción | IV.F | | 1 | · | · | · | · | · | 2 | · | · |
+| **26. Fraude a la ley** | IV.F | **Baja** | **1 (1%)** | **2** | **2** | **2** | **2** | **·** | **2** | **·** | **·** |
+| &nbsp;&nbsp;&nbsp;Fraude a la ley: concepto, requisitos, figuras afines y sanción | IV.F | | 1 | 2 | 2 | 2 | 2 | · | 2 | · | · |
 | **27. Otras causales de ineficacia (resolución, resciliación, revocación, caducidad...)** | IV.G | **Baja** | **4 (5%)** | **·** | **·** | **·** | **·** | **·** | **4** | **·** | **·** |
 | &nbsp;&nbsp;&nbsp;Resolución | IV.G.2 | | 2 | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Resciliación | IV.G.3 | | · | · | · | · | · | · | 1 | · | · |
@@ -305,7 +309,7 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Estados y efectos de la condición (suspensiva y resolutoria) | VI.A.3 | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Plazo: concepto, diferencias con la condición, clases y efectos | VI.B | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Modo | VI.C | | 3 | 2 | 2 | 2 | 2 | · | 1 | · | · |
-| **Total** | | | | **181** | **182** | **179** | **185** | **12** | **291** | **23** | **47** |
+| **Total** | | | | **202** | **203** | **200** | **204** | **12** | **291** | **23** | **47** |
 <!-- tablero:fin -->
 
 ## Dónde está cada cosa (al 2026-10-10)
@@ -448,13 +452,22 @@ Por acordar con Laura:
    conservan su id, informe de antes y después
    `Informe_AJ_tanda7_borrador_reescrito.html`) y cuentan en la cantidad.
    **Las otras 6 son de clasificaciones** (`aj-aplic-002`, `aj-det-002`,
-   `aj-just-003`, `aj-mc-001` a `003`): revisarlas igual en la tanda 8.
+   `aj-just-003`, `aj-mc-001` a `003`) y se reescribieron igual en la tanda 8
+   (2026-11-29, `lote_<tipo>8p.py` y `lote_mc9p.py`, informe
+   `Informe_AJ_tanda8_borrador_reescrito.html`). **Evaluación del borrador:
+   terminada.**
    Alternativas y definiciones siguen pendientes (puntos 3 y 4).
 3. **Alternativas:** viven solo en Supabase (SQL que corre Laura,
    decisión del 2026-07-27). Laura pidió, cuando lleguemos, **revisar cómo
    se generan** antes de seguir.
 4. Qué definiciones entran a Memorice (38 en el manual, 7 en el piloto).
    Memorice vive solo en Supabase.
+5. **Negaciones en la corrección de la app (encontrado en la tanda 8,
+   2026-11-29):** una respuesta que dice lo contrario con las mismas palabras
+   ("es traslaticia, no declarativa") aprobó en 12 de 15 pruebas, porque
+   `keywordPresente()` en `app/alternativas.html` no distingue "es" de "no
+   es". Afecta a todas las tandas; no se arregla con palabras clave. Decidir
+   con Laura si se le enseña a la app a detectar negaciones. No se ha tocado.
 
 ## Lotes de Flashcards (método acordado el 2026-10-07)
 
@@ -760,13 +773,62 @@ sin citar el art. 1478, que el manual no trae; el art. 1802 como elemento
 accidental que afecta la existencia; no se preguntan los argumentos sobre
 la inexistencia (tema 20) ni los efectos de la condición resolutoria tácita
 (tema 27).
-**Siguiente: tanda 8** (clasificaciones y fraude a la ley, según el
-calendario de arriba), revisando además las 6 preguntas del borrador que son
-de clasificaciones. Próximos ids: `aj-aplic-182`, `aj-det-183`,
-`aj-just-180`, `aj-mc-186`; el lote MC será `lote_mc9.py`.
+**Tanda 8, Clasificaciones (tema 5) y fraude a la ley (tema 26): hecha el
+2026-11-29, esperando la revisión de Laura.** 82 preguntas nuevas, sin
+publicar y en Revisar (clasificaciones en la base I-III; fraude en la IV-VI):
+`aj-aplic-182` a `202` (`lote_aplic8.py`), `aj-det-183` a `203`
+(`lote_det8.py`), `aj-just-180` a `200` (`lote_just8.py`) y `aj-mc-186` a
+`204` (`lote_mc9.py`). Más las 6 del borrador del 2026-10-07 que son de
+clasificaciones, reescritas con su mismo id (`lote_aplic8p.py`,
+`lote_det8p.py`, `lote_just8p.py`, `lote_mc9p.py`; el texto anterior quedó en
+`generado/previas_tanda8_antes.json`; los casos de `aj-aplic-002`,
+`aj-mc-002` y `aj-mc-003` se parcharon antes en Airtable). 22 por tipo
+contando el borrador, 88 en total: ningún subtema llega a 10 exámenes, así
+que 2 por tipo, y 1 en los cuatro de un párrafo o menos (patrimoniales y de
+familia, entre vivos y por causa de muerte, puros y simples, instantáneos y
+de tracto sucesivo). **Actos causales y abstractos (I.8.9) no lleva
+preguntas:** el manual remite a la causa y la tanda 4 ya tiene 2 de actos
+abstractos por tipo (T16.6); por eso el tablero lo muestra vacío. El fraude
+a la ley, un solo subtema con 1 examen, lleva 2 por tipo. Son 88 y no las
+110 a 135 del calendario: el número salía de repetir. Índice:
+`DERECHO LIBRE/Informes/Informe_AJ_tanda8_Clasificaciones_fraude.html`, con
+los cuatro informes (7 "Qué revisar" en cada uno, 28 en total) y el de antes
+y después del borrador (`Informe_AJ_tanda8_borrador_reescrito.html`).
+Cambios del borrador: palabras clave al día en las tres escritas; las tres MC
+al formato actual con semi correcta (001 y 003 se adivinaban por descarte);
+`aj-mc-002` era el ejemplo del manual de las hermanas que venden juntas y
+pasó a cuatro amigos que contratan un viaje; a `aj-mc-003` se le quitó del
+caso la calificación (cuánto pagaría Matías si Rosa vivía poco o mucho).
+Prueba propia en una muestra de 24 de los tres tipos escritos: apareció una
+equivocada que aprobaba (`aj-det-196`: "no garantizan" y "no valen" calzaban
+con "garantizan... aunque no haya boda") y se cambió, junto con su gemela
+`aj-aplic-195`. **Ojo con las palabras clave que empiezan con "no"**: en las
+clasificaciones la respuesta equivocada suele tener un "no" cerca de la misma
+palabra. **Pendiente para decidir con Laura (límite de la app, no de la
+tanda):** una prueba con respuestas que dicen lo contrario con las mismas
+palabras ("es traslaticia, no declarativa") aprobó en 12 de 15, porque
+`keywordPresente()` no distingue "es" de "no es"; afecta a todas las tandas y
+solo se arregla enseñándole a la app a detectar negaciones. Revisión antes de
+entregar (ya cargada): `aj-mc-195` (solo el arriendo venía sin entrega; ahora
+se entregan las llaves), `aj-mc-189` (la correcta pasó de cobrar rentas a
+contratar un seguro), `aj-aplic-194` (el banco dice algo claramente
+equivocado), los bienes donados de `aj-aplic-202` y `aj-mc-204` (se parecían
+al ejemplo del Gastón) y 21 nombres que el manual usa en sus ejemplos
+(**revisar los nombres contra todo el manual, no solo la sección**). En MC: correcta 6/5/5/6 por letra (contando el borrador), semi
+correcta 6/5/7/4, la más larga en 5 de 22 (al principio era 12 de 19: se
+acortaron las correctas), "siempre" y "todo" también en correctas, y **tres
+en negativo** (`aj-mc-186`, `189`, `195`). Fronteras: formalidades (tema 17),
+causa (tema 16), modalidades en detalle (tema 29, no se pregunta el modo) y
+simulación (tema 24, el fraude se compara con ella solo desde el fraude); la
+relación del fraude con la causa ilícita ya está en la tanda 4. La sanción de
+la solemnidad de existencia y la del fraude no normado van como discutidas.
+**Siguiente: tanda 9** (voluntad, formación del consentimiento, capacidad y
+formalidades, según el calendario de arriba). Próximos ids: `aj-aplic-203`,
+`aj-det-204`, `aj-just-201`, `aj-mc-205`; el lote MC será `lote_mc10.py`.
 4. ~~Error (tema 9)~~ (tanda 3), ~~Causa~~ (tanda 4), ~~Objeto~~ (tanda 5),
-   ~~Dolo, fuerza y lesión~~ (tanda 6) y ~~Cap. I y modalidades~~ (tanda 7)
-   hechos. Sigue el calendario de tandas de arriba.
+   ~~Dolo, fuerza y lesión~~ (tanda 6), ~~Cap. I y modalidades~~ (tanda 7) y
+   ~~Clasificaciones y fraude a la ley~~ (tanda 8) hechos. Sigue el
+   calendario de tandas de arriba.
 
 **Pendiente técnico resuelto:** el 2026-11-27 `tablero_cobertura_aj.py`
 falló porque el dominio de Supabase no resolvía; el 2026-11-28 volvió a
@@ -1004,7 +1066,7 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   de siempre: los manda Laura.
 - **Ids:** `aj-aplic-NNN`, `aj-det-NNN`, `aj-just-NNN`, `aj-mc-NNN`,
   `aj-fc-NNN`, `aj-alt-NNN`, `aj-def-NNN`, correlativos. Próximos libres:
-  `aj-aplic-182`, `aj-det-183`, `aj-just-180`, `aj-mc-186`, `aj-fc-292`,
+  `aj-aplic-203`, `aj-det-204`, `aj-just-201`, `aj-mc-205`, `aj-fc-292`,
   `aj-alt-013`, `aj-def-008`.
 - **Todo entra sin publicar** y en Revisar; nunca se marca Verificado sin
   que Laura lo confirme.
