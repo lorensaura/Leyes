@@ -3,8 +3,8 @@
 > Se actualiza **in place** cada vez que Laura diga "guarda el estado
 > [de Bienes]". Al decir "retoma Bienes" (o "empecemos Bienes"), leer
 > este archivo completo primero y resumir en pocas líneas dónde quedó
-> antes de seguir. Última actualización: 2026-11-28 (tramo 15b
-> aprobado; sigue el tramo 15c).
+> antes de seguir. Última actualización: 2026-11-28 (tramo 15c
+> aprobado 2026-11-29; formato nuevo aplicado; sigue el tramo 16a).
 
 ## Resumen para retomar (léelo primero)
 
@@ -134,6 +134,72 @@
   sobre 70% contra Boetsch (títulos y citas atribuidas), 3.160 palabras
   (antes 1.440; Boetsch 1.750), capturas revisadas, vista previa
   actualizada. Respaldo `05_Bienes_antes_15b.html` en el tmp del job.
+- **Tramo 15c (V.5.B.5.3 Transcurso del tiempo, p. 258-264): informe
+  aprobado por Laura (2026-11-28, "todo sí, sin material propio";
+  fideicomiso y prescripción entero para el 17c) y tramo redactado;
+  aprobado por Laura (2026-11-29, "ok al tramo 15c", destacó los
+  cuadros comparativos) y marcado Hecho en Airtable.** Informe en
+  `Informes/Informe_Bienes_tramo15c.html`. Lo hecho: intro con
+  agregación (enlace) y cómputo (arts. 48 y 50, ejemplo del arpa de
+  Eustaquia); (i) a) ordinaria con ejemplo (Ciriaco, Rengo) y
+  suspensión (enlace a 5.5); b) extraordinaria con historia del plazo,
+  duda de cónyuges (enlace 5.5 (iv)) y dos advertencias de PEÑAILILLO
+  (posesiones viciosas, art. 708 no extremable); c) nuevo
+  (`cV-5-B-5-3-i-c`): art. 2510 en `.ley` (Dato de grado retirado),
+  c.1 lectura probatoria de BOETSCH con art. 1683 (caducidad), c.2
+  regla 1ª (VIAL, enlace a V.5.A.5.4.1 (iv) d.4), c.3 regla 2ª (art. 47,
+  VIAL), c.4 regla 3ª primera parte (presunción simplemente legal), c.5
+  discusión con art. 716 en `.ley`: tres lecturas sin autor ("según
+  recoge VIAL"), VIAL antes y VIAL hoy (abandono, seguido por BOETSCH),
+  PEÑAILILLO; cuadro de cinco lecturas; No confundir; caja "La
+  trilladora de Ninhue" (Quintín y Genoveva); c.6 art. 2505 breve con
+  enlace a B.6; pregunta clásica del mero tenedor. (ii) con PEÑAILILLO
+  (constituyente no dueño, ejemplo Desiderio y Sebastiana, Curepto),
+  art. 2512 en `.ley` (dos reglas, tres derechos), censo, herencia con
+  VIAL (buena fe) y ejemplo (Tranquilino, Marcelina, Erasmo, Lolol),
+  art. 1269 y 2517 con PEÑAILILLO ("ampliamente predominante", no el
+  "raramente unánimes" de Boetsch), servidumbres con acueducto
+  (Floridor y Brunilda, Hualañé), uso y habitación (VIAL), cuadro de
+  plazos, pregunta clásica de plazos, Conexiones (AJ IV.B.2.6,
+  Sucesorio). Enlaces de V.5.A.3.3.2 y V.5.A.4.3.2 b) retargeteados a
+  `cV-5-B-5-3-i-c`. Verificación: cero guiones largos, ids únicos,
+  `href` resuelven, etiquetas balanceadas, párrafo más largo 1.188,
+  paráfrasis 15 de 203 sobre 70% contra Boetsch (títulos, frases del
+  Código y citas atribuidas), 4 contra Peñailillo, 2 contra VIAL; unas
+  3.800 palabras con artículos (antes 1.820; Boetsch 2.990); capturas
+  revisadas; vista previa actualizada. Respaldo
+  `05_Bienes_antes_15c.html` en el tmp del job.
+  **Pendientes que salen de aquí:** 17c, fideicomiso y prescripción
+  (3600 nº 906: CLARO SOLAR sí, ALESSANDRI y la mayoría no; VIAL dice
+  que la única excepción son las servidumbres discontinuas e
+  inaparentes, no presentarlo como resuelto). 20a-c, matizar en VII la
+  frase "el mero tenedor puede alegar la prescripción del art. 2510,
+  regla tercera" (acción general restitutoria) con enlace a
+  `cV-5-B-5-3-i-c`. 16a, suspensión entre cónyuges (recopilación nº 12).
+- **Formato nuevo en todo el manual (2026-11-29, pedido por Laura al
+  revisar V.5.A.5.4 y V.5.B.5.3), sin commit todavía.** Regla por
+  profundidad (ver `formato.md` y `decisiones.md`): los 10 `div.h7` (el
+  `(i)` en cursiva gris) pasaron a `enum-i` (negrita sin subrayado);
+  `a.1)` solo cursiva y corrido a la derecha (`sang1`) con sus párrafos;
+  en V.5.B.4 y B.5 los `a)` bajo un `h3 (i)` pasan a negrita y los `a.1)`
+  a subrayado, y en 5.2 los `a)` a negrita y subrayado; reinicios dentro
+  de un `a.1)` (títulos declarativos c.1 y 4.3 (ii) b.3) en cursiva con
+  `sang2`/`sang3`; doctrinas de V.5.A.5.4.1 (iv) corridas a la derecha
+  (`sang1`, sus `a.1)` con `sang2`, cajas incluidas); 230 menciones de
+  autores en mayúscula pasadas a negrita; 4.2 y 4.3 con NO INSCRITOS e
+  INSCRITOS; cuadro nuevo "requisito, prueba y garantía" al final de
+  4.1 (iv) a) (artículos verificados contra el Código; respuestas de las
+  otras posturas tomadas de b) a d)). Mismas reglas en
+  `app/manuales.html`. Respaldo previo `05_Bienes_antes_formato.html`
+  en el tmp del job (el 15c ya estaba aplicado). **Pendiente de decidir
+  con Laura:** (1) ~~si se aplica igual a AJ y Obligaciones~~: sí
+  (2026-11-29), aplicado (a.1) en cursiva sin subrayado y corrido, autores
+  en negrita); (2) los
+  saltos de nivel (`h2` o `h3` seguidos directo de `a)`) en otros
+  capítulos de Bienes no se tocaron: unos 8 en II, 3 en III, 1 en IV, 5
+  en V fuera de B, 11 en VI y 3 en VII. Laura pidió un ejemplo antes de
+  decidir: `Informes/Ejemplo_Bienes_a_en_negrita.html` (III 6.1 y II.A
+  3.). En AJ hay 6 casos (todos en II) y en Obligaciones 3.
 
 ## Paso 0, obligatorio: leer las lecciones de Acto Jurídico
 
@@ -228,7 +294,7 @@ que en AJ.
 | 14b | 235-245 | 14 | V.5.A.5.4.3 Inmuebles inscritos + A.6 prueba (corregido 2026-11-27) |
 | 15a | 246-253 | 15 | V.5.B.1-B.4 Prescripción adquisitiva: nociones, fundamento, características y reglas comunes (corregido 2026-11-28). Hecho y aprobado 2026-11-28 |
 | 15b | 253-258 | 15 | V.5.B.5 intro, 5.1 cosa susceptible de prescripción y 5.2 posesión (corregido 2026-11-28) |
-| 15c | 258-264 | 15 | V.5.B.5.3 Transcurso del tiempo (corregido 2026-11-28) |
+| 15c | 258-264 | 15 | V.5.B.5.3 Transcurso del tiempo (corregido 2026-11-28). Hecho y aprobado 2026-11-29 |
 | 16a | 264-273 | 16 | V.5.B.5 cont. (tiempo, interrupción, suspensión) |
 | 16b | 273-283 | 16 | V.5.B.6-9 + V.6.A Sucesión, ideas generales |
 | 17a | 283-290 | 17 | V.6.B Apertura de la sucesión |
