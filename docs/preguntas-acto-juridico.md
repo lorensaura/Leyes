@@ -754,7 +754,7 @@ caminata se descartaba sin saber derecho) por "¿cuál NO es un acto
 jurídico?" con cuatro conductas con efectos jurídicos, se quitaron unas
 comillas que delataban la cláusula en `aj-mc-179`, y la vaca muerta de
 `aj-mc-173` pasó a un auto quemado (Nulidad ya tiene un caballo muerto en
-MC, `aj-mc-021`); la condición suspensiva
+MC, `aj-mc-022`); la condición suspensiva
 meramente potestativa del deudor va como "nula, según la jurisprudencia"
 sin citar el art. 1478, que el manual no trae; el art. 1802 como elemento
 accidental que afecta la existencia; no se preguntan los argumentos sobre
