@@ -1,0 +1,18 @@
+{
+ "motivo": "Eliminada el 2026-12-01 por indicación de Laura en la revisión de la tanda 5: las responsabilidades por abuso de la libertad de opinión (Ley 19.733) no son relevantes para el examen de grado en Acto Jurídico; es materia más constitucional.",
+ "registro": {
+  "rid": "recXUChEoJ6uHfqMI",
+  "caso": "Un alumno escribe: \"El art. 1466 declara nula la venta de impresos condenados como abusivos de la libertad de prensa. Fuera de esa nulidad, quien abusa de la libertad de opinión solo puede enfrentar una responsabilidad penal; la civil y cualquier otra quedan excluidas.\"",
+  "id": "aj-det-123",
+  "enunciado": "Identifique y corrija los errores de este razonamiento.",
+  "subtema": "Juego de azar, libros prohibidos y actos prohibidos por la ley",
+  "Revision_status": "Revisar",
+  "respuesta_modelo": "El error está en reducir las consecuencias a la penal. Además de la nulidad de la venta, quien abusa de la libertad de opinión puede enfrentar tres responsabilidades, que se pueden sumar (Ley Nº 19.733, sobre libertades de opinión e información).\n\nPenal, si la opinión constituye un delito, como la injuria o la calumnia; en los medios se considera también autor al director, salvo que pruebe que no hubo negligencia de su parte.\n\nCivil, por los daños causados al ofendido, según las reglas generales; en la injuria y la calumnia comprende el daño emergente, el lucro cesante y el daño moral.\n\nComunicacional, por llamarla de algún modo: el medio debe difundir gratis la aclaración o rectificación de quien fue ofendido o aludido injustamente.",
+  "articulos_referencia": "1466",
+  "tema": [
+   "recA757Asds3PF74K"
+  ],
+  "elementos_clave": "[{\"texto\": \"Hay tres responsabilidades, que se pueden sumar\", \"keywords\": [\"tres responsabilidades\", \"se pueden sumar\", \"acumularse\", \"son tres\", \"se suman\"], \"pregunta\": \"¿Cuántas responsabilidades puede enfrentar quien abusa de la libertad de opinión?\"}, {\"texto\": \"Civil, por los daños al ofendido (daño emergente, lucro cesante y daño moral)\", \"keywords\": [\"perjuicios\", \"dano moral\", \"lucro cesante\", \"dano emergente\", \"indemnizar\"], \"pregunta\": \"¿Qué responsabilidad responde por los daños causados al ofendido?\"}, {\"texto\": \"Comunicacional: el medio debe difundir gratis la aclaración o rectificación\", \"keywords\": [\"rectificacion\", \"aclaracion\", \"comunicacional\", \"difundir gratis\", \"derecho a respuesta\"], \"pregunta\": \"¿Qué debe hacer el medio respecto de quien fue aludido injustamente?\"}]",
+  "objetivo_pedagogico": "Evaluar si el alumno detecta las tres responsabilidades que puede enfrentar quien abusa de la libertad de opinión."
+ }
+}

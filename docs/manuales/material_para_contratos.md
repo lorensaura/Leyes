@@ -22,3 +22,14 @@
   no da posesión regular y no permite la acción publiciana (art. 894).
   Pedido de Laura (2026-11-26): usarla al tratar las solemnidades legales
   de la compraventa. Ya está usada en Bienes, V.5.A.2.2.2 (v) c).
+
+## Preguntas de Práctica para Compraventa
+
+- **Venta de cosa futura y venta de la suerte (art. 1813).** Pedido de
+  Laura (2026-12-01, revisión de la tanda 5 de Acto Jurídico): la
+  Justificación `aj-just-094` ("¿Por qué la venta de una cosa futura se
+  entiende sujeta a condición, mientras que la venta de la suerte es pura
+  y simple?") es más de compraventa que de Acto Jurídico, y se agrega a
+  las preguntas de compraventa aunque se repita. Texto completo (respuesta
+  modelo y elementos clave) en `scripts/practica_aj/lote_just5.py` y en
+  Airtable (base Evaluación I-III de AJ, tabla Justificación).

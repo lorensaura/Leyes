@@ -11,9 +11,10 @@
 ## Estado por capítulo
 
 **Dónde quedó (al 2026-12-01). Publicadas Nulidad, Error y la tanda 4
-(345 preguntas de Evaluación de AJ en la app). La tanda 5 tiene revisada
-solo Aplicación; las tandas 5 (resto), 6, 7 y 8 esperan la revisión de
-Laura, pero ya llevan aplicados los criterios de su revisión de la tanda 4.
+(345 preguntas de Evaluación de AJ en la app). La tanda 5 está revisada
+completa y corregida (falta que Laura vea el informe de cambios y decida
+dos cosas, ver la tanda 5 abajo); las tandas 6, 7 y 8 esperan su revisión,
+pero ya llevan aplicados los criterios de su revisión de la tanda 4.
 Lo último está commiteado en la rama `worktree-aj-ejemplos-error`, por
 fusionar a `main` con GitHub Desktop. Sigue la tanda 9 (voluntad,
 formación del consentimiento, capacidad y formalidades).
@@ -43,8 +44,9 @@ así que no depende del repo:**
   `aj-just-068`, `073` y `aj-aplic-070`)**: revisada por Laura, corregida y
   **publicada el 2026-12-01** (sincronizada: Supabase tiene 345 filas
   `acto_juridico`). **Tanda 5, Objeto
-  y objeto ilícito (128)**: Aplicación revisada y corregida el 2026-12-01;
-  faltan Detección, Justificación y MC (detalle en "Siguiente paso exacto").
+  y objeto ilícito (127, tras eliminar `aj-det-123`)**: los cuatro tipos
+  revisados por Laura y corregidos el 2026-12-01, sin publicar (detalle en
+  "Siguiente paso exacto").
   **Tanda 6, Dolo, fuerza y lesión (123, tras eliminar `aj-det-148`)**: cargada el 2026-11-29, sin
   publicar, esperando la revisión de Laura.
   **Tanda 7, Cap. I sin clasificaciones y modalidades (114 nuevas + 6 del
@@ -759,8 +761,8 @@ amigo que opinaba (`aj-aplic-148` y `172`, ahora lo sostiene una parte) y
 Quedaron igual, a propósito: autores chilenos como palabra clave
 alternativa, artículos centrales del tema, Aplicación donde afirma una
 parte o su abogado, y la historia de la lesión (tradición del Código).
-**Pendiente de Laura:** revisar Detección, Justificación y MC de la tanda
-5, y las tandas 6, 7 y 8. **Ojo técnico:** `subir_eval.py` a veces se
+**Pendiente de Laura:** ver el informe de cambios de la tanda 5 y decidir
+lo que queda abierto (abajo), y revisar las tandas 6, 7 y 8. **Ojo técnico:** `subir_eval.py` a veces se
 cuelga esperando a Airtable (sin tiempo límite); si pasa, correrlo con
 `socket.setdefaulttimeout(60)` y reintentar.
 Si se corrige el caso o el enunciado de un ítem ya cargado, primero se
@@ -768,8 +770,24 @@ parcha en Airtable por id (así se hizo con `aj-aplic-068`, `088`, `095`
 y `121`).
 
 **Tanda 5, Objeto (tema 13) y objeto ilícito (tema 14): hecha el
-2026-11-28; Aplicación revisada y corregida el 2026-12-01; Detección,
-Justificación y MC esperando la revisión de Laura.** 128 preguntas en la base
+2026-11-28; revisada por Laura y corregida el 2026-12-01 (Aplicación en la
+mañana; Detección, Justificación y MC en la tarde), sin publicar.**
+Cambios de la segunda revisión (17, cargados en Airtable con
+`--actualizar`; informe
+`DERECHO LIBRE/Informes/Informe_AJ_tanda5_cambios_revision.html`): fuera
+autores, artículos y "1683" de palabras clave (`aj-det-108`, `118`, `119`,
+`aj-just-104`, `113`); `aj-just-105` ya no exige artículos que el enunciado
+no pide (el Código no usa la expresión siempre en el mismo sentido);
+`aj-mc-108` reformulada (cómo construye la doctrina la definición);
+distractores nuevos en `aj-mc-110`, `117` y `120`; `aj-mc-124` sin "el
+contrato producirá sus efectos" (la multa es la otra sanción del art. 10).
+**`aj-det-123` eliminada** (libertad de opinión, más constitucional;
+respaldo en `generado/eliminada_aj-det-123.json`). `aj-just-094` anotada
+para compraventa en `docs/manuales/material_para_contratos.md`.
+**Abierto, lo decide Laura:** (1) la opción B de `aj-mc-105` (pidió
+opciones; en el informe van tres, se recomienda la imposibilidad física);
+(2) si `aj-just-094` sale de AJ o queda en los dos lados. Resuelto eso,
+se publica la tanda 5. Originalmente 128 preguntas en la base
 I-III, sin publicar y en Revisar: `aj-aplic-091` a `122`
 (`lote_aplic5.py`), `aj-det-092` a `123` (`lote_det5.py`), `aj-just-089`
 a `120` (`lote_just5.py`) y `aj-mc-093` a `124` (`lote_mc6.py`; la
