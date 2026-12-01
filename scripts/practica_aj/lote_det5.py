@@ -103,9 +103,9 @@ ITEMS = [
   respaldo=['II.C.2.1']),
 
  dict(sub='T14.2',
-  caso='Un alumno escribe: "Si alguien compra por un precio fijo todas las trufas que aparezcan en un bosque durante el invierno, haya muchas, pocas o ninguna, y no aparece ninguna, el contrato se mira como no hecho y debe devolverse el precio. Y si una persona vende un caballo que, sin que nadie lo supiera, había muerto la noche anterior, el contrato es válido: el vendedor solo debe indemnizar al comprador."',
+  caso='Un alumno escribe: "Si alguien compra por un precio fijo todas las trufas que aparezcan en un bosque durante el invierno, y no aparece ninguna, el contrato se mira como no hecho y debe devolverse el precio. Y si una persona vende un caballo que, sin que nadie lo supiera, había muerto la noche anterior, el contrato es válido: el vendedor solo debe indemnizar al comprador."',
   enunciado=ENUN,
-  respuesta='Hay dos errores.\n\nPrimero, en la compra de todas las trufas que aparezcan, haya o no, lo que se compró fue la suerte: la posibilidad de que la cosa llegue a existir. Esa venta es pura y simple, no condicional, y es un contrato aleatorio (art. 1813). Si no aparece ninguna, el comprador igual debe pagar el precio: corrió el riesgo.\n\nSegundo, la cosa que no existe al celebrarse el acto deja al acto sin objeto. La venta de una cosa que al perfeccionarse el contrato se supone existente y no existe no produce efecto alguno (art. 1814). Según la doctrina que se siga, será inexistente o, a lo menos, nula de nulidad absoluta; no es un contrato válido.',
+  respuesta='Hay dos errores.\n\nPrimero, en la compra de todas las trufas que aparezcan, la naturaleza del contrato muestra que lo que se compró fue la suerte: un precio fijo por todo lo que aparezca, sin importar cuánto sea. Es decir, se compró la posibilidad de que la cosa llegue a existir. Esa venta es pura y simple, no condicional, y es un contrato aleatorio (art. 1813). Si no aparece ninguna, el comprador igual debe pagar el precio: corrió el riesgo.\n\nSegundo, la cosa que no existe al celebrarse el acto deja al acto sin objeto. La venta de una cosa que al perfeccionarse el contrato se supone existente y no existe no produce efecto alguno (art. 1814). Según la doctrina que se siga, será inexistente o, a lo menos, nula de nulidad absoluta; no es un contrato válido.',
   elementos=[
    ('Se compró la suerte: la venta es pura y simple y aleatoria (art. 1813)',
     ['la suerte', 'aleatorio', 'aleatoria', '1813', 'pura y simple'],
@@ -310,13 +310,13 @@ ITEMS = [
   respuesta='Hay dos errores.\n\nPrimero, los autores no coinciden. Identificar lícito con comerciable es la postura de ALESSANDRI, pero para CLARO SOLAR objeto lícito es el que se ajusta a la ley y goza de su amparo; SOMARRIVA agrega las buenas costumbres y el orden público; y VELASCO LETELIER lo vincula con el art. 1461: es lícito el objeto que reúne todas las cualidades que ese artículo exige.\n\nSegundo, para VELASCO LETELIER el Código no usa la expresión siempre en el mismo sentido: solo la usa en su sentido propio en los arts. 1445, 1468 y 1682, y en un sentido impropio en otras normas, como los arts. 1462, 1464 y 1466.',
   elementos=[
    ('Los autores no coinciden: identificar lícito con comerciable es solo una postura',
-    ['no coinciden', 'no hay acuerdo', 'solo una postura', 'distintas posturas', 'alessandri', 'discrepan'],
+    ['no coinciden', 'no hay acuerdo', 'solo una postura', 'distintas posturas', 'no es sinonimo', 'discrepan'],
     '¿Comparten todos los autores ese concepto?'),
    ('Otras posturas: lo ajustado a la ley; agregar buenas costumbres y orden público; reunir las cualidades del art. 1461',
-    ['buenas costumbres', 'ajusta a la ley', 'todas las cualidades', 'claro solar', 'somarriva', 'velasco'],
+    ['buenas costumbres', 'orden publico', 'ajusta a la ley', 'todas las cualidades', 'amparo de la ley'],
     '¿Qué otras concepciones del objeto lícito hay?'),
    ('Para una parte de la doctrina, el Código la usa en sentido propio solo en los arts. 1445, 1468 y 1682, y en sentido impropio en otros',
-    ['sentido propio', 'sentido impropio', 'impropio', '1468', 'no siempre en el mismo'],
+    ['sentido propio', 'sentido impropio', 'impropio', 'distintos sentidos', 'no siempre en el mismo'],
     '¿Usa el Código la expresión siempre con el mismo alcance?')],
   articulos='1445, 1461, 1462, 1464, 1466, 1468, 1682',
   objetivo='Evaluar si el alumno detecta que la doctrina no coincide en el concepto de objeto lícito y la distinción entre sentido propio e impropio de la expresión.',
@@ -452,7 +452,7 @@ ITEMS = [
 
  # T15.4 Enajenación del art. 1464 (11 exámenes: 4)
  dict(sub='T15.4',
-  caso='Un alumno escribe: "El Nº 2 del art. 1464 es inútil: los derechos que la ley no permite traspasar, como el de habitación o el de pedir alimentos, son cosas incomerciables, y por eso ya los cubre el Nº 1. Ambas categorías coinciden por completo."',
+  caso='Un alumno escribe: "El Nº 2 del art. 1464 es inútil: los derechos que la ley no permite traspasar, como el de habitación o el de pedir alimentos, son cosas incomerciables, y por eso ya los cubre el Nº 1."',
   enunciado=ENUN,
   respuesta='Hay un error de fondo. Los derechos personalísimos, como los de uso y habitación (art. 819) o el de pedir alimentos (art. 334), no están fuera del comercio: sí pueden ser objeto de dominio o posesión de particulares. Lo que tienen de especial es que son inalienables: su titular no puede traspasarlos.\n\nPor eso el Nº 2 no sobra. El Código sigue en esto la distinción romana: toda cosa incomerciable es inalienable, pero no toda cosa inalienable es incomerciable.',
   elementos=[
@@ -472,13 +472,13 @@ ITEMS = [
  dict(sub='T15.4',
   caso='Un alumno escribe: "Si en una compraventa el comprador se obliga a no vender el inmueble durante cinco años y lo vende y transfiere antes, esa transferencia tiene objeto ilícito por el Nº 3 del art. 1464. En cambio, si una ley orgánica (como la del SERVIU) prohíbe enajenar un inmueble con operaciones pendientes y se enajena igual, la enajenación es válida, porque el Nº 3 solo menciona las cosas embargadas."',
   enunciado=ENUN,
-  respuesta='El alumno invierte las dos reglas.\n\nLas prohibiciones voluntarias de enajenar, que pactan las partes en un contrato, no producen objeto ilícito si se infringen: el Nº 3 exige que la medida venga de un decreto judicial. Lo que hay es un incumplimiento contractual, que se sanciona con las reglas de la responsabilidad contractual.\n\nLas prohibiciones legales de enajenar, como las de las leyes orgánicas de algunas instituciones (el SERVIU, por ejemplo), son prohibiciones de la ley, y el contrato solo las reproduce para facilitar su inscripción. Violarlas sí produce nulidad por objeto ilícito.',
+  respuesta='El alumno invierte las dos reglas.\n\nLas prohibiciones voluntarias de enajenar, que pactan las partes en un contrato (la cláusula de no enajenar), no producen objeto ilícito si se infringen: el Nº 3 exige que la medida venga de un decreto judicial. Lo que hay es un incumplimiento contractual, que se sanciona con las reglas de la responsabilidad contractual.\n\nLas prohibiciones legales de enajenar, como las de las leyes orgánicas de algunas instituciones (el SERVIU, por ejemplo), son prohibiciones de la ley, y el contrato solo las reproduce para facilitar su inscripción. Violarlas sí produce nulidad por objeto ilícito.',
   elementos=[
    ('El Nº 3 exige que la medida venga de un decreto judicial',
     ['decreto judicial', 'orden del juez', 'resolucion judicial', 'medida judicial', 'venga del juez'],
     '¿De dónde debe venir la prohibición para que rija el Nº 3?'),
    ('Infringir la prohibición voluntaria es un incumplimiento contractual, no objeto ilícito',
-    ['incumplimiento contractual', 'responsabilidad contractual', 'no hay objeto ilicito', 'no produce objeto ilicito', 'solo incumplimiento'],
+    ['incumplimiento contractual', 'responsabilidad contractual', 'no hay objeto ilicito', 'no produce objeto ilicito', 'solo incumplimiento', 'clausula de no enajenar'],
     '¿Qué consecuencia tiene infringir la prohibición que pactaron las partes?'),
    ('Violar una prohibición legal de enajenar sí produce nulidad por objeto ilícito',
     ['prohibicion legal', 'nulidad por objeto ilicito', 'si produce nulidad', 'es nula', 'nulidad absoluta'],
@@ -499,7 +499,7 @@ ITEMS = [
     ['aunque no este inscrito', 'aunque no se inscriba', 'solo para terceros', 'oponer a terceros', 'alcanza a terceros', 'respecto de terceros'],
     '¿Qué papel cumple la inscripción en el registro?'),
    ('La autorización debe ser anterior: darla después sería ratificar una nulidad absoluta, que no se sanea así (art. 1683)',
-    ['anterior', 'previa', '1683', 'no se ratifica', 'no cabe ratificar', 'ratificacion'],
+    ['anterior', 'previa', 'nulidad absoluta', 'no se ratifica', 'no cabe ratificar', 'ratificacion'],
     '¿Sirve una autorización dada después de la enajenación?')],
   articulos='1683',
   objetivo='Evaluar si el alumno detecta desde cuándo existe el embargo, el papel de la inscripción y que la autorización posterior no sanea la nulidad.',
@@ -511,10 +511,10 @@ ITEMS = [
   respuesta='Hay tres errores.\n\nPrimero, el punto es discutido. Una parte de la doctrina (CLARO SOLAR, LEÓN HURTADO y VIAL) sostiene que la enajenación forzada es válida: el Nº 3 castiga la conducta del deudor que traspasa voluntariamente la cosa, y en el remate enajena el juez, incluso contra su voluntad. Así se desprende también del art. 528 C.P.C., que admite dos o más ejecuciones sobre los mismos bienes. Otros sostienen que el remate tiene objeto ilícito, porque la ley no distingue.\n\nSegundo, la jurisprudencia no es uniforme: ha fallado en los dos sentidos.\n\nTercero, la ley no exige formalidades para el consentimiento del acreedor: puede ser expreso o tácito, como cuando el comprador es el propio acreedor embargante.',
   elementos=[
    ('Para una parte de la doctrina la enajenación forzada es válida: en el remate enajena el juez, no el deudor (art. 528 C.P.C.)',
-    ['enajena el juez', 'forzada es valida', '528', 'contra la voluntad', 'claro solar', 'leon hurtado'],
+    ['enajena el juez', 'enajenacion forzada', 'castiga al deudor', 'traspasa voluntariamente', 'contra la voluntad'],
     '¿Qué sostiene la doctrina que defiende la validez del remate?'),
    ('Es discutido y la jurisprudencia ha fallado en los dos sentidos',
-    ['discutido', 'dos sentidos', 'no es uniforme', 'ambos sentidos', 'fallos contradictorios'],
+    ['discutido', 'dos sentidos', 'no es uniforme', 'ambos sentidos', 'fallos contradictorios', 'ley no distingue'],
     '¿Hay una sola respuesta en los tribunales?'),
    ('El consentimiento del acreedor no requiere formalidades: puede ser expreso o tácito',
     ['tacito', 'sin formalidades', 'expreso o tacito', 'no exige formalidades', 'cualquier forma'],
@@ -582,23 +582,6 @@ ITEMS = [
   objetivo='Evaluar si el alumno detecta la diferencia entre juegos de azar y juegos lícitos y las excepciones autorizadas por la ley.',
   respaldo=['II.C.4.5']),
 
- dict(sub='T15.6',
-  caso='Un alumno escribe: "El art. 1466 declara nula la venta de impresos condenados como abusivos de la libertad de prensa. Fuera de esa nulidad, quien abusa de la libertad de opinión solo puede enfrentar una responsabilidad penal; la civil y cualquier otra quedan excluidas."',
-  enunciado=ENUN,
-  respuesta='El error está en reducir las consecuencias a la penal. Además de la nulidad de la venta, quien abusa de la libertad de opinión puede enfrentar tres responsabilidades, que se pueden sumar (Ley Nº 19.733, sobre libertades de opinión e información).\n\nPenal, si la opinión constituye un delito, como la injuria o la calumnia; en los medios se considera también autor al director, salvo que pruebe que no hubo negligencia de su parte.\n\nCivil, por los daños causados al ofendido, según las reglas generales; en la injuria y la calumnia comprende el daño emergente, el lucro cesante y el daño moral.\n\nComunicacional, por llamarla de algún modo: el medio debe difundir gratis la aclaración o rectificación de quien fue ofendido o aludido injustamente.',
-  elementos=[
-   ('Hay tres responsabilidades, que se pueden sumar',
-    ['tres responsabilidades', 'se pueden sumar', 'acumularse', 'son tres', 'se suman'],
-    '¿Cuántas responsabilidades puede enfrentar quien abusa de la libertad de opinión?'),
-   ('Civil, por los daños al ofendido (daño emergente, lucro cesante y daño moral)',
-    ['perjuicios', 'dano moral', 'lucro cesante', 'dano emergente', 'indemnizar'],
-    '¿Qué responsabilidad responde por los daños causados al ofendido?'),
-   ('Comunicacional: el medio debe difundir gratis la aclaración o rectificación',
-    ['rectificacion', 'aclaracion', 'comunicacional', 'difundir gratis', 'derecho a respuesta'],
-    '¿Qué debe hacer el medio respecto de quien fue aludido injustamente?')],
-  articulos='1466',
-  objetivo='Evaluar si el alumno detecta las tres responsabilidades que puede enfrentar quien abusa de la libertad de opinión.',
-  respaldo=['II.C.4.6']),
 ]
 
 INFORME = dict(
@@ -635,7 +618,6 @@ INFORME['revisar'] = [
  ('aj-det-117', 'Prohibición voluntaria frente a prohibición legal de enajenar (el ejemplo del SERVIU es del manual).'),
  ('aj-det-118', 'Desde cuándo hay embargo, papel de la inscripción y autorización posterior (art. 1683). Tres errores.'),
  ('aj-det-119', 'Punto discutido: enajenación forzada (remate). Mira que la respuesta lo presente como discutido.'),
- ('aj-det-123', 'Responsabilidades por abuso de la libertad de opinión (Ley 19.733, resumida, no transcrita).'),
 ]
 INFORME['avisos'] = [
  '<b>Tanda 5, dos temas:</b> Objeto (tema 13) y objeto ilícito (tema 14). 32 preguntas de Detección de error, con la misma regla de cantidad que Aplicación.',
