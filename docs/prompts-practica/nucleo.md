@@ -158,6 +158,18 @@ permita), en vez de descartarlo directo, a menos que el punto de derecho
 en sí sea puramente memorístico (ej. un plazo puntual), caso en el que
 probablemente rinde mejor como Memorice o Flashcard.
 
+**Sin doctrina ni legislación extranjera que el alumno deba saber**
+(Laura, revisión de la tanda 3 de Acto Jurídico, 2026-11-29). Lo que
+dicen el Código italiano, el alemán o el suizo, cómo usa una palabra la
+doctrina extranjera o de qué doctrina comparada viene una distinción no
+se pregunta para el examen de grado: no va como elemento clave, ni como
+pregunta del enunciado, ni como opción correcta. Sí entra la **tradición
+de donde viene el Código** (romana, francesa, Pothier, Bello que se
+aparta de Pothier), dicha en una frase, y lo que el manual trae como
+derecho chileno aunque toque lo extranjero (por ejemplo, los tribunales
+extranjeros y el objeto ilícito). Si sacar lo extranjero deja la pregunta
+sin tema propio o repitiendo otra del mismo tipo, se propone eliminarla.
+
 ## 0. Regla de oro: prohibido alucinar, y cómo se aplica en la práctica
 
 No trabajas de memoria. Trabajas **solo** con el texto del manual de

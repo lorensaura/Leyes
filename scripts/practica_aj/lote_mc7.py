@@ -440,11 +440,11 @@ ITEMS = [
   enunciado='¿Impide eso que haya lesión en el Código chileno?',
   opciones=[
    ('No: en Chile basta el desequilibrio objetivo entre las prestaciones.',
-    'CORRECTO. En Chile la lesión opera con un criterio objetivo. Otras legislaciones, como la alemana o la suiza, exigen que el beneficiado haya explotado la penuria, ligereza o inexperiencia del otro.'),
+    'CORRECTO. En Chile la lesión opera con un criterio objetivo: basta que la desproporción supere lo que la ley tolera, sin que importe si el beneficiado se aprovechó del otro.'),
    ('No: en Chile solo el vendedor puede sufrir lesión en la compraventa.',
     SEMI + 'el comprador también puede sufrir lesión enorme (art. 1889). Lo que importa es que en Chile basta el desequilibrio objetivo.'),
    ('Sí: la lesión exige que se explote la inexperiencia de la víctima.',
-    'Incorrecto. Eso lo exigen otras legislaciones, como la alemana o la suiza. En Chile basta el desequilibrio objetivo.'),
+    'Incorrecto. El Código chileno no exige que se explote la inexperiencia de la víctima: basta el desequilibrio objetivo.'),
    ('Sí: la lesión es un vicio del consentimiento, como el dolo.',
     'Incorrecto. La doctrina nacional coincide ampliamente en que la lesión no es un vicio del consentimiento, salvo en la aceptación de una herencia.')],
   correcta='A',

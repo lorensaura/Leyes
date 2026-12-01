@@ -31,12 +31,63 @@ def misma(p, w):
     if p.isdigit() or w.isdigit() or len(p) <= 3 or len(w) <= 3: return p == w
     return p[:5] == w[:5]
 def literal(kw, texto): return qt(kw) in qt(texto)
-def flexible(kw, texto):
-    if literal(kw, texto): return True
-    pal, ws = palabras(kw), palabras(texto)
+
+# Negaciones (2026-11-29): una keyword no cuenta si su última palabra con significado está
+# negada en la respuesta ("es traslaticia, no declarativa" no obtiene "declarativa"). Misma
+# regla que marcarNegaciones() en app/alternativas.html; mantener las dos iguales.
+NEGADORES = {'no', 'nunca', 'jamas', 'tampoco', 'ni'}
+NEG_KW = NEGADORES | {'sin', 'ningun', 'ninguno', 'ninguna', 'nada', 'nadie'}  # keyword ya negativa: no se revisa
+NO_NIEGA = {'solo', 'solamente', 'unicamente', 'obstante'}  # "no solo", "no obstante"
+CORTES = {'sino', 'pero', 'aunque', 'porque', 'que', 'y', 'e', 'mientras', 'cuando', 'si', 'pues'}
+COPULAS = {'es', 'son', 'fue', 'fueron', 'era', 'eran', 'sera', 'seria', 'sea', 'estan', 'estaba'}
+ALCANCE = 4  # palabras con significado que alcanza la negación
+NIEGA_LO_QUE_SIGUE = {'cierto', 'efectivo', 'verdad', 'correcto', 'exacto', 'efectiva', 'correcta', 'exacta'}
+
+def tokens(t):
+    """[(palabra, negada, inicio, fin)] del texto ya normalizado con qt()."""
+    out, quedan = [], 0
+    ms = list(re.finditer(r'[a-z0-9]+|[^a-z0-9\s]', t))
+    for i, m in enumerate(ms):
+        w = m.group()
+        if not re.match(r'[a-z0-9]', w):
+            quedan = 0; continue
+        # "no es cierto que haya error": la negación sigue después del "que"
+        if w == 'que' and quedan and out and out[-1][0] in NIEGA_LO_QUE_SIGUE: quedan = ALCANCE
+        elif w in CORTES: quedan = 0
+        # un "ser/estar" que no va pegado al "no" abre otra oración: "para no molestar ES válido"
+        if w in COPULAS and quedan and (quedan < ALCANCE or (out and out[-1][0] not in NEGADORES)): quedan = 0
+        if w in NEGADORES:
+            sig = [x.group() for x in ms[i + 1:i + 3]]
+            no_niega = w == 'no' and sig and (sig[0] in NO_NIEGA or (len(sig) == 2 and sig[0] in ('cabe', 'hay') and sig[1] == 'duda'))
+            out.append((w, False, m.start(), m.end()))
+            quedan = 0 if no_niega else ALCANCE
+            continue
+        out.append((w, quedan > 0, m.start(), m.end()))
+        if quedan and w not in VACIAS: quedan -= 1
+    return out
+
+def flexible(kw, texto, negaciones=True):
+    k, t, pal = qt(kw), qt(texto), palabras(kw)
+    revisar = negaciones and bool(pal) and not any(w in NEG_KW for w in re.findall(r'[a-z0-9]+', k))
+    toks = tokens(t)
+    negada_fin = {e: neg for (_, neg, _, e) in toks}
+    i = t.find(k)
+    while i != -1:
+        if not revisar: return True
+        ult = None
+        for mm in re.finditer(r'[a-z0-9]+', k):
+            if mm.group() not in VACIAS: ult = i + mm.end()
+        if ult is None or not negada_fin.get(ult, False): return True
+        i = t.find(k, i + 1)
     if not pal: return False
+    ws = [(w, neg) for (w, neg, _, _) in toks if w not in VACIAS]
     n = max(len(pal), 8)
-    return any(all(any(misma(p, w) for w in ws[i:i + n]) for p in pal) for i in range(len(ws)))
+    for j in range(len(ws)):
+        tr = ws[j:j + n]
+        if all(any(misma(p, w) for w, _ in tr) for p in pal):
+            if not revisar or any(misma(pal[-1], w) and not neg for w, neg in tr):
+                return True
+    return False
 def nota(elementos, texto, fn):
     ok = [any(fn(k, texto) for k in el.get('keywords', [])) for el in elementos]
     return sum(ok), len(ok), bool(ok) and sum(ok) / len(ok) >= 0.75

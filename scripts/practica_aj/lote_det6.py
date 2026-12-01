@@ -456,25 +456,6 @@ ITEMS = [
   objetivo='Evaluar si el alumno detecta que la lesión se da en los contratos onerosos conmutativos y excluye los actos gratuitos y los aleatorios.',
   respaldo=['IV.C.1']),
 
- dict(sub='T12.1',
-  caso='Un alumno escribe: "En todas las legislaciones, para que exista lesión no basta la desproporción: hay que probar que el contratante favorecido se aprovechó de la necesidad o la inexperiencia del otro. El Código chileno, como todos, sigue esa regla."',
-  enunciado=ENUN,
-  respuesta='Hay dos errores.\n\nPrimero, no todas las legislaciones exigen ese elemento subjetivo. Lo exigen, por ejemplo, el Código Civil alemán (art. 138) y el Código Suizo de las Obligaciones (art. 21): que quien se benefició haya explotado la penuria, la ligereza o la inexperiencia del lesionado. Otros ordenamientos prescinden de ese requisito y sancionan la sola desproporción.\n\nSegundo, el Código chileno es uno de estos últimos: la lesión opera con un criterio objetivo, y basta el desequilibrio que supera lo que la ley tolera, sin que se exija nada en la mente de la víctima.',
-  elementos=[
-   ('No todas: lo exigen, por ejemplo, el Código alemán (art. 138) y el suizo (art. 21)',
-    ['aleman', 'alemana', 'suizo', 'solo algunas', 'algunas legislaciones'],
-    '¿Qué legislaciones exigen ese aprovechamiento?'),
-   ('Otros ordenamientos sancionan la sola desproporción',
-    ['sola desproporcion', 'prescinden', 'otros ordenamientos', 'sin elemento subjetivo', 'basta el desequilibrio'],
-    '¿Hay legislaciones que se conforman con el desequilibrio?'),
-   ('En Chile el criterio es objetivo',
-    ['objetivo', 'criterio objetivo', 'desequilibrio objetivo', 'nada en la mente', 'no exige aprovechamiento'],
-    '¿Qué criterio sigue el Código chileno?')],
-  articulos='',
-  objetivo='Evaluar si el alumno detecta que no todas las legislaciones exigen un elemento subjetivo en la lesión y que en Chile opera un criterio objetivo.',
-  respaldo=['IV.C.1', 'IV.C.2']),
-
- # T12.2 ¿Es la lesión un vicio del consentimiento? (3 exámenes: 2)
  dict(sub='T12.2',
   caso='Un alumno escribe: "La doctrina chilena está de acuerdo en que la desproporción de las prestaciones es un vicio del consentimiento, y por eso el art. 1451 la enumera junto al error, la fuerza y el dolo, siguiendo a Pothier, que la entendía igual."',
   enunciado=ENUN,
@@ -600,7 +581,7 @@ INFORME = dict(
   ('Persona que la ejerce (II.A.7.4)', 'Beneficiado que no sabe nada; matrimonio (Ley 19.947).'),
   ('Prueba y efectos (II.A.7.5 y 7.6)', 'Quién prueba y con qué; efectos de la fuerza moral y física invertidos.'),
   ('Temor reverencial (II.A.7.8)', 'El "solo"; indignidad del art. 972.'),
-  ('Lesión (IV.C)', 'Concepto técnico; legislaciones con elemento subjetivo; no es vicio; tres criterios y tesis minoritaria; art. 1889; otros casos; sanción y art. 1890; permuta e hipoteca.'),
+  ('Lesión (IV.C)', 'Concepto técnico; no es vicio; tres criterios y tesis minoritaria; art. 1889; otros casos; sanción y art. 1890; permuta e hipoteca.'),
  ],
  cobertura=[],
  revisar=[],
@@ -610,6 +591,6 @@ INFORME = dict(
 INFORME['cobertura'] = [(it['objetivo'].replace('Evaluar si el alumno ', '').rstrip('.'), it['sub']) for it in ITEMS]
 
 # Datos del informe (agregados al armar la tanda 6)
-INFORME['revisar'] = [('aj-det-128', '"Aparezca claramente" (art. 1458): distinta de la de Nulidad, que trataba el dolo de cualquier persona.'), ('aj-det-133', 'Libertad de prueba y presunciones legales (arts. 706 y 968 Nº 5).'), ('aj-det-136', 'Tres errores: excepción, propio dolo y plazo especial de la renuncia a los gananciales (art. 1782 inc. 3°).'), ('aj-det-138', 'Nombres de la fuerza física y moral intercambiados (terminología). Revisa que no sea solo memoria de nombres.'), ('aj-det-142', 'Matrimonio (Ley 19.947, art. 8 Nº 3): circunstancia externa.'), ('aj-det-144', 'Efectos de la fuerza moral y física invertidos; la sanción de la física se presenta como discutida.'), ('aj-det-146', 'Indignidad del art. 972.'), ('aj-det-148', 'Legislaciones extranjeras (alemana y suiza) con elemento subjetivo.'), ('aj-det-150', 'Tres criterios y la posición minoritaria (error sustancial). El nombre del autor queda solo como palabra clave alternativa.'), ('aj-det-152', 'Otros casos de lesión: mutuo y cláusula penal; la respuesta nombra además partición, anticresis e hipoteca.'), ('aj-det-154', 'Permuta (art. 1900) e hipoteca al duplo (art. 2431), caso que la doctrina rara vez trata como lesión.')]
+INFORME['revisar'] = [('aj-det-128', '"Aparezca claramente" (art. 1458): distinta de la de Nulidad, que trataba el dolo de cualquier persona.'), ('aj-det-133', 'Libertad de prueba y presunciones legales (arts. 706 y 968 Nº 5).'), ('aj-det-136', 'Tres errores: excepción, propio dolo y plazo especial de la renuncia a los gananciales (art. 1782 inc. 3°).'), ('aj-det-138', 'Nombres de la fuerza física y moral intercambiados (terminología). Revisa que no sea solo memoria de nombres.'), ('aj-det-142', 'Matrimonio (Ley 19.947, art. 8 Nº 3): circunstancia externa.'), ('aj-det-144', 'Efectos de la fuerza moral y física invertidos; la sanción de la física se presenta como discutida.'), ('aj-det-146', 'Indignidad del art. 972.'), ('aj-det-150', 'Tres criterios y la posición minoritaria (error sustancial). El nombre del autor queda solo como palabra clave alternativa.'), ('aj-det-152', 'Otros casos de lesión: mutuo y cláusula penal; la respuesta nombra además partición, anticresis e hipoteca.'), ('aj-det-154', 'Permuta (art. 1900) e hipoteca al duplo (art. 2431), caso que la doctrina rara vez trata como lesión.')]
 INFORME['avisos'] = ['<b>Tanda 6, tres temas:</b> Dolo (tema 10), Fuerza (tema 11) y Lesión (tema 23). 124 preguntas nuevas entre los cuatro tipos, 31 por tipo. Este informe es el de un tipo; los otros tres están en la página índice de la tanda.', '<b>Cantidad:</b> 4 en el único subtema con 10 o más exámenes (cuándo el dolo vicia el consentimiento) y 2 en el resto. La condonación del dolo lleva 1 por tipo: el art. 1465 ya se preguntó en los cuatro tipos de la tanda 5 (objeto ilícito), y aquí solo cabe el ángulo del vicio (el perdón exige que la víctima ya conozca el engaño).', '<b>Revisión de 1 de cada 3:</b> la lista "Qué revisar" tiene 11 de las 31. Con lo que encuentres hago una pasada por las 124.', '<b>Prueba del párrafo:</b> en las 31, el párrafo del alumno copiado como respuesta no obtiene ningún elemento, y una respuesta correcta en palabras propias aprueba.', '<b>No repite errores de Nulidad:</b> el dolo "cualquiera sea la persona", la fuerza de un tercero que solo indemniza, el cuadrienio con fechas y la lesión como causal general ya estaban en las tandas de Nulidad.']
 INFORME['redundancia'] = 'Dentro de este tipo, cada párrafo tiene un error distinto. Los dos de actos unilaterales (<code>aj-det-129</code> y <code>130</code>) se distinguen: uno niega que el dolo importe en ellos, el otro les exige los requisitos de los bilaterales. Entre tipos sí hay puntos repetidos, por la decisión del 28 de noviembre.'
