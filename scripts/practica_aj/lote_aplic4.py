@@ -126,25 +126,8 @@ ITEMS = [
   objetivo='Evaluar si el alumno identifica las posiciones causalista y anticausalista y lo que cada una exige.',
   respaldo=['II.D.1']),
 
- dict(sub='T16.1',
-  caso='Una alumna prepara su examen con dos preguntas del profesor: (1) "¿Qué hacían los canonistas medievales si dos personas celebraban una convención impecable por fuera, pero para ayudar a un fin reprobable?"; y (2) "¿Qué ocurría en Roma con quien se había enriquecido a costa de otro sin una justa causa?".',
-  enunciado='Responda las dos preguntas del profesor.',
-  respuesta='(1) Para los canonistas medievales, con quienes nace la teoría de la causa, el acuerdo de las partes no bastaba para que una convención obligara: además tenía que responder a un motivo lícito y moral. Por eso permitían al juez investigar qué había movido realmente a las partes, aunque el contrato se viera libre de vicio por fuera; era la forma de impedir que la voluntad se pusiera al servicio de un fin reprobable. Esa convención no obligaba.\n\n(2) Los romanos no construyeron una teoría general de la causa, pero la tuvieron en cuenta en casos concretos: todo enriquecimiento debía tener una justa causa, y quien se empobrecía sin ella podía pedir la devolución de lo dado mediante la condictio sine causa.',
-  elementos=[
-   ('Para los canonistas, el acuerdo no bastaba: debía responder a un motivo lícito y moral',
-    ['motivo licito', 'licito y moral', 'no bastaba el acuerdo', 'moral', 'no obligaba'],
-    '¿Bastaba el acuerdo de las partes para los canonistas?'),
-   ('Por eso el juez podía investigar lo que realmente había movido a las partes',
-    ['juez investigar', 'podia investigar', 'indagar', 'averiguar', 'investigaba'],
-    '¿Qué facultad le daban al juez para evitarlo?'),
-   ('En Roma, quien se empobrecía sin justa causa podía pedir la devolución (condictio sine causa)',
-    ['condictio', 'pedir la devolucion', 'restitucion', 'devolver lo dado', 'recuperar lo dado'],
-    '¿Qué podía hacer en Roma el que perdió algo en favor de otro sin razón que lo justificara?')],
-  articulos='',
-  objetivo='Evaluar si el alumno aplica la evolución histórica de la causa: los canonistas y la condictio romana.',
-  respaldo=['II.D.2']),
-
  # T16.2 Doctrinas de la causa (1 examen: 2)
+
  dict(sub='T16.2',
   caso='Don Sergio le dona a su vecina Elena una bicicleta eléctrica. Lo hace, según cuenta, para que ella lo invite a su cumpleaños y así poder conocer a su hermana, que le gusta.',
   enunciado='¿Cuál es la causa de la obligación o del acto de don Sergio según la doctrina clásica y según la doctrina del móvil o motivo determinante? Explique por qué difieren.',

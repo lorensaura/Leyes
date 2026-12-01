@@ -97,7 +97,7 @@ ITEMS = [
     ['libertad y voluntad', 'libertad', 'libre de vincularse', 'porque asi lo quiere', 'vincularse'],
     '¿De qué conceptos nace ese principio?'),
    ('Es la base de los códigos que siguieron al francés: el acto jurídico es la forma típica en que la voluntad crea relaciones',
-    ['codigo frances', 'siglo xviii', 'centro del sistema', 'forma tipica', 'xviii'],
+    ['codigo frances', 'codigo napoleon', 'centro del sistema', 'forma tipica', 'modelo frances'],
     '¿Qué lugar ocupa ese principio, y el acto jurídico, en los códigos que siguieron ese modelo?'),
    ('El Código le da al contrato fuerza de ley (art. 1545), con límites',
     ['1545', 'fuerza obligatoria', 'equivalente a la ley', 'ley para los contratantes', 'libertad de contratar'],

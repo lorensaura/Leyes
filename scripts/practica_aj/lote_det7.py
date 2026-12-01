@@ -90,13 +90,13 @@ ITEMS = [
 
  # T02.1 Concepto y fundamento de la autonomía de la voluntad (2 exámenes: 2)
  dict(sub='T02.1',
-  caso='Un alumno escribe: "La autonomía de la voluntad es una idea moderna, del siglo XX, que el Código de Bello no conoció. Por eso, en Chile el contrato solo obliga moralmente: el Código no le da una fuerza parecida a la de una ley."',
+  caso='Un alumno escribe: "La autonomía de la voluntad es una idea moderna, posterior al Código, que Bello no conoció. Por eso, en Chile el contrato solo obliga moralmente: el Código no le da una fuerza parecida a la de una ley."',
   enunciado=ENUN,
-  respuesta='Hay dos errores.\n\nPrimero, el principio de la autonomía de la voluntad nace de la unión de dos ideas, libertad y voluntad, propia del pensamiento jurídico y filosófico del siglo XVIII. Es la piedra angular del derecho civil desde el Código francés y de todos los códigos que lo tomaron como modelo, como el chileno.\n\nSegundo, el Código lo reconoce en distintas normas, la más importante de las cuales consagra la libertad de contratar y le da al contrato una fuerza obligatoria equivalente a la de la ley (art. 1545), condicionada al respeto de las leyes, las buenas costumbres y el orden público.',
+  respuesta='Hay dos errores.\n\nPrimero, el principio de la autonomía de la voluntad es anterior al Código: nace de la unión de dos ideas, libertad y voluntad, propia del pensamiento jurídico y filosófico del siglo XVIII. Es la piedra angular del derecho civil desde el Código francés y de todos los códigos que lo tomaron como modelo, como el chileno.\n\nSegundo, el Código lo reconoce en distintas normas, la más importante de las cuales consagra la libertad de contratar y le da al contrato una fuerza obligatoria equivalente a la de la ley (art. 1545), condicionada al respeto de las leyes, las buenas costumbres y el orden público.',
   elementos=[
-   ('El principio viene del siglo XVIII y es la piedra angular desde el Código francés, que inspiró al chileno',
-    ['siglo xviii', 'xviii', 'piedra angular', 'codigo frances', 'codigo napoleon'],
-    '¿De qué época viene el principio y qué lugar ocupa en los códigos como el chileno?'),
+   ('El principio es anterior al Código: es la piedra angular desde el Código francés, que inspiró al chileno',
+    ['anterior al codigo', 'piedra angular', 'codigo frances', 'codigo napoleon', 'modelo frances'],
+    '¿Qué lugar ocupaba ya ese principio en el código que sirvió de modelo al chileno?'),
    ('El contrato tiene una fuerza obligatoria equivalente a la de la ley (art. 1545)',
     ['1545', 'ley para los contratantes', 'libertad de contratar', 'equivalente a la ley', 'como una ley'],
     '¿Qué fuerza le da el Código a lo que las partes pactan?'),

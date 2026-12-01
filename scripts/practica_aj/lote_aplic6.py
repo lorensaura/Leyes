@@ -503,8 +503,8 @@ ITEMS = [
 
  # T12.2 ¿Es la lesión un vicio del consentimiento? (3 exámenes: 2)
  dict(sub='T12.2',
-  caso='Fabián vendió su auto, que valía $14.000.000, en $5.000.000, porque estaba apurado. Hoy quiere deshacer la venta y su amiga le dice: "Sufriste un perjuicio por la desproporción de precios, y eso es un vicio del consentimiento como el error o la fuerza. Puedes anular cualquier contrato en que pase eso".',
-  enunciado='¿Tiene razón la amiga? Fundamente con la naturaleza que la doctrina nacional le atribuye a esta figura en el Código.',
+  caso='Fabián vendió su auto, que valía $14.000.000, en $5.000.000, porque estaba apurado. Hoy quiere deshacer la venta y sostiene: "Sufrí un perjuicio por la desproporción de precios, y eso es un vicio del consentimiento como el error o la fuerza. Se puede anular cualquier contrato en que pase eso".',
+  enunciado='¿Tiene razón Fabián? Fundamente con la naturaleza que la doctrina nacional le atribuye a esta figura en el Código.',
   respuesta='No tiene razón. El art. 1451 enumera los vicios del consentimiento (error, fuerza y dolo) y no incluye la lesión. La doctrina nacional coincide ampliamente en que no es un vicio del consentimiento, con una sola excepción: la aceptación de una herencia.\n\nDa para ello razones históricas (el Proyecto de 1853 la trataba como vicio general, pero el art. 1451 finalmente no la recogió) y estructurales: en Chile la lesión opera con criterios puramente objetivos y solo existe en los casos que la ley señala expresamente. No hay una causal genérica para rescindir cualquier contrato por desproporción.\n\nLa compraventa de un auto no es uno de esos casos: la lesión enorme en la compraventa procede solo en la de bienes raíces (arts. 1888 y 1889). Fabián no puede deshacer la venta por ese motivo.',
   elementos=[
    ('El art. 1451 no la incluye y la doctrina mayoritaria no la considera un vicio del consentimiento',
