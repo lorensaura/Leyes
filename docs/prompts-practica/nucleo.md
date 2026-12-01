@@ -170,6 +170,35 @@ derecho chileno aunque toque lo extranjero (por ejemplo, los tribunales
 extranjeros y el objeto ilícito). Si sacar lo extranjero deja la pregunta
 sin tema propio o repitiendo otra del mismo tipo, se propone eliminarla.
 
+**Criterios de la revisión de la tanda 4 de Acto Jurídico (Laura, 2026-12-01):**
+- **Palabras clave:** ningún autor extranjero (Betti, Coviello, Planiol,
+  Dabin), tampoco como alternativa; los chilenos (Velasco, Alessandri) y
+  los de la tradición del Código (Domat, Pothier) pueden quedar como
+  alternativa. Nada de detalle histórico como palabra clave ("apogeo").
+  Ni números de rol de fallos ni números de ley o artículo que nadie
+  memoriza (art. 318 del Código Bustamante, Ley 19.971) o de otra materia
+  (arts. 956 y 1226): en su lugar, el concepto ("desde la delación").
+  Los artículos centrales del tema pueden quedar.
+- **Aplicación no es Detección de error:** la afirmación que se discute
+  la sostiene una parte del caso (el vecino cree que la venta no vale
+  porque él no consintió), no un estudiante, un amigo o un comentarista
+  que opina sobre doctrina. Tampoco "responda las preguntas del profesor":
+  eso no es un caso.
+- **Historia:** solo lo indispensable y en temas donde la historia es
+  parte del contenido (causa, capacidad de la mujer casada, origen de la
+  inexistencia). Una pregunta entera de historia (canonistas, origen
+  francés de la doctrina dual) se elimina.
+- **Discriminación MC:** cada distractor debe exigir saber derecho para
+  descartarlo; nada de opciones absurdas ("la sociedad es una
+  obligación", "el Código no definió la causa", "cláusula abusiva que la
+  ley permite"). Antes de proponer un distractor semi correcto, revisar
+  que no sea también correcto (dolo en vez de causa ilícita).
+- **El caso no regala la respuesta:** fuera frases como "no se infringió
+  ninguna ley" o "el contrato cumple todos los requisitos".
+- **Fallos citados:** cada fallo que entre a una pregunta o al manual se
+  anota en Airtable, base "Digesto · Jurisprudencia por revisar"
+  (`appzL19W59YR161Ps`, tabla Fallos), para revisar si hay uno más reciente.
+
 ## 0. Regla de oro: prohibido alucinar, y cómo se aplica en la práctica
 
 No trabajas de memoria. Trabajas **solo** con el texto del manual de

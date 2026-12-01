@@ -97,9 +97,9 @@ ITEMS = [
 
  # T14.2 Objeto que recae sobre una cosa: real (5 exámenes: 2)
  dict(sub='T14.2',
-  caso='Una apicultora de Chillán hace dos ventas en septiembre. A una tienda le vende toda la miel que produzcan sus colmenas en la temporada, a $6.000 el kilo. A un comerciante le vende, por $1.500.000 pagados al contado, "lo que produzcan las colmenas del campo nuevo, sea mucho, poco o nada". En octubre una plaga mata todas sus abejas y no se produce miel alguna.',
+  caso='Una apicultora de Chillán hace dos ventas en septiembre. A una tienda le vende toda la miel que produzcan sus colmenas en la temporada, a $6.000 el kilo. A un comerciante le vende, por $1.500.000 pagados al contado, "todo lo que produzcan las colmenas del campo nuevo". En octubre una plaga mata todas sus abejas y no se produce miel alguna.',
   enunciado='¿Qué ocurre con cada venta? ¿Debe la apicultora devolver los $1.500.000?',
-  respuesta='Las dos ventas recaen sobre algo que no existía al contratar, pero que se esperaba que existiera, y el art. 1461 admite como objeto tanto las cosas que existen como las que se espera que existan. El art. 1813 obliga a distinguir qué se vendió.\n\nEn la venta a la tienda se vendió la cosa futura misma, la miel, a tanto el kilo. Esa venta se entiende hecha bajo la condición suspensiva de que la cosa llegue a existir. Como no se produjo miel, la condición falló y la venta se mira como no hecha (salvo que las partes hubieran pactado otra cosa).\n\nEn la venta al comerciante, por la forma del contrato ("sea mucho, poco o nada"), lo que se compró fue la suerte: la posibilidad de que la miel llegue a existir. Esa venta es pura y simple, y es un contrato aleatorio. El comerciante corrió el riesgo, y la apicultora no debe devolver los $1.500.000.',
+  respuesta='Las dos ventas recaen sobre algo que no existía al contratar, pero que se esperaba que existiera, y el art. 1461 admite como objeto tanto las cosas que existen como las que se espera que existan. El art. 1813 obliga a distinguir qué se vendió.\n\nEn la venta a la tienda se vendió la cosa futura misma, la miel, a tanto el kilo. Esa venta se entiende hecha bajo la condición suspensiva de que la cosa llegue a existir. Como no se produjo miel, la condición falló y la venta se mira como no hecha (salvo que las partes hubieran pactado otra cosa).\n\nEn la venta al comerciante, en cambio, la naturaleza del contrato muestra que lo que se compró fue la suerte: un precio fijo, pagado de contado, por todo lo que se produzca, sin importar cuánto sea. Es decir, se compró la posibilidad de que la miel llegue a existir. Esa venta es pura y simple, y es un contrato aleatorio. El comerciante corrió el riesgo, y la apicultora no debe devolver los $1.500.000.',
   elementos=[
    ('Puede ser objeto la cosa que se espera que exista (art. 1461)',
     ['se espera que exista', 'cosa futura', 'que se espera', 'puede llegar a existir', 'esperarse'],
@@ -371,7 +371,7 @@ ITEMS = [
     ['primera es valida', 'valida la primera', 'jurisdicciones extranjeras', 'tribunales extranjeros', 'se pactan con frecuencia'],
     '¿Corre la misma suerte la cláusula que elige tribunales de otro país?'),
    ('Razones: el C.P.C. las reconoce, el Código de Derecho Internacional Privado las valida (art. 318) y el arbitraje internacional (Ley 19.971)',
-    ['procedimiento civil', 'derecho internacional privado', '318', '19971', 'arbitraje internacional'],
+    ['procedimiento civil', 'derecho internacional privado', 'ley de arbitraje', 'sentencias extranjeras', 'arbitraje internacional'],
     '¿Qué normas permiten hoy pactar tribunales de otro país?')],
   articulos='318, 1462',
   objetivo='Evaluar si el alumno aplica el art. 1462 a la promesa de someterse a una jurisdicción no reconocida y lo distingue de la cláusula de tribunales extranjeros.',
@@ -405,7 +405,7 @@ ITEMS = [
     ['actos unilaterales', 'acto unilateral', 'no solo contratos', 'tambien la aceptacion', 'alcanza a los unilaterales'],
     '¿Se limita la prohibición a los actos de dos partes que nombra el artículo?'),
    ('Una asignación solo puede aceptarse o repudiarse después de la muerte del causante (arts. 956 y 1226)',
-    ['956', '1226', 'despues de la muerte', 'una vez muerto', 'muerta la persona'],
+    ['despues de la muerte', 'una vez muerto', 'muerta la persona', 'desde la delacion', 'al morir el causante'],
     '¿Desde cuándo puede aceptarse lo que alguien deja en su testamento?'),
    ('La aceptación en vida es nula por objeto ilícito, así que Antonia puede repudiar ahora',
     ['nula por objeto ilicito', 'aceptacion es nula', 'objeto ilicito', 'es nula', 'nulidad absoluta'],
@@ -444,7 +444,7 @@ ITEMS = [
     ['entre vivos', 'cumple los requisitos', 'requisitos', 'reune las exigencias', 'forma exigida'],
     '¿Qué exige la ley para que esa promesa valga, y se cumple aquí?'),
    ('Cristóbal debe enterarle a Macarena lo que le habría valido el cumplimiento, a prorrata de lo que le aprovechó',
-    ['enterarle', 'a prorrata', 'lo que le habria valido', 'le habria valido', 'compensarla', 'lo que le aprovecho'],
+    ['enterarle', 'a prorrata', 'le habria valido', 'compensarla', 'lo que le aprovecho', 'accion de reforma de testamento'],
     '¿Qué debe hacer quien recibió la cuarta de mejoras en contra de la promesa?')],
   articulos='1204, 1463',
   objetivo='Evaluar si el alumno aplica la excepción del pacto de no mejorar (art. 1204), sus requisitos y su consecuencia si se infringe.',
@@ -499,7 +499,7 @@ ITEMS = [
     ['mayoritaria', '1466', 'contrato prohibido', 'venta prohibida', 'alessandri', 'venta es nula'],
     '¿Qué concluye sobre esta venta la tesis más seguida por los autores?'),
    ('Tesis de Velasco y Corte Suprema: el Nº 3 no prohíbe (puede enajenarse con autorización), y la venta es válida',
-    ['velasco', 'no es prohibitiva', 'no prohibe', 'impone requisitos', '3671', 'norma no prohibitiva'],
+    ['velasco', 'no es prohibitiva', 'no prohibe', 'impone requisitos', 'imperativa de requisito', 'norma no prohibitiva'],
     '¿Qué sostiene la tesis contraria, y qué resolvió la Corte Suprema?'),
    ('Alzado el embargo, la tradición se hace sobre un título válido: Leonor debe hacerla',
     ['titulo valido', 'adquiere el dominio', 'alzado el embargo', 'se alzo el embargo', 'obligada a hacerla'],
@@ -583,7 +583,7 @@ ITEMS = [
 
  # T15.6 Juego de azar, libros prohibidos y actos prohibidos por la ley (1 examen: 2)
  dict(sub='T15.6',
-  caso='Tres apuestas entre amigos en Valparaíso, ninguna pagada por el perdedor. (1) Bruno le apuesta $100.000 a Simón a que le gana una partida de ajedrez, y gana. (2) Simón le apuesta $100.000 a Bruno a que le gana una carrera en bicicleta hasta el muelle Prat, y gana; no se infringió ninguna ley ni reglamento. (3) Una noche, Bruno pierde $300.000 contra Simón jugando a los dados en un local clandestino, y le firma un pagaré que dice: "Debo a Simón $300.000, que perdí esta noche jugando a los dados".',
+  caso='Tres apuestas entre amigos en Valparaíso, ninguna pagada por el perdedor. (1) Bruno le apuesta $100.000 a Simón a que le gana una partida de ajedrez, y gana. (2) Simón le apuesta $100.000 a Bruno a que le gana una carrera en bicicleta hasta el muelle Prat, y gana. (3) Una noche, Bruno pierde $300.000 contra Simón jugando a los dados en un local clandestino, y le firma un pagaré que dice: "Debo a Simón $300.000, que perdí esta noche jugando a los dados".',
   enunciado='¿Puede el ganador cobrar judicialmente en cada caso? Si el perdedor del ajedrez paga voluntariamente, ¿puede después pedir que se le devuelva?',
   respuesta='El Código regula el juego y la apuesta en los arts. 2259 a 2263, y de ellos resulta que hay juegos lícitos e ilícitos.\n\n(1) El ajedrez es un juego de destreza intelectual: el que gana no puede exigir el pago. Pero si el que perdió paga, no puede pedir que se le devuelva, salvo que se haya ganado con dolo (art. 2260).\n\n(2) La carrera en bicicleta es un juego de fuerza o destreza corporal: el que gana tiene acción para cobrar, siempre que no se infrinjan las leyes o los reglamentos de policía (art. 2263). Simón puede cobrar.\n\n(3) Los dados son un juego de azar, cuyo resultado depende única o principalmente de la suerte. El art. 1466 declara que hay objeto ilícito en las deudas contraídas en juegos de azar, y el pagaré es nulo. Como el vicio aparece de manifiesto en el propio pagaré, el juez puede y debe declarar la nulidad absoluta de oficio (art. 1683), aunque Bruno, que lo firmó sabiendo el vicio, no pueda alegarla. Simón no puede cobrarlo.',
   elementos=[

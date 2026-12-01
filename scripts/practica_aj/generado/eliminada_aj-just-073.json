@@ -1,0 +1,19 @@
+{
+ "motivo": "Eliminada el 2026-12-01 por indicación de Laura en la revisión de la tanda 4 (pregunta de historia: por qué surgió en Francia la doctrina dual).",
+ "base": "apps4GBOUCo8c5JV6",
+ "tabla": "Justificación",
+ "registro": {
+  "rid": "recfFCc9fCNZnLCo4",
+  "objetivo_pedagogico": "Evaluar si el alumno justifica el origen de la doctrina dual y su apoyo en el art. 1467.",
+  "respuesta_modelo": "En Francia, el Código Napoleón solo pedía causa para la obligación, y la teoría clásica dejaba sin respuesta ciertos contratos inmorales: si las obligaciones de ambas partes son lícitas mirándolas solas, y cada una es causa de la otra, la teoría no encuentra ilicitud alguna, aunque el contrato se haya celebrado para un fin ilícito que ambas partes conocen. Lo ilícito está en el contrato, no en las obligaciones. La salida fue buscar la causa del contrato en el móvil determinante de las partes, manteniendo la teoría clásica para la causa de la obligación.\n\nEn Francia esa causa del contrato tuvo que construirse sin apoyo en ningún texto. En Chile, en cambio, el intérprete cuenta con la definición del art. 1467, que define la causa como el motivo que induce al acto o contrato: el redactor se adelantó a la teoría de los motivos psicológicos. Por eso esta tesis dual es la opinión más aceptada en Chile.",
+  "enunciado": "¿Por qué surgió en Francia la distinción entre causa del contrato y causa de la obligación, y por qué se dice que en Chile esa distinción tiene un apoyo que allá no tenía?",
+  "Revision_status": "Revisar",
+  "tema": [
+   "recXjEuzFnbnE5xiL"
+  ],
+  "id": "aj-just-073",
+  "subtema": "La causa en el Código: ¿acto u obligación?, criterio objetivo o subjetivo, doctrina dual y unitaria",
+  "articulos_referencia": "1467",
+  "elementos_clave": "[{\"texto\": \"La teoría clásica no veía la ilicitud de ciertos contratos inmorales: las obligaciones eran lícitas y lo ilícito estaba en el contrato\", \"keywords\": [\"contratos inmorales\", \"obligaciones licitas\", \"lo ilicito esta en el contrato\", \"sin respuesta\", \"no encuentra ilicitud\"], \"pregunta\": \"¿Qué casos dejaba sin solución la teoría tradicional?\"}, {\"texto\": \"La salida fue buscar la causa del contrato en el móvil determinante, y mantener la clásica para la obligación\", \"keywords\": [\"movil determinante\", \"motivo de las partes\", \"motivo determinante\", \"clasica para la obligacion\", \"dos causas\"], \"pregunta\": \"¿Qué solución dieron la doctrina y la jurisprudencia francesas?\"}, {\"texto\": \"En Chile, la definición del art. 1467 (motivo que induce al acto o contrato) le da apoyo de texto\", \"keywords\": [\"1467\", \"definicion\", \"motivo que induce\", \"apoyo de texto\", \"se adelanto\"], \"pregunta\": \"¿Qué norma chilena hace innecesario construir esa causa sin texto?\"}, {\"texto\": \"Por eso la tesis dual es la opinión más aceptada en Chile\", \"keywords\": [\"mas aceptada\", \"mayoritaria\", \"tesis dual\", \"doctrina dual\", \"predominante\"], \"pregunta\": \"¿Qué lugar ocupa hoy esa tesis en Chile?\"}]"
+ }
+}

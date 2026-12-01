@@ -33,9 +33,11 @@ así que no depende del repo:**
   sus comentarios y publicada el 2026-12-01** (`publicado` y `Verificado`
   en la base I-III, sincronizada: Supabase tiene 237 filas `acto_juridico`
   publicadas, 118 de Nulidad y 119 de Error). **Tanda 4, Causa, vicios en
-  general, ineficacia en general y ratificación (111)** y **tanda 5, Objeto
-  y objeto ilícito (128)**: cargadas el 2026-11-28, sin publicar,
-  esperando la revisión de Laura (detalle en "Siguiente paso exacto").
+  general, ineficacia en general y ratificación (109, tras eliminar
+  `aj-just-068` y `073`)**: revisada por Laura y corregida el 2026-12-01,
+  sin publicar; falta que apruebe el informe de cambios. **Tanda 5, Objeto
+  y objeto ilícito (128)**: Aplicación revisada y corregida el 2026-12-01;
+  faltan Detección, Justificación y MC (detalle en "Siguiente paso exacto").
   **Tanda 6, Dolo, fuerza y lesión (123, tras eliminar `aj-det-148`)**: cargada el 2026-11-29, sin
   publicar, esperando la revisión de Laura.
   **Tanda 7, Cap. I sin clasificaciones y modalidades (114 nuevas + 6 del
@@ -723,6 +725,24 @@ nulidad absoluta, la presunción de causa, cómo busca el juez el motivo
 real) va como "la doctrina que ha tratado el punto". `aj-aplic-088`
 cambió de una cesión no notificada (dos ejemplos del manual) a una venta
 de cosa ajena.
+
+**Revisión de Laura de la tanda 4 y de Aplicación de la tanda 5
+(2026-12-01), aplicada y cargada en Airtable (sin publicar).** Informe
+de cambios: `DERECHO LIBRE/Informes/Informe_AJ_tandas4y5_cambios_revision.html`
+(17 cambios suyos y 7 de la pasada). Eliminadas `aj-just-068` y `073`
+(historia de la causa; respaldo en `generado/eliminada_<id>.json`). Los
+criterios nuevos quedaron en `docs/prompts-practica/nucleo.md` (autores
+extranjeros, roles y números de ley fuera de las palabras clave;
+Aplicación sin comentaristas; historia; distractores de MC). Se creó la
+base de Airtable **Digesto · Jurisprudencia por revisar**
+(`appzL19W59YR161Ps`, tabla Fallos) con el rol 3671-1998. **Pendiente
+de Laura:** aprobar el informe de cambios (tras eso se publica la tanda
+4); decidir si `aj-det-066` queda (se le agregó respaldo del dolo,
+II.A.6.1) y si se elimina `aj-aplic-070` (historia de canonistas y Roma,
+no es un caso); revisar Detección, Justificación y MC de la tanda 5.
+Si se corrige el caso o el enunciado de un ítem ya cargado, primero se
+parcha en Airtable por id (así se hizo con `aj-aplic-068`, `088`, `095`
+y `121`).
 
 **Tanda 5, Objeto (tema 13) y objeto ilícito (tema 14): hecha el
 2026-11-28, esperando la revisión de Laura.** 128 preguntas en la base
