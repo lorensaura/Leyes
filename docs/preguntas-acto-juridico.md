@@ -29,13 +29,14 @@ así que no depende del repo:**
   los 4 tipos) publicada el 2026-11-28**: `publicado` y `Verificado` en
   Airtable, y sincronizada a Supabase (118 filas `acto_juridico` en
   `evaluacion_practica`, comprobado).
-  **Tanda 3, Error (119): revisada por Laura el 2026-11-29 y corregida
-  con sus comentarios** (sin publicar; queda por confirmar con ella si se
-  publica ya, ver la sección de la tanda 3). **Tanda 4, Causa, vicios en
+  **Tanda 3, Error (119): revisada por Laura el 2026-11-29, corregida con
+  sus comentarios y publicada el 2026-12-01** (`publicado` y `Verificado`
+  en la base I-III, sincronizada: Supabase tiene 237 filas `acto_juridico`
+  publicadas, 118 de Nulidad y 119 de Error). **Tanda 4, Causa, vicios en
   general, ineficacia en general y ratificación (111)** y **tanda 5, Objeto
   y objeto ilícito (128)**: cargadas el 2026-11-28, sin publicar,
   esperando la revisión de Laura (detalle en "Siguiente paso exacto").
-  **Tanda 6, Dolo, fuerza y lesión (124)**: cargada el 2026-11-29, sin
+  **Tanda 6, Dolo, fuerza y lesión (123, tras eliminar `aj-det-148`)**: cargada el 2026-11-29, sin
   publicar, esperando la revisión de Laura.
   **Tanda 7, Cap. I sin clasificaciones y modalidades (114 nuevas + 6 del
   borrador reescritas)**: cargada el 2026-11-29, sin publicar, esperando la
@@ -643,7 +644,8 @@ Alternativas y Memorice. Laura medirá cuánto se demora de verdad y se
 ajusta.
 
 **Tanda 3, Error (tema 9): hecha el 2026-11-28, revisada por Laura el
-2026-11-29 (10 por tipo) y corregida con sus comentarios.** 119 preguntas
+2026-11-29 (10 por tipo), corregida con sus comentarios y publicada el
+2026-12-01.** 119 preguntas
 en la base I-III, sin publicar y en Revisar:
 `aj-aplic-034` a `063` (`lote_aplic3.py`), `aj-det-034` a `063`
 (`lote_det3.py`; `lote_det3_resto.py` solo sirvió para subir las 20 que
@@ -683,13 +685,11 @@ lo extranjero), `aj-mc-149` y `158` (solo explicaciones), `aj-aplic-156`,
 `aj-det-001` y `aj-just-153` (negocio jurídico: fuera "viene de la doctrina
 comparada alemana e italiana"). Los tribunales extranjeros (art. 1462) y la
 historia francesa de la causa se dejaron: son derecho chileno o tradición.
-**Pendiente con Laura:** (1) si se publica ya Error; (2) `aj-det-148`
-reescrita repite en parte a `aj-det-149` (la lesión no es vicio del
-consentimiento): se propone eliminarla, no se eliminó sin su visto bueno;
-(3) `aj-just-051` se parece a una de Detección (ella dijo que está bien,
-falta decidir si se deja así); (4) en `aj-aplic-039` pidió una coma en
-"comité, de...", pero no se encontró dónde: el caso dice "al comité de
-adelanto de su villa" (preguntarle).
+**Decidido con Laura (2026-12-01):** Error publicada; **`aj-det-148`
+eliminada** (sin lo extranjero repetía a `aj-det-149`; respaldo en
+`scripts/practica_aj/generado/eliminada_aj-det-148.json`, la tanda 6 queda
+con 30 de Detección); `aj-just-051` se deja como está; la coma de
+`aj-aplic-039` se deja así.
 
 **Tanda 4, Causa (tema 15), vicios del consentimiento en general (tema 8),
 ineficacia en general (tema 18) y ratificación (tema 21): hecha el

@@ -1,0 +1,17 @@
+{
+ "motivo": "Eliminada el 2026-11-29 con el criterio de Laura de la revisión de la tanda 3 (doctrina y legislación extranjera sin relevancia para el grado): su tema era qué legislaciones extranjeras exigen un elemento subjetivo en la lesión; sin eso repetía aj-det-149 (la lesión no es vicio del consentimiento).",
+ "registro": {
+  "rid": "recGivkDRsVeQDDdl",
+  "id": "aj-det-148",
+  "elementos_clave": "[{\"texto\": \"En Chile el criterio es objetivo: basta el desequilibrio, sin exigir aprovechamiento\", \"keywords\": [\"objetivo\", \"criterio objetivo\", \"basta el desequilibrio\", \"nada en la mente\", \"no exige aprovechamiento\"], \"pregunta\": \"¿Qué criterio sigue el Código chileno?\"}, {\"texto\": \"La lesión no es, en general, un vicio del consentimiento\", \"keywords\": [\"no es vicio del consentimiento\", \"no es un vicio\", \"no vicia el consentimiento\", \"doctrina nacional coincide\"], \"pregunta\": \"¿La considera la doctrina nacional un vicio del consentimiento?\"}, {\"texto\": \"La excepción es la aceptación de una herencia (art. 1234)\", \"keywords\": [\"1234\", \"aceptacion de una herencia\", \"aceptar la herencia\", \"unica excepcion\", \"lesion grave\"], \"pregunta\": \"¿Hay algún caso en que sí opere como vicio?\"}]",
+  "Revision_status": "Revisar",
+  "tema": [
+   "recBeHIy6jZ6WlDqz"
+  ],
+  "caso": "Un alumno escribe: \"Para que exista lesión no basta la desproporción: hay que probar que el contratante favorecido se aprovechó de la necesidad o la inexperiencia del otro, porque en el Código chileno la lesión es siempre un vicio del consentimiento, como el dolo.\"",
+  "subtema": "Concepto de lesión",
+  "respuesta_modelo": "Hay dos errores.\n\nPrimero, en Chile la lesión opera con un criterio objetivo: basta el desequilibrio entre las prestaciones que supera lo que la ley tolera, sin que se exija nada en la mente de la víctima ni que la otra parte se haya aprovechado de ella.\n\nSegundo, por eso la doctrina nacional coincide ampliamente en que la lesión no es un vicio del consentimiento. La única excepción es la aceptación de una herencia (art. 1234): ahí la lesión grave sí opera como vicio, porque supone que el heredero ignoraba disposiciones testamentarias al aceptar.",
+  "enunciado": "Identifique y corrija los errores de este razonamiento.",
+  "objetivo_pedagogico": "Evaluar si el alumno detecta que en Chile la lesión opera con un criterio objetivo y no es, salvo en la aceptación de una herencia, un vicio del consentimiento."
+ }
+}
