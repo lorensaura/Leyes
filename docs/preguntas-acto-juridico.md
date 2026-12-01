@@ -29,9 +29,11 @@ así que no depende del repo:**
   los 4 tipos) publicada el 2026-11-28**: `publicado` y `Verificado` en
   Airtable, y sincronizada a Supabase (118 filas `acto_juridico` en
   `evaluacion_practica`, comprobado).
-  **Tanda 3, Error (120)**, **tanda 4, Causa, vicios en general,
-  ineficacia en general y ratificación (111)** y **tanda 5, Objeto y
-  objeto ilícito (128)**: cargadas el 2026-11-28, sin publicar,
+  **Tanda 3, Error (119): revisada por Laura el 2026-11-29 y corregida
+  con sus comentarios** (sin publicar; queda por confirmar con ella si se
+  publica ya, ver la sección de la tanda 3). **Tanda 4, Causa, vicios en
+  general, ineficacia en general y ratificación (111)** y **tanda 5, Objeto
+  y objeto ilícito (128)**: cargadas el 2026-11-28, sin publicar,
   esperando la revisión de Laura (detalle en "Siguiente paso exacto").
   **Tanda 6, Dolo, fuerza y lesión (124)**: cargada el 2026-11-29, sin
   publicar, esperando la revisión de Laura.
@@ -462,12 +464,28 @@ Por acordar con Laura:
    se generan** antes de seguir.
 4. Qué definiciones entran a Memorice (38 en el manual, 7 en el piloto).
    Memorice vive solo en Supabase.
-5. **Negaciones en la corrección de la app (encontrado en la tanda 8,
-   2026-11-29):** una respuesta que dice lo contrario con las mismas palabras
-   ("es traslaticia, no declarativa") aprobó en 12 de 15 pruebas, porque
-   `keywordPresente()` en `app/alternativas.html` no distingue "es" de "no
-   es". Afecta a todas las tandas; no se arregla con palabras clave. Decidir
-   con Laura si se le enseña a la app a detectar negaciones. No se ha tocado.
+5. ~~Negaciones en la corrección de la app~~ **hecho (Laura lo pidió,
+   2026-11-29).** `keywordPresente()` en `app/alternativas.html` ya no da
+   una keyword si su última palabra con significado está negada ("no",
+   "nunca", "jamás", "tampoco", "ni"; alcance de 4 palabras, cortado por
+   puntuación, conectores como "sino", "pero", "que", y por un "es/fue" que
+   no va pegado al "no"; "no solo", "no obstante", "no cabe duda" no
+   niegan; "no es cierto que" sí niega lo que sigue). Una keyword que ya es
+   negativa ("no se presume", "ninguna forma", "sin culpa") no se revisa.
+   La misma regla está en `scripts/prueba_correccion_flexible.py`, que usa
+   `subir_eval.py`: **mantener las dos iguales** (se comprobó que dan lo
+   mismo en 86.366 casos). Medido sobre las 881 preguntas escritas de todas
+   las materias: rechaza 48.000 de 52.000 frases que niegan una keyword, y
+   solo 7 respuestas modelo perdían un elemento, todas porque lo correcto
+   era una negación ("no ocultar hechos", "jamás al dolo"); a esas 7 se les
+   agregó una keyword en negativo (`aj-det-040`, `aj-just-032`, `037`,
+   `012`, `rc-detect-019`, `re-aplic-009`, `pre-aplic-004`; las cuatro
+   publicadas también en Supabase). **Al redactar keywords: si lo correcto
+   es una negación, la keyword debe llevar el "no".** Además, sobre la caja
+   de respuesta de Aplicación, Detección y Justificación hay un aviso: se
+   responde como en el examen de grado, completo y fundamentado (idea de
+   Laura en la revisión de la tanda 3). Verificado en Chrome headless; llega
+   a digesto.cl cuando la rama se mezcle con `main`.
 
 ## Lotes de Flashcards (método acordado el 2026-10-07)
 
@@ -624,8 +642,9 @@ y 10 Efectos del acto, inexistencia, efectos de la nulidad y simulación;
 Alternativas y Memorice. Laura medirá cuánto se demora de verdad y se
 ajusta.
 
-**Tanda 3, Error (tema 9): hecha el 2026-11-28, esperando la revisión de
-Laura.** 120 preguntas en la base I-III, sin publicar y en Revisar:
+**Tanda 3, Error (tema 9): hecha el 2026-11-28, revisada por Laura el
+2026-11-29 (10 por tipo) y corregida con sus comentarios.** 119 preguntas
+en la base I-III, sin publicar y en Revisar:
 `aj-aplic-034` a `063` (`lote_aplic3.py`), `aj-det-034` a `063`
 (`lote_det3.py`; `lote_det3_resto.py` solo sirvió para subir las 20 que
 faltaron cuando se cortó la conexión), `aj-just-031` a `060`
@@ -635,6 +654,42 @@ cuatro informes y 10 "Qué revisar" en cada uno (40 en total). En la
 relectura se cambiaron diez casos de Aplicación que reusaban los ejemplos
 del manual con sus mismos nombres: **los casos deben ser siempre
 escenarios propios, no los ejemplos del manual.**
+Cambios de la revisión de Laura (2026-11-29; informe
+`DERECHO LIBRE/Informes/Informe_AJ_tanda3_cambios_revision.html`):
+`aj-aplic-039` (don Arturo "convencido", "lo obliga"); `047` sin el
+elemento de doctrina extranjera (lo reemplaza "no es error esencial: las
+partes coinciden en el acto y en la cosa", porque se exigen 3); `050` con
+"puede probar en contrario"; `051` con keywords menos estrictas (su
+respuesta corta ahora aprueba); `aj-det-049` sin la corrección del modelo
+francés; `059` con otra repregunta en el primer elemento; `aj-just-035` sin
+el Código italiano (enunciado, respuesta y elemento); `039` con "constituye
+un vicio" y sin keywords que se obtenían solo nombrando las sanciones (la
+respuesta de Laura, "no recoge la distinción entre nulidad absoluta,
+inexistencia y nulidad relativa", aprobaba con 3 de 4; ahora saca 1);
+**`aj-just-043` eliminada** (respaldo en
+`scripts/practica_aj/generado/eliminada_aj-just-043.json`); `048` dice en la
+respuesta que el Código agregó la calidad esencial y sus keywords calzan con
+la repregunta (sin "boetsch"); `055` sin números de ley o artículo como
+keywords y con "fines del matrimonio" y "determinantes para consentir";
+`aj-mc-047` con nulidad relativa (otra razón) en vez de la inexistencia en
+la B (D sigue siendo la única correcta: solo las dos primeras posturas
+parten de que el error impide el consentimiento, manual II.A.5.3 c);
+`060` sin "con el criterio restrictivo". **Criterio nuevo de Laura: nada de
+doctrina ni legislación extranjera que el alumno deba saber** (escrito en
+`docs/prompts-practica/nucleo.md`); se aplicó también a las tandas 6 y 7
+sin esperar su revisión: `aj-aplic-147` (lesión: el segundo elemento pasó
+a "el comprador también sufre lesión enorme"), `aj-det-148` (reescrita sin
+lo extranjero), `aj-mc-149` y `158` (solo explicaciones), `aj-aplic-156`,
+`aj-det-001` y `aj-just-153` (negocio jurídico: fuera "viene de la doctrina
+comparada alemana e italiana"). Los tribunales extranjeros (art. 1462) y la
+historia francesa de la causa se dejaron: son derecho chileno o tradición.
+**Pendiente con Laura:** (1) si se publica ya Error; (2) `aj-det-148`
+reescrita repite en parte a `aj-det-149` (la lesión no es vicio del
+consentimiento): se propone eliminarla, no se eliminó sin su visto bueno;
+(3) `aj-just-051` se parece a una de Detección (ella dijo que está bien,
+falta decidir si se deja así); (4) en `aj-aplic-039` pidió una coma en
+"comité, de...", pero no se encontró dónde: el caso dice "al comité de
+adelanto de su villa" (preguntarle).
 
 **Tanda 4, Causa (tema 15), vicios del consentimiento en general (tema 8),
 ineficacia en general (tema 18) y ratificación (tema 21): hecha el

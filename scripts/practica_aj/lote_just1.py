@@ -173,7 +173,7 @@ ITEMS = [
     ['nunca podrian alegarla', 'nunca podrian las partes', 'siempre sabedoras', 'nadie podria alegarla', 'pedro aguirre cerda'],
     '¿A qué resultado llevaría aplicar aquí esa presunción a todos los contratantes?'),
    ('Debiendo saber es lo que las circunstancias o la condición de quien actuó le exigían conocer',
-    ['circunstancias del acto', 'condicion de los intervinientes', 'no podia ignorar', 'le exigian conocer', 'obligacion de conocer'],
+    ['circunstancias del acto', 'condicion de los intervinientes', 'no podia ignorar', 'le exigian conocer', 'obligacion de conocer', 'ni las circunstancias'],
     '¿Qué significa, entonces, la segunda hipótesis de la exclusión?'),
    ('El fundamento es que nadie puede aprovecharse de su propia torpeza o mala fe',
     ['propia torpeza', 'nemo auditur', 'propia mala fe', 'su propio dolo', 'aprovecharse de su'],

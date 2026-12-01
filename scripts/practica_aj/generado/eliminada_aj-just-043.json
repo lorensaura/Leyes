@@ -1,0 +1,15 @@
+{
+ "motivo": "Eliminada por Laura en la revisión de la tanda 3 (2026-11-29): doctrina extranjera, sin relevancia para el examen de grado.",
+ "registro": {
+  "tabla": "Justificación",
+  "rid": "recCLEH4z9sJzfgW8",
+  "objetivo_pedagogico": "Evaluar si el alumno justifica el nombre de error obstáculo y el alcance restringido de \"error esencial\" en Chile.",
+  "respuesta_modelo": "El art. 1453 viene de Pothier, para quien el error que recae en la naturaleza del acto o en su objeto no es un simple vicio del consentimiento, sino un óbice, un obstáculo para que se forme el consentimiento. De ahí el nombre de error obstáculo.\n\nEn cuanto a la expresión \"error esencial\", en Chile designa solo la hipótesis del art. 1453: el error sobre la especie de acto o contrato y sobre la identidad de la cosa específica. La doctrina extranjera, en cambio, llama \"esencial\" a todo error de hecho relevante. Por eso, al leer doctrina extranjera, un \"error esencial\" puede ser lo que en Chile se llama error sustancial, sobre una calidad accidental o en la persona.",
+  "enunciado": "¿Por qué el error del art. 1453 se llama también \"error obstáculo\", y por qué hay que tener cuidado con la expresión \"error esencial\" al leer doctrina extranjera?",
+  "Revision_status": "Revisar",
+  "id": "aj-just-043",
+  "subtema": "Error esencial u obstáculo",
+  "articulos_referencia": "1453",
+  "elementos_clave": "[{\"texto\": \"El nombre viene de la idea de que este error es un obstáculo para que se forme el consentimiento\", \"keywords\": [\"obstaculo para que se forme\", \"obice\", \"impide el consentimiento\", \"no es simple vicio\", \"pothier\"], \"pregunta\": \"¿Qué idea expresa la palabra \\\"obstáculo\\\"?\"}, {\"texto\": \"En Chile, \\\"error esencial\\\" designa solo la hipótesis del art. 1453\", \"keywords\": [\"solo el 1453\", \"especie de acto\", \"identidad de la cosa\", \"solo esta hipotesis\", \"sentido restringido\"], \"pregunta\": \"¿Qué comprende la expresión en el derecho chileno?\"}, {\"texto\": \"La doctrina extranjera llama esencial a todo error de hecho relevante\", \"keywords\": [\"cualquier error de hecho\", \"todo error relevante\", \"sentido amplio\", \"autores foraneos\", \"derecho comparado\"], \"pregunta\": \"¿Qué comprende fuera de Chile?\"}]"
+ }
+}

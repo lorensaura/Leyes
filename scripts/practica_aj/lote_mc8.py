@@ -64,7 +64,7 @@ ITEMS = [
   enunciado='¿Qué corresponde responderle?',
   opciones=[
    ('Que en Chile da igual: las dos expresiones se usan como sinónimos.',
-    'CORRECTO. La distinción viene de parte de la doctrina comparada, sobre todo la alemana y la italiana. En Chile no existe: acto jurídico y negocio jurídico se usan, sin mayor rigor, como sinónimos.'),
+    'CORRECTO. En Chile esa distinción no existe: acto jurídico y negocio jurídico se usan, sin mayor rigor, como sinónimos.'),
    ('Que en Chile da igual: el testamento no es ni acto ni negocio jurídico.',
     SEMI + 'el testamento sí es un acto jurídico. Da igual cómo se lo llame porque en Chile ambas expresiones son sinónimos.'),
    ('Que es acto en sentido estricto, porque produce efectos tras la muerte.',

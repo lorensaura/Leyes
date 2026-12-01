@@ -34,8 +34,8 @@ ITEMS = [
  # T01.3 Acto jurídico y negocio jurídico (0 exámenes: 1)
  dict(sub='T01.3',
   caso='',
-  enunciado='¿Qué distingue, para parte de la doctrina comparada, el negocio jurídico del acto jurídico en sentido estricto? ¿Qué valor tiene esa distinción en Chile?',
-  respuesta='Parte de la doctrina comparada, sobre todo la alemana y la italiana, separa dentro de los hechos jurídicos humanos lícitos dos categorías. En el negocio jurídico, los efectos que se producen son exactamente los que quiso su autor: la voluntad los persigue de forma directa e inmediata, como en cualquier compraventa. En el acto jurídico en sentido estricto, los efectos no siempre van de la mano de lo querido, y a veces son del todo ajenos a la voluntad de quien actuó: la conducta es voluntaria, pero lo que la ley hace con ella no es algo que su autor haya buscado.\n\nEsa distinción no existe en Chile: aquí acto jurídico y negocio jurídico se usan, sin mayor rigor, como sinónimos.',
+  enunciado='¿Qué distingue, para parte de la doctrina, el negocio jurídico del acto jurídico en sentido estricto? ¿Qué valor tiene esa distinción en Chile?',
+  respuesta='Parte de la doctrina separa dentro de los hechos jurídicos humanos lícitos dos categorías. En el negocio jurídico, los efectos que se producen son exactamente los que quiso su autor: la voluntad los persigue de forma directa e inmediata, como en cualquier compraventa. En el acto jurídico en sentido estricto, los efectos no siempre van de la mano de lo querido, y a veces son del todo ajenos a la voluntad de quien actuó: la conducta es voluntaria, pero lo que la ley hace con ella no es algo que su autor haya buscado.\n\nEsa distinción no existe en Chile: aquí acto jurídico y negocio jurídico se usan, sin mayor rigor, como sinónimos.',
   elementos=[
    ('En el negocio jurídico los efectos son exactamente los queridos por su autor',
     ['exactamente los que quiso', 'los queridos', 'directa e inmediata', 'lo que quiso', 'coinciden con lo querido'],
