@@ -1,0 +1,19 @@
+{
+ "motivo": "Eliminada el 2026-12-01 con acuerdo de Laura (revisión de la tanda 4): repetía la historia de canonistas y Roma de aj-just-068, también eliminada, y no era un caso sino responder dos preguntas del profesor.",
+ "base": "apps4GBOUCo8c5JV6",
+ "tabla": "Aplicación",
+ "registro": {
+  "rid": "recYSD9tuPWTATNxr",
+  "id": "aj-aplic-070",
+  "subtema": "Generalidades: causa eficiente, final y ocasional",
+  "enunciado": "Responda las dos preguntas del profesor.",
+  "Revision_status": "Revisar",
+  "tema": [
+   "recXjEuzFnbnE5xiL"
+  ],
+  "elementos_clave": "[{\"texto\": \"Para los canonistas, el acuerdo no bastaba: debía responder a un motivo lícito y moral\", \"keywords\": [\"motivo licito\", \"licito y moral\", \"no bastaba el acuerdo\", \"moral\", \"no obligaba\"], \"pregunta\": \"¿Bastaba el acuerdo de las partes para los canonistas?\"}, {\"texto\": \"Por eso el juez podía investigar lo que realmente había movido a las partes\", \"keywords\": [\"juez investigar\", \"podia investigar\", \"indagar\", \"averiguar\", \"investigaba\"], \"pregunta\": \"¿Qué facultad le daban al juez para evitarlo?\"}, {\"texto\": \"En Roma, quien se empobrecía sin justa causa podía pedir la devolución (condictio sine causa)\", \"keywords\": [\"condictio\", \"pedir la devolucion\", \"restitucion\", \"devolver lo dado\", \"recuperar lo dado\"], \"pregunta\": \"¿Qué podía hacer en Roma el que perdió algo en favor de otro sin razón que lo justificara?\"}]",
+  "respuesta_modelo": "(1) Para los canonistas medievales, con quienes nace la teoría de la causa, el acuerdo de las partes no bastaba para que una convención obligara: además tenía que responder a un motivo lícito y moral. Por eso permitían al juez investigar qué había movido realmente a las partes, aunque el contrato se viera libre de vicio por fuera; era la forma de impedir que la voluntad se pusiera al servicio de un fin reprobable. Esa convención no obligaba.\n\n(2) Los romanos no construyeron una teoría general de la causa, pero la tuvieron en cuenta en casos concretos: todo enriquecimiento debía tener una justa causa, y quien se empobrecía sin ella podía pedir la devolución de lo dado mediante la condictio sine causa.",
+  "objetivo_pedagogico": "Evaluar si el alumno aplica la evolución histórica de la causa: los canonistas y la condictio romana.",
+  "caso": "Una alumna prepara su examen con dos preguntas del profesor: (1) \"¿Qué hacían los canonistas medievales si dos personas celebraban una convención impecable por fuera, pero para ayudar a un fin reprobable?\"; y (2) \"¿Qué ocurría en Roma con quien se había enriquecido a costa de otro sin una justa causa?\"."
+ }
+}

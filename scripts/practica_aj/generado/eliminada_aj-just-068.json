@@ -1,0 +1,18 @@
+{
+ "motivo": "Eliminada el 2026-12-01 por indicación de Laura en la revisión de la tanda 4 (pregunta de pura historia de la causa: canonistas y juristas franceses).",
+ "base": "apps4GBOUCo8c5JV6",
+ "tabla": "Justificación",
+ "registro": {
+  "rid": "recG9MElP9gRxY0Nv",
+  "objetivo_pedagogico": "Evaluar si el alumno justifica el origen canónico de la teoría de la causa y su construcción técnica posterior.",
+  "respuesta_modelo": "Los romanos no construyeron una teoría general de la causa: solo la tuvieron en cuenta en casos concretos, como la condictio sine causa. La teoría nace con los canonistas, para quienes el acuerdo de las partes no bastaba para que una convención obligara: además tenía que responder a un motivo lícito y moral. Por eso permitían al juez investigar qué había movido realmente a las partes, para impedir que la voluntad se pusiera al servicio de un fin reprobable.\n\nEl paso a una construcción técnica lo da DOMAT, autor de la teoría clásica, que se fija solo en la causa de la obligación que nace del contrato. POTHIER la completa, y por esa vía llega al Código Civil francés, que la exigió sin definirla.",
+  "enunciado": "¿Por qué se atribuye a los canonistas medievales el nacimiento de la teoría de la causa, y qué aportaron después los juristas franceses?",
+  "Revision_status": "Revisar",
+  "tema": [
+   "recXjEuzFnbnE5xiL"
+  ],
+  "id": "aj-just-068",
+  "subtema": "Generalidades: causa eficiente, final y ocasional",
+  "elementos_clave": "[{\"texto\": \"Los canonistas exigían que la convención respondiera a un motivo lícito y moral\", \"keywords\": [\"motivo licito\", \"licito y moral\", \"no bastaba el acuerdo\", \"moral\", \"fin reprobable\"], \"pregunta\": \"¿Qué exigían los canonistas, además del acuerdo?\"}, {\"texto\": \"Permitían al juez investigar lo que realmente movió a las partes\", \"keywords\": [\"juez investigar\", \"investigar\", \"indagar\", \"averiguar\", \"lo que movio\"], \"pregunta\": \"¿Qué facultad le daban al juez?\"}, {\"texto\": \"Los franceses hicieron la construcción técnica (teoría clásica), centrada en la causa de la obligación, que pasó al Código francés\", \"keywords\": [\"construccion tecnica\", \"teoria clasica\", \"causa de la obligacion\", \"codigo frances\", \"domat\"], \"pregunta\": \"¿Qué hicieron después los juristas franceses con esa idea?\"}]"
+ }
+}

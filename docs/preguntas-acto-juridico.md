@@ -10,10 +10,16 @@
 
 ## Estado por capítulo
 
-**Dónde quedó (al 2026-11-29). Lo último (tandas 6, 7 y 8, todas esperando
-la revisión de Laura) está commiteado en la rama `worktree-aj-ejemplos-error`,
-por fusionar a `main` con GitHub Desktop. Sigue la tanda 9 (voluntad,
-formación del consentimiento, capacidad y formalidades). El contenido vive en Airtable,
+**Dónde quedó (al 2026-12-01). Publicadas Nulidad, Error y la tanda 4
+(345 preguntas de Evaluación de AJ en la app). La tanda 5 tiene revisada
+solo Aplicación; las tandas 5 (resto), 6, 7 y 8 esperan la revisión de
+Laura, pero ya llevan aplicados los criterios de su revisión de la tanda 4.
+Lo último está commiteado en la rama `worktree-aj-ejemplos-error`, por
+fusionar a `main` con GitHub Desktop. Sigue la tanda 9 (voluntad,
+formación del consentimiento, capacidad y formalidades).
+**Cómo manda Laura sus revisiones:** pegadas en el chat, una línea por id
+con su comentario (lo que menos tokens gasta; Airtable es lo más caro).
+Si es muy larga, un archivo en `DERECHO LIBRE/Documentos de trabajo/`. El contenido vive en Airtable,
 así que no depende del repo:**
 - **Flashcards:** 291, revisadas contra el manual y **publicadas** (2026-10-09).
 - **Evaluación:** en curso, tema por tema (orden de relevancia) y tipo por
@@ -33,9 +39,12 @@ así que no depende del repo:**
   sus comentarios y publicada el 2026-12-01** (`publicado` y `Verificado`
   en la base I-III, sincronizada: Supabase tiene 237 filas `acto_juridico`
   publicadas, 118 de Nulidad y 119 de Error). **Tanda 4, Causa, vicios en
-  general, ineficacia en general y ratificación (111)** y **tanda 5, Objeto
-  y objeto ilícito (128)**: cargadas el 2026-11-28, sin publicar,
-  esperando la revisión de Laura (detalle en "Siguiente paso exacto").
+  general, ineficacia en general y ratificación (108, tras eliminar
+  `aj-just-068`, `073` y `aj-aplic-070`)**: revisada por Laura, corregida y
+  **publicada el 2026-12-01** (sincronizada: Supabase tiene 345 filas
+  `acto_juridico`). **Tanda 5, Objeto
+  y objeto ilícito (128)**: Aplicación revisada y corregida el 2026-12-01;
+  faltan Detección, Justificación y MC (detalle en "Siguiente paso exacto").
   **Tanda 6, Dolo, fuerza y lesión (123, tras eliminar `aj-det-148`)**: cargada el 2026-11-29, sin
   publicar, esperando la revisión de Laura.
   **Tanda 7, Cap. I sin clasificaciones y modalidades (114 nuevas + 6 del
@@ -693,8 +702,9 @@ con 30 de Detección); `aj-just-051` se deja como está; la coma de
 
 **Tanda 4, Causa (tema 15), vicios del consentimiento en general (tema 8),
 ineficacia en general (tema 18) y ratificación (tema 21): hecha el
-2026-11-28, esperando la revisión de Laura.** 111 preguntas, sin publicar
-y en Revisar (Causa y vicios en la base I-III; ineficacia y ratificación
+2026-11-28, revisada por Laura y publicada el 2026-12-01 (108 tras
+eliminar `aj-aplic-070`, `aj-just-068` y `073`; ver abajo).** Se cargaron
+111 preguntas (Causa y vicios en la base I-III; ineficacia y ratificación
 en la IV-VI): `aj-aplic-064` a `090` (`lote_aplic4.py`, 27),
 `aj-det-064` a `091` (`lote_det4.py`, 28), `aj-just-061` a `088`
 (`lote_just4.py`, 28) y `aj-mc-065` a `092` (`lote_mc5.py`, 28). Por tipo:
@@ -724,8 +734,42 @@ real) va como "la doctrina que ha tratado el punto". `aj-aplic-088`
 cambió de una cesión no notificada (dos ejemplos del manual) a una venta
 de cosa ajena.
 
+**Revisión de Laura de la tanda 4 y de Aplicación de la tanda 5
+(2026-12-01), aplicada y cargada en Airtable (sin publicar).** Informe
+de cambios: `DERECHO LIBRE/Informes/Informe_AJ_tandas4y5_cambios_revision.html`
+(17 cambios suyos y 7 de la pasada). Eliminadas `aj-just-068` y `073`
+(historia de la causa; respaldo en `generado/eliminada_<id>.json`). Los
+criterios nuevos quedaron en `docs/prompts-practica/nucleo.md` (autores
+extranjeros, roles y números de ley fuera de las palabras clave;
+Aplicación sin comentaristas; historia; distractores de MC). Se creó la
+base de Airtable **Digesto · Jurisprudencia por revisar**
+(`appzL19W59YR161Ps`, tabla Fallos) con el rol 3671-1998. **Decidido
+con Laura (2026-12-01):** `aj-det-066` queda; `aj-aplic-070` eliminada
+(respaldo en `generado/`); la tanda 4 se publicó (108 con `publicado` y
+`Verificado`, sincronizada: 345 filas `acto_juridico` en Supabase).
+**Pasada de los criterios nuevos por las tandas 5 a 8 (2026-12-01, pedida
+por Laura, sin esperar su revisión):** 20 MC con distractores que se
+descartaban sin saber derecho (`lote_mc6`, `mc7`, `mc8`, `mc9`),
+palabras clave con números de ley, artículos de otra materia o fechas
+(Ley 19.971, art. 318 del Código Bustamante, Ley 19.995, Ley 19.947, Ley
+18.010, arts. 956 y 1226, "1853", "siglo XVIII"), dos Aplicación con un
+amigo que opinaba (`aj-aplic-148` y `172`, ahora lo sostiene una parte) y
+`aj-det-159` (el error del alumno era una fecha). Informe:
+`DERECHO LIBRE/Informes/Informe_AJ_tandas5a8_pasada_criterios.html`.
+Quedaron igual, a propósito: autores chilenos como palabra clave
+alternativa, artículos centrales del tema, Aplicación donde afirma una
+parte o su abogado, y la historia de la lesión (tradición del Código).
+**Pendiente de Laura:** revisar Detección, Justificación y MC de la tanda
+5, y las tandas 6, 7 y 8. **Ojo técnico:** `subir_eval.py` a veces se
+cuelga esperando a Airtable (sin tiempo límite); si pasa, correrlo con
+`socket.setdefaulttimeout(60)` y reintentar.
+Si se corrige el caso o el enunciado de un ítem ya cargado, primero se
+parcha en Airtable por id (así se hizo con `aj-aplic-068`, `088`, `095`
+y `121`).
+
 **Tanda 5, Objeto (tema 13) y objeto ilícito (tema 14): hecha el
-2026-11-28, esperando la revisión de Laura.** 128 preguntas en la base
+2026-11-28; Aplicación revisada y corregida el 2026-12-01; Detección,
+Justificación y MC esperando la revisión de Laura.** 128 preguntas en la base
 I-III, sin publicar y en Revisar: `aj-aplic-091` a `122`
 (`lote_aplic5.py`), `aj-det-092` a `123` (`lote_det5.py`), `aj-just-089`
 a `120` (`lote_just5.py`) y `aj-mc-093` a `124` (`lote_mc6.py`; la
@@ -1103,6 +1147,13 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
 
 ## Reglas y decisiones que no cambian
 
+- **Criterios de la revisión de la tanda 4 (Laura, 2026-12-01):** en
+  `docs/prompts-practica/nucleo.md`. En corto: ni autores extranjeros, ni
+  roles, números de ley, artículos de otra materia o fechas como palabras
+  clave; en Aplicación la afirmación la sostiene una parte, no un
+  comentarista; historia solo la indispensable; ningún distractor de MC que
+  se descarte sin saber derecho; el caso no regala la respuesta; cada fallo
+  citado se anota en la base "Digesto · Jurisprudencia por revisar".
 - **Tag de materia:** todo el contenido de AJ va con `materia =
   'acto_juridico'` (exacto, es lo que exige `perteneceAMateriaCivil` en
   `app/alternativas.html`). Para Evaluación y Flashcards lo fuerza el

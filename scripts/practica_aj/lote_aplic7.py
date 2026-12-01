@@ -361,8 +361,8 @@ ITEMS = [
   respaldo=['I.7.1']),
 
  dict(sub='T04.1',
-  caso='Clemente, que está declarado en interdicción por disipación (privado judicialmente de administrar sus bienes por gastarlos sin medida), vende por sí solo su auto a Mireya en Temuco. Pasan dos meses, nadie ha pedido nada al tribunal, y Mireya usa el auto todos los días. Un amigo de Clemente le dice a Mireya: "Ese contrato nunca existió, así que el auto no es tuyo y nada de lo que firmaron produjo efecto".',
-  enunciado='Para la doctrina que distingue requisitos de existencia y de validez, ¿tiene razón el amigo? Explique la diferencia práctica entre ambas clases de requisitos.',
+  caso='Clemente, que está declarado en interdicción por disipación (privado judicialmente de administrar sus bienes por gastarlos sin medida), vende por sí solo su auto a Mireya en Temuco. Pasan dos meses, nadie ha pedido nada al tribunal, y Mireya usa el auto todos los días. Clemente le exige a Mireya que le devuelva el auto: "Ese contrato nunca existió, así que el auto no es tuyo y nada de lo que firmamos produjo efecto".',
+  enunciado='Para la doctrina que distingue requisitos de existencia y de validez, ¿tiene razón Clemente? Explique la diferencia práctica entre ambas clases de requisitos.',
   respuesta='No tiene razón. Lo que falta aquí es la capacidad de Clemente, que es un requisito de validez, no de existencia. Los requisitos de existencia (voluntad, objeto, causa y, para algunos, las solemnidades de existencia) son los que el acto necesita para nacer; los de validez son los que necesita para mantenerse sano.\n\nLa diferencia práctica es clara: faltando un requisito de existencia, el acto simplemente no vive; faltando uno de validez, el acto nace, pero enfermo, y vive expuesto a morir si alguien pide su invalidación. La venta de Clemente nació y está produciendo sus efectos; seguirá así mientras no se pida y se declare su nulidad.',
   elementos=[
    ('Lo que falta es la capacidad, requisito de validez y no de existencia',
