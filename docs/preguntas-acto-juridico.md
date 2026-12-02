@@ -10,9 +10,9 @@
 
 ## Estado por capítulo
 
-**Dónde quedó (al 2026-12-02). Publicadas Nulidad, Error, la tanda 4
-y la tanda 5 (472 preguntas de Evaluación de AJ en la app, 2026-12-01).
-La tanda 6 está revisada y corregida (falta publicarla); las tandas 7 y 8 esperan la revisión de Laura,
+**Dónde quedó (al 2026-12-02). Publicadas Nulidad, Error y las tandas 4,
+5 y 6 (595 preguntas de Evaluación de AJ en la app, 2026-12-02).
+Las tandas 7 y 8 esperan la revisión de Laura,
 pero ya llevan aplicados los criterios de su revisión de la tanda 4.
 Lo último está commiteado en la rama `worktree-aj-ejemplos-error`, por
 fusionar a `main` con GitHub Desktop. Sigue la tanda 9 (voluntad,
@@ -46,9 +46,8 @@ así que no depende del repo:**
   y objeto ilícito (127, tras eliminar `aj-det-123`)**: los cuatro tipos
   revisados por Laura, corregidos y **publicados el 2026-12-01** (detalle en
   "Siguiente paso exacto").
-  **Tanda 6, Dolo, fuerza y lesión (123, tras eliminar `aj-det-148`)**: revisada por Laura y
-  corregida el 2026-12-02 (18 cambios, cargados en Airtable sin publicar). Falta que Laura vea el
-  informe de cambios, aclare `aj-aplic-145` (su comentario quedó cortado) y se publique.
+  **Tanda 6, Dolo, fuerza y lesión (123, tras eliminar `aj-det-148`)**: revisada por Laura,
+  corregida y **publicada el 2026-12-02** (sincronizada: Supabase tiene 595 filas `acto_juridico`).
   **Tanda 7, Cap. I sin clasificaciones y modalidades (114 nuevas + 6 del
   borrador reescritas)**: cargada el 2026-11-29, sin publicar, esperando la
   revisión de Laura.
@@ -818,7 +817,7 @@ de un ítem ya cargado, primero se parcha ese texto en Airtable por su id
 y luego se corre `--actualizar` (así se hizo con `aj-aplic-105`).
 
 **Tanda 6, Dolo (tema 10), Fuerza (tema 11) y Lesión (tema 23): hecha el
-2026-11-29; revisada por Laura y corregida el 2026-12-02, sin publicar.**
+2026-11-29; revisada por Laura, corregida y publicada el 2026-12-02.**
 Cambios de su revisión (18, cargados con `--actualizar`; los casos que
 cambiaron se parcharon antes por id; informe
 `DERECHO LIBRE/Informes/Informe_AJ_tanda6_cambios_revision.html`):
@@ -835,9 +834,8 @@ palabras clave en `aj-aplic-132`, `aj-just-123`, `133`, `136`, `147`, `149`
 respuesta equivocada) y `151`; opciones en `aj-mc-151` (D: error
 esencial), `153` y `154` (B de Laura; la A cambió para no repetirla).
 `aj-det-148` ya estaba eliminada. `aj-det-152`: "taxativ" a propósito.
-Criterios nuevos en `docs/prompts-practica/nucleo.md`. **Pendiente:**
-`aj-aplic-145` (el comentario de Laura quedó cortado en "Está bien, pero")
-y publicar la tanda (`publicado` y `Verificado`, y sync).
+Criterios nuevos en `docs/prompts-practica/nucleo.md`. `aj-aplic-145` queda como estaba (Laura, 2026-12-02). Publicada: 123 con
+`publicado` y `Verificado` en las dos bases, y sync.
 **Para las preguntas de Familia y las transversales (Laura, 2026-12-02):**
 el plazo de la rescisión de la renuncia a los gananciales (cuatro años
 desde la disolución, art. 1782 inc. 3°, que antes estaba en `aj-det-136`)
