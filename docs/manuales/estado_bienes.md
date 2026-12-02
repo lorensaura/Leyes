@@ -3,8 +3,8 @@
 > Se actualiza **in place** cada vez que Laura diga "guarda el estado
 > [de Bienes]". Al decir "retoma Bienes" (o "empecemos Bienes"), leer
 > este archivo completo primero y resumir en pocas líneas dónde quedó
-> antes de seguir. Última actualización: 2026-11-28 (tramos 13b,
-> 13c y 14a aprobados; sigue el tramo 14b).
+> antes de seguir. Última actualización: 2026-11-29 (tramo 16a
+> aprobado y con commit; sigue el tramo 16b).
 
 ## Resumen para retomar (léelo primero)
 
@@ -105,8 +105,103 @@
   commit `9eb73b2`.**
 - **Tramo 14a (V.5.A.5.4.2, p. 228-235): terminado y aprobado por
   Laura (2026-11-28, "ok, haz el commit"), marcado Hecho en Airtable.** Detalle en "Tramo
-  14a", más abajo. Detalle en "Tramo
-  13c", más abajo.
+  14a", más abajo.
+- **Tramo 14b (V.5.A.5.4.3 inmuebles inscritos y V.5.A.6 prueba, p.
+  235-245): terminado y aprobado por Laura (2026-11-28, "ok, haz el
+  commit"), marcado Hecho en Airtable junto con el 14c sobrante.** Detalle en "Tramo 14b", más abajo.
+- **Tramo 15a (V.5.B.1 a B.4, p. 246-253): terminado y aprobado por
+  Laura (2026-11-28, "ok haz el commit").** Detalle en "Tramo 15a".
+- **Tramo 15b (V.5.B.5 intro, 5.1 y 5.2, p. 253-258): informe
+  aprobado por Laura (2026-11-28, "todo sí, sin material propio") y
+  tramo redactado; aprobado por Laura ("ok, haz el commit"), marcado
+  Hecho en Airtable.** Sigue el 15c (V.5.B.5.3, p. 258-264). Lo hecho: intro con los cinco elementos
+  y PEÑAILILLO (cosa susceptible = supuesto); art. 2498 en `.ley`;
+  excepciones a)-f) con VIAL (BNUP), art. 2492 "ajenas" y enlace a
+  V.1.3.1 en e), breve de Eulogio (playa de Lebu); (iii) en a)-d), con
+  la regla 3ª del 2510 precisada (solo con título de mera tenencia) y
+  enlaces a V.5.A.2.4.2, V.4.D.2.7, V.5.A.5.4.3 y B.6; (iv) No confundir
+  corregido ("generalmente", con RDJ), posturas a) negativa (a.1-a.5,
+  VIAL), b) favorable (b.1-b.5) y c) intermedia (PEÑAILILLO), cuadro,
+  jurisprudencia con citas, caja "La casa de la abuela en Purranque"
+  (Clodomira, Rosamel, Belarmina, Leopoldino), dos preguntas clásicas;
+  5.2 con art. 2499 en `.ley`, mera facultad (Fidelmina y Rudecinda,
+  Tirúa) y mera tolerancia (Doroteo y Sinforosa, Caleta Tumbes),
+  observación del ganado (arts. 822 y 882), No confundir con el precario
+  (art. 2195 inc. 2º), Conexiones; enlace desde el uso inocuo de III.
+  Verificación: cero guiones largos, ids únicos, `href` resuelven,
+  etiquetas balanceadas, párrafo más largo 784, paráfrasis 8 de 182
+  sobre 70% contra Boetsch (títulos y citas atribuidas), 3.160 palabras
+  (antes 1.440; Boetsch 1.750), capturas revisadas, vista previa
+  actualizada. Respaldo `05_Bienes_antes_15b.html` en el tmp del job.
+- **Tramo 15c (V.5.B.5.3 Transcurso del tiempo, p. 258-264): informe
+  aprobado por Laura (2026-11-28, "todo sí, sin material propio";
+  fideicomiso y prescripción entero para el 17c) y tramo redactado;
+  aprobado por Laura (2026-11-29, "ok al tramo 15c", destacó los
+  cuadros comparativos) y marcado Hecho en Airtable.** Informe en
+  `Informes/Informe_Bienes_tramo15c.html`. Lo hecho: intro con
+  agregación (enlace) y cómputo (arts. 48 y 50, ejemplo del arpa de
+  Eustaquia); (i) a) ordinaria con ejemplo (Ciriaco, Rengo) y
+  suspensión (enlace a 5.5); b) extraordinaria con historia del plazo,
+  duda de cónyuges (enlace 5.5 (iv)) y dos advertencias de PEÑAILILLO
+  (posesiones viciosas, art. 708 no extremable); c) nuevo
+  (`cV-5-B-5-3-i-c`): art. 2510 en `.ley` (Dato de grado retirado),
+  c.1 lectura probatoria de BOETSCH con art. 1683 (caducidad), c.2
+  regla 1ª (VIAL, enlace a V.5.A.5.4.1 (iv) d.4), c.3 regla 2ª (art. 47,
+  VIAL), c.4 regla 3ª primera parte (presunción simplemente legal), c.5
+  discusión con art. 716 en `.ley`: tres lecturas sin autor ("según
+  recoge VIAL"), VIAL antes y VIAL hoy (abandono, seguido por BOETSCH),
+  PEÑAILILLO; cuadro de cinco lecturas; No confundir; caja "La
+  trilladora de Ninhue" (Quintín y Genoveva); c.6 art. 2505 breve con
+  enlace a B.6; pregunta clásica del mero tenedor. (ii) con PEÑAILILLO
+  (constituyente no dueño, ejemplo Desiderio y Sebastiana, Curepto),
+  art. 2512 en `.ley` (dos reglas, tres derechos), censo, herencia con
+  VIAL (buena fe) y ejemplo (Tranquilino, Marcelina, Erasmo, Lolol),
+  art. 1269 y 2517 con PEÑAILILLO ("ampliamente predominante", no el
+  "raramente unánimes" de Boetsch), servidumbres con acueducto
+  (Floridor y Brunilda, Hualañé), uso y habitación (VIAL), cuadro de
+  plazos, pregunta clásica de plazos, Conexiones (AJ IV.B.2.6,
+  Sucesorio). Enlaces de V.5.A.3.3.2 y V.5.A.4.3.2 b) retargeteados a
+  `cV-5-B-5-3-i-c`. Verificación: cero guiones largos, ids únicos,
+  `href` resuelven, etiquetas balanceadas, párrafo más largo 1.188,
+  paráfrasis 15 de 203 sobre 70% contra Boetsch (títulos, frases del
+  Código y citas atribuidas), 4 contra Peñailillo, 2 contra VIAL; unas
+  3.800 palabras con artículos (antes 1.820; Boetsch 2.990); capturas
+  revisadas; vista previa actualizada. Respaldo
+  `05_Bienes_antes_15c.html` en el tmp del job.
+  **Pendientes que salen de aquí:** 17c, fideicomiso y prescripción
+  (3600 nº 906: CLARO SOLAR sí, ALESSANDRI y la mayoría no; VIAL dice
+  que la única excepción son las servidumbres discontinuas e
+  inaparentes, no presentarlo como resuelto). 20a-c, matizar en VII la
+  frase "el mero tenedor puede alegar la prescripción del art. 2510,
+  regla tercera" (acción general restitutoria) con enlace a
+  `cV-5-B-5-3-i-c`. 16a, suspensión entre cónyuges (recopilación nº 12).
+- **Formato nuevo en todo el manual (2026-11-29, pedido por Laura al
+  revisar V.5.A.5.4 y V.5.B.5.3), aprobado y con commit.** Regla por
+  profundidad (ver `formato.md` y `decisiones.md`): los 10 `div.h7` (el
+  `(i)` en cursiva gris) pasaron a `enum-i` (negrita sin subrayado);
+  `a.1)` solo cursiva y corrido a la derecha (`sang1`) con sus párrafos;
+  en V.5.B.4 y B.5 los `a)` bajo un `h3 (i)` pasan a negrita y los `a.1)`
+  a subrayado, y en 5.2 los `a)` a negrita y subrayado; reinicios dentro
+  de un `a.1)` (títulos declarativos c.1 y 4.3 (ii) b.3) en cursiva con
+  `sang2`/`sang3`; doctrinas de V.5.A.5.4.1 (iv) corridas a la derecha
+  (`sang1`, sus `a.1)` con `sang2`, cajas incluidas); 230 menciones de
+  autores en mayúscula pasadas a negrita; 4.2 y 4.3 con NO INSCRITOS e
+  INSCRITOS; cuadro nuevo "requisito, prueba y garantía" al final de
+  4.1 (iv) a) (artículos verificados contra el Código; respuestas de las
+  otras posturas tomadas de b) a d)). Mismas reglas en
+  `app/manuales.html`. Commit `7963a96` (2026-11-29). Respaldo previo
+  `05_Bienes_antes_formato.html` en el tmp del job. **Pendiente de decidir
+  con Laura:** (1) ~~si se aplica igual a AJ y Obligaciones~~: sí
+  (2026-11-29), aplicado (a.1) en cursiva sin subrayado y corrido, autores
+  en negrita); (2) los
+  saltos de nivel (`h2` o `h3` seguidos directo de `a)`) en otros
+  capítulos de Bienes no se tocaron: unos 8 en II, 3 en III, 1 en IV, 5
+  en V fuera de B, 11 en VI y 3 en VII. Laura pidió un ejemplo antes de
+  decidir: `Informes/Ejemplo_Bienes_a_en_negrita.html` (III 6.1 y II.A
+  3.). En AJ hay 6 casos (todos en II) y en Obligaciones 3. **Resuelto
+  (2026-11-29):** Laura pidió que esos listados vayan con (i), no con
+  a); aplicado en los 34 de Bienes, 6 de AJ y 3 de Obligaciones
+  (referencias "V.5.A.4.3.2 a)/b)" corregidas a (i)/(ii)).
 
 ## Paso 0, obligatorio: leer las lecciones de Acto Jurídico
 
@@ -199,9 +294,9 @@ que en AJ.
 | 13c | 218-228 | 13 | V.5.A.5.4.1 Posesión de inmuebles, aspectos generales (Mensaje, doctrinas antagónicas). Corregido 2026-11-27 |
 | 14a | 228-235 | 14 | V.5.A.5.4.2 Inmuebles no inscritos (corregido 2026-11-27) |
 | 14b | 235-245 | 14 | V.5.A.5.4.3 Inmuebles inscritos + A.6 prueba (corregido 2026-11-27) |
-| 15a | 246-253 | 15 | V.5.B.1-B.3 Prescripción adquisitiva: nociones, fundamento, características |
-| 15b | 253-259 | 15 | V.5.B.4 Reglas comunes |
-| 15c | 259-264 | 15 | V.5.B.5 Elementos (cosa, posesión, inicio del tiempo) |
+| 15a | 246-253 | 15 | V.5.B.1-B.4 Prescripción adquisitiva: nociones, fundamento, características y reglas comunes (corregido 2026-11-28). Hecho y aprobado 2026-11-28 |
+| 15b | 253-258 | 15 | V.5.B.5 intro, 5.1 cosa susceptible de prescripción y 5.2 posesión (corregido 2026-11-28) |
+| 15c | 258-264 | 15 | V.5.B.5.3 Transcurso del tiempo (corregido 2026-11-28). Hecho y aprobado 2026-11-29 |
 | 16a | 264-273 | 16 | V.5.B.5 cont. (tiempo, interrupción, suspensión) |
 | 16b | 273-283 | 16 | V.5.B.6-9 + V.6.A Sucesión, ideas generales |
 | 17a | 283-290 | 17 | V.6.B Apertura de la sucesión |
@@ -2260,30 +2355,208 @@ Peñailillo (citas y oraciones cortas; se reescribieron tres), 3.594
 palabras (antes 848), capturas revisadas, vista previa actualizada.
 Respaldo en el tmp del job (`05_Bienes_antes_14a.html`).
 
-## Siguiente paso exacto (2026-11-27, vigente)
+## Tramo 14b: hecho y aprobado (2026-11-28)
 
-1. Tramo 13b aprobado (2026-11-27, "sigamos con el tramo 13c").
-2. Tramo 14a aprobado (2026-11-28) y marcado Hecho en Airtable. **Sigue
-   el tramo 14b** (V.5.A.5.4.3 inmuebles inscritos + A.6 prueba, p.
-   235-245): PEÑAILILLO nº 192-194 y 196, VIAL p. 72-74 (art. 728,
-   competente inscripción, posesión de papel; art. 683 en inmuebles),
-   discusiones nº 8 (924/925), libro de 3600 preguntas nº 830-834 y
-   803-804, pregunta clásica "¿Cómo se cancela la posesión inscrita?".
-   Al aprobarlo, marcar Hecho el 14b (`recnCsQQcKKkCYVjm`) y el 14c
-   sobrante (`recgGwVO4dctNSzLy`). Fuentes que se usaron en el 14a (A.5.4.2, no inscritos, p.
-   228-235): PEÑAILILLO nº 190 y 191, art. 729, Lombardo p. 6-7, libro de
-   3600 preguntas (nº 829) y BARCIA (DE LA MAZA).
-3. ~~Pendiente de VIAL sobre el art. 703 y la tradición de quien no es
-   dueño~~: resuelto en el 11b, V.5.A.2.2.2 (iii).
-4. Pendiente para el tramo 14: la lectura de VIAL sobre el art. 683 en
-   inmuebles (ver "Tramo 7c") y la pregunta clásica "¿Cómo se cancela
-   la posesión inscrita?" (ver "Tramo 9c").
-5. Pendiente para el tramo 19: VI.4.6.2 Servidumbres legales sigue con
-   el marcado antiguo (b.1 a b.7 en `h5`). Laura corrigió en vista previa
-   (2026-11-23) que a) y b) iban en negrita y subrayado (`h4`): ya pasaron
-   a negrita sin subrayado (`enum-i`), conservando a)/b). Al trabajar el
-   tramo 19, ordenar todo el 6.2 según la escalera. Igual en VII (tramos
-   20a-20c): quedan `h4` sin número ("Cosas susceptibles de
-   reivindicarse", "Ser poseedor", etc.).
-6. Pendiente para el tramo 16b: V.5.B.6 y V.5.B.8 contra el texto
+**V.5.A.5.4.3 Inmuebles inscritos y V.5.A.6 Prueba de la posesión, p.
+235-245.** Informe en `Informes/Informe_Bienes_tramo14b.html`. Hallazgos:
+art. 730 inc. 2º mal citado ("a nombre de otro"; el Código dice "de un
+poseedor inscrito") y sin transcribir en todo el manual; art. 1567 inc.
+1º no define la resciliación (dice "darla por nula"); art. 14 RCBR no es
+rechazo definitivo; erratas de Boetsch p. 236 ("prescripción" por
+posesión, "mueble" por inmueble); caso (i) de VIAL del art. 925 se
+precisa con el art. 696 parte final. Boetsch copia a PEÑAILILLO (nº
+192-194 y 196) en 34 de 159 oraciones y a VIAL (p. 69-78) en 29; sus
+opiniones sin autor son de VIAL. Paráfrasis del texto anterior: 50 de 84
+sobre 70%. Libro de 3600 preguntas con errores (nº 830 prescripción como
+título sin inscripción; nº 831 2502 por 2505; nº 832 resciliación =
+anulación). PEÑAILILLO nº 278 (prueba de inmuebles) no está en el
+material. **Laura (2026-11-28): de Peñailillo, no usar solo la prueba de
+la posesión de inmuebles (nº 278)**; lo demás de Peñailillo sí se usa.
+
+**Decisiones de Laura (2026-11-28): "todo sí, sin material propio".**
+Atribuir a VIAL; TRUCCO y BAHAMONDES y MONTERO "según recoge la
+recopilación" (nº 8); orden de Boetsch en (ii) (b.1/b.2/b.3 y decreto
+judicial como c)); "Tradición" como e) con e.1/e.2; e.2) sin repetir el
+14a (enlace) y con lo propio de los inscritos; las tres contradicciones
+sobre la jurisprudencia expuestas sin tomar partido; Dato de grado
+retirado; debate de los arts. 924 y 925 completo en A.6.2; dos cuadros;
+tres preguntas clásicas.
+
+Lo que se hizo: (i) intro con PEÑAILILLO; a) ocupación con el argumento
+de la "dilatada redacción" del 724, la concepción realista, VIAL y
+BOETSCH (art. 728 inc. 2º por enlace), breve de Bartolo (Licantén); b)
+accesión con VIAL, breve de Ercilia (Teno); c) con la opinión contraria
+por enlace al 14a; d) con enlace al heredero putativo, breve de Anatolia
+y Toribio (Quellón); e.1) y e.2) con FABRES solo, DE LA MAZA (BARCIA),
+"la mayoría" (BARCIA) y "buena parte" (BOETSCH), artículos de cada lado
+y argumento de sentido de PEÑAILILLO, breve de Jacinta y Godofredo
+(Collipulli). (ii) intro con enlace a V.4.D.2.3.11; a) resciliación con
+el texto real del 1567 y enlace al ejemplo del 9c, transacción (art.
+2446) con breve de Dorila y Melquíades (Yumbel); b.1) cancelación
+virtual (art. 692 por enlace), art. 92 RCBR, breve de Clarita y
+Natividad (Ancud); b.2) art. 14 corregido, lectura literal, razones de
+PEÑAILILLO (728, 2505, 730) y del libro (2510 regla 1ª), criterio de la
+apariencia con breve de Tegualda, estado de la jurisprudencia según
+cada fuente, posesión de papel con las dos corrientes de VIAL, su
+criterio (art. 2502 Nº 1) y el art. 683 en inmuebles (enlace a V.4.C.3);
+No confundir "Tener la posesión inscrita no es lo mismo que estar en
+camino de prescribir" (Rosalindo, Lonquimay); b.3) art. 730 en `.ley`
+con negritas, primera controversia (VIAL), tres doctrinas (i)-(iii) con
+arts. 1818/1819 y 2505/2513/683 de PEÑAILILLO, críticas de VIAL, caso
+general imposible y responsabilidad del Conservador, situaciones a) y
+b), "permanece en discusión"; cuadro de las tres doctrinas; caja "El
+fundo de Pelarco" (Maclovia, Nicasio, Gumersinda, Clotario); c) decreto
+judicial con RDJ t. 47, emplazamiento y paralelas, breve de Ramona y
+Feliciano (Molina); preguntas clásicas "¿Cómo se cancela la posesión
+inscrita?" y "¿Qué es la competente inscripción del art. 730 inc. 2º?";
+Conexiones (Obligaciones 1567 y 2446, Contratos 1815/1818/1819, con
+`[FALTA: sección]`). A.6: intro con art. 700 inc. 2º; 1.1 a 1.3 nuevos
+(ids `cV-5-A-6-1-1` a `-1-3`): medios (1698, 341 CPC), corpus y animus
+con VIAL (acción publiciana) y vehículos (enlace a V.4.D.1.9), art. 719
+en `.ley`, art. 731 por enlace; 2. art. 925 en `.ley`, (i) TRUCCO, (ii)
+BAHAMONDES y MONTERO (art. 916), (iii) VIAL con a)-c) (art. 696 y 698) y
+su lectura del 925; cuadro de las tres lecturas; pregunta clásica "¿Cómo
+se prueba la posesión de un inmueble?"; Conexiones (Procesal). Nombres
+de ejemplos revisados contra el manual. Verificación: cero guiones
+largos, ids únicos, `href` resuelven, etiquetas balanceadas, párrafo más
+largo 1.074, paráfrasis 13 de 364 sobre 70% contra Boetsch, 7 contra
+Peñailillo y 6 contra VIAL (títulos, artículos y frases atribuidas),
+unas 6.900 palabras (antes 2.540; Boetsch 4.300), capturas revisadas,
+vista previa actualizada. Respaldo en el tmp del job
+(`05_Bienes_antes_14b.html`).
+
+**Pendiente que sale de aquí:** en el tramo 20c, ordenar VII.3.A.5
+"Prueba de la posesión" con A.6.2 para no repetir el debate de los arts.
+924 y 925, **sin borrar** lo que A.6.2 no tiene: los arts. 700, 715 y
+916 tras BAHAMONDES y MONTERO, la excepción "cuando ninguna de las
+partes tiene inscrito el predio", los arts. 686, 724, 728 y 729 como
+apoyo y "la jurisprudencia se ha inclinado mayoritariamente" (moverlo a
+A.6.2 o mantenerlo allí, según Boetsch p. 374-382).
+
+**Ajustes tras la revisión final (2026-11-28):** A.6.2 (iii) y el cuadro
+atribuyen la lectura solo a VIAL (Boetsch la expone, no la hace suya);
+las excepciones de la lectura de TRUCCO van como "según quienes la
+aceptan con modificaciones"; e.2) remite también a ÁLVAREZ (4.1 (iv) d)),
+que admite poseer sin inscripción; motosierra de Policarpo (Peumo).
+
+## Tramo 15a: hecho y aprobado (2026-11-28)
+
+**V.5.B.1 a B.4, p. 246-253.** Informe aprobado ("todo sí, sin material
+propio"), tramo aprobado por Laura ("ok haz el commit") y marcado Hecho
+en Airtable. Lo hecho: art. 2492 en `.ley`; B.1 con PEÑAILILLO (actividad del
+poseedor, otros códigos, tratamiento unificado); B.2 sin "Dato de
+grado" (LAURENT en el texto), críticas morales, VIAL, fundamentos
+subjetivos (i) y objetivos (ii) con breve de Albina y Ubaldo
+(Paredones), conflicto constitucional (art. 19 Nº 24 y 26, enlace a
+III.3 y V.4.D.2.3.14); B.3 con derivativo, derechos reales de quien no
+es dueño (Exequiel y Jesusa, Pelluhue), derechos personales y VIAL
+(enlace a A.1.9), universalidades de hecho (Cupertino y Margarita);
+B.4.1 en (i)-(iv) con arts. 441 y 442 CPC (texto Ley 21.394),
+caducidad, fallos, cuatro posturas a)-d) con autores y cuadro, caja
+B.4.2 en
+(i)-(v) con art. 2494 en `.ley`, dos caminos de nulidad, crítica y
+caso de PEÑAILILLO (Casimira y Malaquías), No confundir "no alegar no
+es renunciar", curadora (Ismenia y Delfina, art. 393); B.4.3 con art.
+2497 en `.ley`, acción rescisoria (Heriberto, Ránquil); dos preguntas
+clásicas; caja "El bote de Cobquecura" (Rigoberta y Celestino);
+Conexiones. Verificación: cero guiones largos, ids únicos, `href`
+resuelven, etiquetas balanceadas, párrafo más largo 955, paráfrasis
+15 de 249 sobre 70% contra Boetsch y 12 contra Peñailillo (títulos,
+citas y referencias; se reescribieron tres), unas 5.000 palabras
+(antes 1.500; Boetsch 3.000). Respaldo `05_Bienes_antes_15a.html`.
+**Pendiente para el 16b (B.6, art. 2505):** sentencia CS rol
+28.754-2021 (12-07-2022, "Sánchez con Vega"), fuente nueva de Laura en
+`Apuntes/CIVIL/Bienes/Sentencias/`: la promitente compradora que ocupa
+un inmueble inscrito sin inscripción a su favor es mera tenedora y no
+prescribe contra el título inscrito (arts. 686, 696, 724, 728, 730
+inc. 2º, 924 y 2505); se alegó por demanda reconvencional. Laura
+decidió (2026-11-28) no usarla en el 15a.
+(V.5.B.1-B.3 prescripción adquisitiva: nociones, fundamento,
+características, p. 246-253). Fuentes a revisar: Boetsch parte 15
+(`Bienes_principal_15_prescripción_elementos_boetsch (dragged).pdf`),
+PEÑAILILLO 2010 nº 197 en adelante (en el tmp del job,
+`pena2010.txt`), VIAL "La tradición y la prescripción" p. 79 en
+adelante (`vial.txt`), recopilación de discusiones nº 10 (art. 2505) y
+el libro de 3600 preguntas. De PEÑAILILLO no usar solo la prueba de la
+posesión de inmuebles (nº 278). Pendiente arrastrado para el 15-16: el
+debate completo del art. 2505 (ver "Tramo 13c").
+
+## Siguiente paso exacto (2026-11-29, vigente)
+
+1. **Tramos 1a a 15c aprobados, con commit y marcados Hecho en
+   Airtable.** Último commit de contenido: `e4a1dab` (15c). Después,
+   commit `7963a96` con el formato nuevo de Bienes, AJ y Obligaciones
+   (ver el punto "Formato nuevo en todo el manual" del resumen y
+   `formato.md`, "Regla por profundidad" y listados con (i)).
+2. **Sigue el tramo 16a: V.5.B.5.4 Interrupción y V.5.B.5.5 Suspensión
+   (p. 264-273 de Boetsch, corte confirmado: 6 empieza en la p. 274).**
+   **Informe** en `Informes/Informe_Bienes_tramo16a.html`, aprobado
+   por Laura (2026-11-29) con estas decisiones: dejar el fallo de 2016
+   y agregar los fundamentos (el POR QUÉ) de ambas tesis copiados de
+   fallos recientes; sin Pregunta clásica (la reemplaza el cuadro de
+   diferencias); jurisprudencia del 2502 Nº 1 y lectura de los fallos
+   de la notificación quedaron como **REVISAR en Airtable** (campo
+   nuevo "Marca", opción REVISAR en rojo, tabla Tareas; sin horas ni
+   fecha para no tocar "¿Voy a tiempo?"). **Tramo redactado y
+   aprobado por Laura (2026-11-29, "ok commit"), commit `7dcbb69`,
+   marcado Hecho en Airtable (16b renombrado a p. 274-283). Sigue el
+   16b (B.6 a B.9 y V.6.A, p. 274-283), con los pendientes del punto 3.** Lo hecho: 5.4 (i) a (iv) con
+   (iv) Efectos y alcance nuevo (`cV-5-B-5-4-iv`); arts. 2502, 2503 y
+   2509 en `.ley`; (ii) a) con a.1 (pierde o conserva, cierra
+   V.5.A.5.3.3) y a.2 (inscritos, SOMARRIVA); b) con b.1 (731, VIAL,
+   muebles) y b.2 (caso de VIAL); (iii) a) recurso judicial, b)
+   notificación con b.1/b.2, cuadro, tres cajas de Jurisprudencia
+   (2016; **Pleno CS 16-05-2024 rol 75.995-2021, 9 a 6 por la
+   notificación**, cons. 10, 11 y 15; Pachon rol 175.332-2023, cons. 6,
+   8 y 10), párrafo de CS rol 64.678-2023 (tres razones) y cifras UDP;
+   caja "La demanda que llegó tarde a Pichidegua"; c) con CPC 148, 150
+   y 152. 5.5 con dos situaciones de VIAL, art. 409, (ii) a)-d), (iii)
+   a)-c) con inc. 3º, (iv) con cuadro de lecturas y caja "El
+   departamento de Viña"; cuadro final de diferencias; Conexiones.
+   Enlaces retargeteados desde V.3.5.1, V.5.A.4.3.3, V.5.A.5.3.2,
+   V.5.A.5.3.3 y V.5.A.6.1.3. **Ojo:** las citas de los fallos 2024 y
+   2025 vienen de los informes UDP, no del texto original (ver la
+   tarea REVISAR). Verificación: cero guiones largos, ids únicos, `href`
+   resuelven, etiquetas balanceadas, párrafo más largo 1.172; paráfrasis
+   20 sobre 70% contra Boetsch (textos del Código, citas de fallos y
+   títulos; 3 de prosa reescritas), 7 contra Peñailillo, 10 contra
+   VIAL; unas 5.900 palabras (antes 1.570; Boetsch 3.800). Respaldo
+   `05_Bienes_antes_16a.html` en el tmp del job. Fuentes en tmp:
+   `b16.txt`, `udp_pdfs/`, `rchdp/`, script `p16a.py`. Ajustar el corte por contenido
+   (revisar dónde termina 5.5 en la parte 16; el reparto dice 264-273).
+   Fuentes: Boetsch parte 16 (falta extraer el texto: buscar el PDF de
+   la parte 16 en `Apuntes/CIVIL/Bienes/` y pasarlo a `b16.txt` en el
+   tmp del job; las p. 264 en adelante del 5.4 ya están al final de
+   `b15.txt`), PEÑAILILLO 2010 nº 207 (interrupción) y nº 209-210
+   (suspensión, cónyuges) en `pena2010.txt`, VIAL "sección tercera" en
+   adelante (`vial.txt`), recopilación nº 12 (suspensión entre cónyuges
+   en la extraordinaria) y el libro de 3600 preguntas (nº 785 y
+   cercanas). De PEÑAILILLO no usar solo la prueba de la posesión de
+   inmuebles (nº 278). Formato: aplicar la regla por profundidad desde
+   la redacción (en 5.4 y 5.5 los subpuntos son `h3 (i)`, así que lo que
+   cuelga va con a) en negrita y a.1) subrayado).
+3. **Pendientes para el 16b (B.6 a B.9, p. 273-283):** debate completo
+   del art. 2505 (prescripción contra título inscrito: recopilación
+   nº 10, autores de cada lado, ver "Tramo 13c" y 5.3 c.6, que solo
+   enlaza); sentencia CS rol 28.754-2021 (12-07-2022, "Sánchez con
+   Vega"), fuente nueva de Laura en `Apuntes/CIVIL/Bienes/Sentencias/`:
+   la promitente compradora que ocupa un inmueble inscrito sin
+   inscripción a su favor es mera tenedora y no prescribe contra el
+   título inscrito (arts. 686, 696, 724, 728, 730 inc. 2º, 924 y 2505),
+   alegada por demanda reconvencional; V.5.B.6 y V.5.B.8 contra el texto
    vigente del DL 2.695 (ver "Tramo 9c").
+4. **Pendiente para el 17c (VI.1 propiedad fiduciaria):** fideicomiso y
+   prescripción (3600 nº 906: CLARO SOLAR sí; ALESSANDRI y la mayoría
+   no; VIAL dice que la única excepción son las servidumbres discontinuas
+   e inaparentes, no presentarlo como resuelto). Laura decidió
+   (2026-11-28) no mencionarlo en el 15c.
+5. **Pendiente para el tramo 19:** VI.4.6.2 Servidumbres legales sigue
+   con el marcado antiguo (b.1 a b.7 en `h5`); ordenar todo el 6.2 según
+   la escalera. Borrar el Excurso del derecho real de conservación
+   (`cVI-Excurso`).
+6. **Pendiente para los tramos 20a-20c (VII):** quedan `h4` sin número
+   ("Cosas susceptibles de reivindicarse", "Ser poseedor", etc.);
+   matizar la frase "el mero tenedor puede alegar la prescripción del
+   art. 2510, regla tercera" (acción general restitutoria) con enlace a
+   `cV-5-B-5-3-i-c`; ordenar VII.3.A.5 "Prueba de la posesión" con A.6.2
+   sin borrar lo que A.6.2 no tiene (ver "Tramo 14b").

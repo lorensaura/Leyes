@@ -3,9 +3,8 @@
 > Se actualiza **in place** cada vez que Laura diga "guarda el estado
 > [de Obligaciones]". Al decir "retoma Obligaciones", leer este archivo
 > completo primero y resumir en pocas líneas dónde quedó antes de seguir.
-> Última actualización: 2026-11-27 (tramos 1, 2 y 3a aprobados y
-> mergeados; 3b partido en 3b y 3c; 3b redactado en la rama
-> `obligaciones-tramo3b`, esperando revisión de Laura).
+> Última actualización: 2026-11-28 (tramos 1 a 4a aprobados y
+> mergeados; informe del 4b listo, esperando las decisiones de Laura).
 
 ## Resumen para retomar (léelo primero)
 
@@ -58,9 +57,19 @@
   (filtra cita por párrafo). Al medir de nuevo salieron 13 oraciones del
   tramo 1 y 22 del tramo 2 (13 frente a Boetsch, 9 frente a Vial) sobre
   70%; se reescribieron todas, sin perder unidades. Mergeado con el 3a.
-- **Tramo 3b: redactado** (2026-11-27), con las decisiones del informe
-  aprobadas por Laura. Falta que lo revise en la vista previa y lo
-  mergee. Ver "Tramo 3b" y "Siguiente paso exacto".
+- **Tramo 3b: aprobado y mergeado** (2026-11-28, merge `ce732cc`;
+  Laura: "aprobado el tramo 3b"). Marcado Hecho en Airtable.
+- **Tramo 3c: aprobado y mergeado** (2026-11-28, merge `4a534e6`).
+  Cierra el tema II.A. Marcado Hecho en Airtable. La rama
+  `obligaciones-tramo3c` sigue sin borrar (Claude no tuvo permiso; la
+  borra Laura en GitHub Desktop).
+- **Tramo 4a: aprobado y mergeado** (2026-11-28, merge `6f85142` en el
+  `main` local; Laura lo mergeó y dijo "sigamos con el informe de 4b").
+  Marcado Hecho en Airtable. **Falta el push de `main`** y borrar las
+  ramas `obligaciones-tramo4a` y `obligaciones-tramo3c` (Laura, en
+  GitHub Desktop). Ver "Tramo 4a".
+- **Tramo 4b: informe listo** (2026-11-28), rama `obligaciones-tramo4b`
+  (desde el `main` local con el 4a). Manual sin tocar. Ver "Tramo 4b".
 
 ## Decisiones tomadas con Laura (2026-10-10)
 
@@ -261,9 +270,9 @@ un tramo, actualizar también ahí.
 | 1 | 13-19 | I.A La obligación |  | ✅ |
 | 2 | 19-26 | I.B Fuentes de las obligaciones | Vial (fuentes) | ✅ |
 | 3a | 27-31 | II intro; II.A.1-3 Civiles y naturales: concepto | Vial (civiles vs. naturales), nº 67-69 | ✅ |
-| 3b | 31-34 | II.A.4 Obligaciones naturales del art. 1470, número por número | Vial nº 70 (primer párrafo); apunte de eficacia (sin unidades nuevas) |  |
-| 3c | 34-36 | II.A.5-6 Desde cuándo es natural la obligación; efectos; conversión en civil | Vial (final del nº 69); Ramos Pazos; Abeliuk; apunte de eficacia p. 5-6 |  |
-| 4a | 36-39 | II.B.1-2 Positivas y negativas; dar, hacer y no hacer | Vial (última página: dar y entregar) |  |
+| 3b | 31-34 | II.A.4 Obligaciones naturales del art. 1470, número por número | Vial nº 70 (primer párrafo); apunte de eficacia (sin unidades nuevas) | ✅ |
+| 3c | 34-36 | II.A.5-7 Desde cuándo es natural la obligación; efectos; conversión en civil | Vial (final del nº 69); Ramos Pazos; Abeliuk; apunte de eficacia p. 5-6 | ✅ |
+| 4a | 36-39 | II.B.1-2 Positivas y negativas; dar, hacer y no hacer | Vial (última página: dar y entregar) | ✅ |
 | 4b | 39-44 | II.B.3 Objeto singular y compuestas (alternativas, facultativas) |  |  |
 | 5a | 44-48 | II.B.4 Especie o cuerpo cierto y género |  |  |
 | 5b | 48-53 | II.B.4 Obligaciones de dinero e intereses |  |  |
@@ -314,6 +323,8 @@ un tramo, actualizar también ahí.
 | 27a | 229-231 | IV.I.7.1 Acción prescriptible | Orrego X.3 a (p. 51-52) |  |
 | 27b | 231-234 | IV.I.7.2 Inactividad: interrupción natural y civil | Orrego X.3 c.1-c.2 (p. 59-63) |  |
 | 27c | 234-238 | IV.I.7.2 Efectos de la interrupción; suspensión | Orrego X.3 c.3-d (p. 63-68) |  |
+
+**Para 27b-27c (anotado 2026-11-29 desde Bienes 16a):** usar la discusión presentación/notificación de la demanda ya escrita en Bienes V.5.B.5.4 (iii) b) (Pleno CS 16-05-2024 rol 75.995-2021, 9 a 6 por la notificación; Pachon rol 175.332-2023; informes UDP 2022 y 2024-2025, casi todos de prescripción extintiva). Links en la tarea REVISAR de Airtable.
 | 28a | 238-242 | IV.I.7.3 Tiempo de prescripción (1) | Orrego X.3 e.1-e.3 (p. 68-71) |  |
 | 28b | 242-247 | IV.I.7.3 Tiempo de prescripción (2): prescripciones especiales | Orrego X.3 e.4 (p. 71-74) |  |
 | 28c | 247-250 | IV.I.8-9 Cláusulas; prescripción y caducidad | Orrego X.4 (p. 74-76); Clasificación de la prescripción extintiva |  |
@@ -454,7 +465,7 @@ un tramo, actualizar también ahí.
   agrega al final del manual y regenera el índice. Vive en la carpeta
   temporal de la sesión: si se pierde, rehacerlo (está descrito aquí).
 
-## Tramo 3b (p. 31-34, II.A.4): redactado, esperando revisión
+## Tramo 3b (p. 31-34, II.A.4): aprobado y mergeado
 
 - **Propuesta de partir el 3b del reparto** (salió con unas 100
   unidades): **3b** = punto 4 de Boetsch, p. 31-34 (los cuatro números
@@ -532,21 +543,198 @@ un tramo, actualizar también ahí.
   extingue? subsiste como natural"; prescrita "¿pago bien o mal?"; la
   del art. 1575 del archivo de repaso (solo la pregunta).
 
-## Siguiente paso exacto (2026-11-27, vigente)
+## Tramo 3c (p. 34-36, II.A.5-7): aprobado
 
-1. Rama `obligaciones-tramo3b` (ya creada desde `main`; las ramas
-   `obligaciones-tramo1`, `formato-cuadro-rotulos`, `obligaciones-tramo2`
-   y `obligaciones-tramo3a` están mergeadas y borradas).
-2. Tramo **3b**: redactado en `obligaciones-tramo3b`; esperar que Laura
-   lo revise en la vista previa y lo mergee. Al aprobarlo: marcar Hecho
-   en Airtable (`recXYWts6CURD0Uoe`).
-3. Tramo **3c** (Boetsch p. 34-36, puntos 5 y 6): **primero el informe**
-   (`Informe_Obligaciones_tramo3c.html`), con lo ya anotado arriba
-   (contradicción Boetsch/Vial sobre el pago del menor adulto, art. 2297,
-   art. 2034 italiano, preguntas clásicas, criterio de Laura para Ramos
-   Pazos). Al escribirlo, el punto 5 debe llevar `id="cII-A-5"`.
-4. Al aprobar Laura cada tramo: merge, borrar la rama, marcar Hecho en
+- **Respuestas de Laura (2026-11-28):** 1 punto 7 sí; 2 **opción (b),
+  mostrar ambas opiniones** (preguntó si era indiscutido que el pago
+  antes de la sentencia es ratificación: no lo es, porque AJ IV.B.3.6.2
+  recoge la discusión sobre si la ejecución voluntaria exige conocer el
+  vicio); 6 el fallo de 1881 entra en el texto con fecha y Gaceta;
+  9 sin material propio; resto aprobado. Por la (b) no hay No confundir:
+  la ratificación va atribuida a VIAL (5 (i)) y la regla del menor
+  adulto a BOETSCH, seguida de la lectura de VIAL (6 (i)).
+- **Redactado:** puntos 5 (`cII-A-5`), 6 (`cII-A-6`) y 7 (`cII-A-7`).
+  Recuadros: punto 5, Pregunta clásica (demandado que no hace nada) y
+  Conexión AJ IV.B.2.5, IV.B.3.6 y IV.B.4.2; punto 6, dos Preguntas
+  clásicas (efectos y fianza; pago bien o mal) y Conexión AJ II.A.5.2;
+  punto 7 sin recuadros. Controles: cobertura 82% 🟡 por falsos avisos
+  (subtítulos B y B.1, del tramo 4a; artículos 8/8, autores 4/4,
+  densidad 230%); 42/42 unidades; paráfrasis 0/96 contra las cuatro
+  fuentes tras reescribir 4; 0 guiones largos; párrafo máximo 671;
+  sin enlaces rotos. Vista previa actualizada.
+
+### Informe (2026-11-28)
+
+
+- **Informe:** `DERECHO LIBRE/Informes/Informe_Obligaciones_tramo3c.html`
+  (2026-11-28). El manual no se ha tocado. Cierra el tema II.A.
+- **Unidades: 42 nuevas** (Boetsch 16, Vial 10, Ramos Pazos 4 solo
+  argumentos, Abeliuk 12; apunte de eficacia 0) y **6 ya escritas**
+  que no se repiten: la adhesión de BOETSCH a VIAL, la defensa del
+  deudor y la retención después de la sentencia (punto 2); el pago de
+  la prescrita antes y después de la sentencia (4.2 (i)); los efectos
+  solo después de la sentencia (punto 2); el ejemplo de Pedro de Vial,
+  que se reemplaza por Sebastián del punto 2.
+- **Estructura propuesta:** punto 5 (`id="cII-A-5"`, repara el enlace
+  del 3b) con cuadro A (desde cuándo es natural: argumentos sin autores;
+  ABELIUK solo en la fila del Nº 2) y la postura de VIAL debajo; punto 6
+  con los cinco efectos como enumeración (i) a (v) y cuadro B
+  ("voluntariamente": CLARO SOLAR, BARROS ERRÁZURIZ, ABELIUK frente a
+  una postura sin autores con el art. 2297); **punto 7 nuevo**
+  "¿Puede la obligación natural convertirse en civil?" (Abeliuk).
+- **Las 9 decisiones planteadas** (numeradas como en el informe):
+  1 punto 7 nuevo (recomendado) o dentro del 6; 2 contradicción
+  Boetsch/Vial sobre el pago del menor adulto: (a) armonizar en un No
+  confundir "¿ratificación o pago de obligación natural?" (recomendado:
+  Boetsch adhiere a VIAL en el punto 5) o (b) exponer sin conciliar;
+  3 los dos cuadros; 4 confirmación de que los autores de Ramos Pazos no
+  entran (solo sus argumentos); 5 art. 1688 según Vial (no calza exacto
+  con el texto): atribuirlo a VIAL con el texto del artículo al lado, u
+  omitir; 6 fallo de Santiago de 6-may-1881 (G.T. 1881 Nº 528 p. 333,
+  doctrina del deber moral) en el texto con fecha y Gaceta, o fuera;
+  7 Pregunta clásica "si lo demandan y no hace nada", respondida con
+  los arts. 1683, 1684 y 2493 (Código, no fuente); 8 tres preguntas
+  y tres recuadros por punto en 5 y 6 (si sobra, sacar "pago bien o
+  mal"); 9 material propio.
+- **Ya resuelto en el informe:** art. 2297 con texto vigente; nota de
+  MAZEAUD y art. 2034 italiano omitidos; remisiones internas de Abeliuk
+  fuera; "¿se extingue?" descartada (usada en el 3b); la ruta del art.
+  1575 del archivo de repaso **queda para el tramo 16b** (su respuesta
+  trata como natural una prescrita no declarada).
+- **Ejemplos propuestos:** Sebastián paga a los 18 antes del juicio
+  (ratificación tácita, punto 5); Catalina paga una prescrita declarada
+  creyendo que solo tenía más plazo (cuadro B); fianza del tío de
+  Sebastián vale y no puede oponer la incapacidad (arts. 1472 y 2354);
+  **ojo: no usar un ejemplo de fianza del Nº 4**, porque el fiador
+  puede oponer la cosa juzgada (art. 2354, excepción real); Andrea y
+  Felipe sin compensación legal (punto 6); promesa de Felipe = renuncia
+  a la cosa juzgada y, como variante, promesa de la tía Gloria no
+  obliga, art. 1683 (punto 7).
+- **Conexiones propuestas:** punto 5, AJ IV.B.3.6, IV.B.2.5 y IV.B.4.2;
+  punto 6, AJ II.A.5.2 (error de derecho). Para después: llenar el
+  `[FALTA: sección]` de la Conexión de AJ a las obligaciones naturales.
+
+## Tramo 4a (p. 36-39, II.B.1-2): aprobado y mergeado
+
+- **Respuestas de Laura (2026-11-28):** todo aprobado como se propuso,
+  sin material propio. Preguntó por la decisión 5 (art. 1557): se le
+  explicó que Boetsch dice la misma regla en B.1 y en B.2.4 b), y aceptó
+  desarrollarla en B.1 y dejarla solo como fila del cuadro del punto 4.
+- **Redactado:** B (`cII-B`), B.1 (`cII-B1`), B.2 (`cII-B2`) con puntos
+  1 (1.1 y 1.2), 2, 3 y 4 (`cII-B2-1` a `cII-B2-4`). Recuadros: B.1,
+  Conexión (Contractual C.5 y E.7); 1.1, Pregunta clásica (vendedor y
+  precio); 1.2, fusión No confundir | Pregunta clásica (dar y entregar)
+  y Conexión (Bienes V.4.A.4); 2, Pregunta clásica (promesa); 4, cuadro
+  y Conexión (Bienes II.B.5; Contractual C.5 y C.6). En el cuadro, la
+  fila del procedimiento ejecutivo dice "Libro III del CPC" en el
+  rótulo y solo "Título I/II" en las celdas.
+- **Controles:** cobertura 89% 🟡 por falsos avisos (arts. 1471, 1472,
+  1630, 1656 y 2297, de los efectos de la obligación natural, que son
+  del 3c; contando solo el 4a, 100%); 38/38 unidades; paráfrasis 0/81
+  tras reescribir 6; 0 guiones largos; párrafo máximo 633; sin enlaces
+  rotos. Vista previa actualizada. Para medir la paráfrasis, las marcas
+  de Boetsch tienen que ser frases del cuerpo: los títulos aparecen
+  primero en el temario.
+
+### Informe (2026-11-28)
+
+- **Informe:** `DERECHO LIBRE/Informes/Informe_Obligaciones_tramo4a.html`
+  (2026-11-28). Corte: desde "B. Clasificación... atendiendo a su
+  objeto" (p. 36) hasta antes de B.3 (p. 39). 38 unidades (31 Boetsch,
+  7 Vial). Otros anexos: nada del tema.
+- **Estructura propuesta:** B (`cII-B`, h2.grupo); B.1 (`cII-B1`,
+  h2.inst) en prosa directa con (i) art. 1555 y (ii) art. 1557; B.2
+  (`cII-B2`) con 1 Dar (1.1 Concepto, 1.2 Entregar), 2 Hacer, 3 No hacer,
+  4 Importancia (cuadro de 4 criterios: acción mueble/inmueble, mora,
+  ejecución CPC, imposibilidad que extingue). B.3 y B.4 llegan en 4b, 5a
+  y 5b (todo o nada de la letra).
+- **Las 9 decisiones planteadas:** 1 dar: tradicional (fórmula fija, sin
+  autores) frente a VIAL (hacer la tradición, art. 1815), con BOETSCH
+  adhiriendo; 2 contradicción de Boetsch p. 37 ("transferir la cosa
+  vendida"): escribir "hacer la tradición" sin comentar; 3 ¿entregar es
+  dar o hacer?: mostrar sin conciliar (regla chilena con los 3
+  argumentos de BOETSCH; VIAL: hacer = distinto de la tradición, y su
+  clasificación en cuatro); 4 "abstenerse de dar" fuera; 5 art. 1557
+  desarrollado en B.1, solo fila del cuadro en el 4; 6 cuadro en el 4 y
+  no cuadro dar/entregar (ya está en Bienes V.4.A.4, Conexión); 7 B.1
+  sin puntos; 8 tres Preguntas clásicas (1.1 vendedor y precio; 1.2
+  fusión No confundir dar/entregar; 2 promesa = hacer, art. 1554 inc.
+  final → 1553); 9 material propio.
+- **Verificado:** CC 580, 581, 1438, 1460, 1548 (Boetsch lo corta: se
+  transcribe entero, conservación al 5a), 1553, 1554, 1555, 1557, 1567,
+  1670, 1815, 1924; CPC 464 Nº 15, 534, Libro III títulos I y II; CCom
+  404 Nº 4 ("ramo de industria", no "giro"). **Sin verificar:** historia
+  fidedigna del CPC (atribuida a BOETSCH).
+- **Conexiones propuestas:** B.1, Contractual C.5 y E.7; 1.2, Bienes
+  V.4.A.4; punto 4, Bienes II.B.5 y Contractual C.5 y C.6.
+- **Ejemplos propuestos:** Josefa y el segundo piso (B.1); Rodrigo vende
+  a Javiera la bicicleta del hermano (1.1); Constanza arrienda a Martín
+  (1.2); Ignacia, la ilustradora y el maestro de la reja (2); Marcela y
+  la cafetería de Ñuñoa (3); acción del comprador del departamento frente
+  a la de la remodelación (4).
+- **Para el 10a:** el párrafo de Vial sobre puras y simples y sujetas a
+  modalidad (ejemplo de la compraventa).
+
+## Tramo 4b (p. 39-43, II.B.3): informe, esperando decisiones de Laura
+
+- **Informe:** `DERECHO LIBRE/Informes/Informe_Obligaciones_tramo4b.html`
+  (2026-11-28). Manual sin tocar. Corte: desde "B.3. Obligaciones de
+  objeto singular..." (p. 39) hasta antes de B.4 (p. 43), límite de
+  título. 45 filas, **43 unidades netas** de Boetsch (la 23 repite la
+  19, art. 1501; la 45, diferencia d), junta la 29 y la 38). Ningún
+  anexo aporta: el paralelo dación en pago / facultativa / novación de
+  Boetsch IV.C.8 (p. 190) y Orrego IV.4 es del **21b**; el art. 1526
+  Nº 6 del apunte de sujetos, del 9. Pregunta 94 del cuestionario de
+  Orrego: no se usa (decisión 4 de la organización).
+- **Las 9 decisiones planteadas:** 1 numeración: A (orden de Boetsch,
+  2.1 a 2.4 con elección y pérdida como (ii) y (iii)) o **B
+  recomendada** (puntos 1 a 6: singular; plural; simple objeto múltiple;
+  alternativas 4.1 concepto y características, 4.2 elección, 4.3
+  pérdida; facultativas 5.1 concepto y características, 5.2 pérdida;
+  6 diferencias); 2 dos cuadros (pérdida en la alternativa 2x2;
+  alternativa frente a facultativa, con filas extra mueble/inmueble y
+  art. 1507; la d) de Boetsch como fila con remisión); 3 art. 1507 al
+  punto 6; 4 frase "en la facultativa se debe una sola cosa" con
+  palabras de Boetsch; 5 **facultad pactada después del contrato =
+  novación (Boetsch p. 43)**, pero sus ejemplos de p. 190 y Orrego son
+  cambio de la cosa, y el art. 1634 exige intención de novar:
+  recomendado (a) atribuirlo a BOETSCH sin comentar y dejar el 1634 para
+  el 22a, o (b) una línea con el 1634; 6 fusión No confundir | Pregunta
+  clásica en 5.1 (Grado ACA: "¿diferencia entre obligación facultativa
+  y dación en pago?"), paralelo completo en 21b; 7 tres precisiones del
+  Código: art. 1503 "no podía ser objeto", mora en la facultativa (arts.
+  1506 y 1672), art. 1672 en la conjuntiva culpable; 8 Conexiones AJ VI
+  (punto 2), Bienes V.3.5.3 (4.2, art. 668), Contractual C.3 (4.3, art.
+  1672); 9 material propio.
+- **Respuestas de Laura (2026-11-28):** decisión 1, **opción B**
+  ("voy a tomar tu recomendación... tengo que verlo para poder
+  decidir"): se redacta con B y la confirma al verla en la vista previa.
+  Decisiones 2 a 9: sin respuesta todavía.
+- **Verificado:** arts. 1499 a 1507 (1500, 1502 y 1504 con dos
+  incisos), 1526 Nº 6 ("todos de consuno"), 1548, 1569, 1590, 1591,
+  1628, 1634, 1672. Errata *in obligationen / in solutionen* (es
+  *obligatione / solutione*).
+- **Ejemplos propuestos:** Tomás y la guitarra de Florencia (1);
+  Vicente, escritorio y silla para Antonia (3); Benjamín, moto o auto
+  para Fernanda (4); Matías, óleo con facultad de pagar con escultura a
+  Daniela (5 y recuadro). Se cambia el ejemplo de Boetsch (saldo en
+  dinero) porque el dinero no perece.
+- **Pendiente para Bienes (otra rama):** llenar el `[FALTA: sección]` de
+  la Conexión de V.3.5.3 con "Obligaciones, II.B.3.4.2" (o el número
+  que resulte de la decisión 1) cuando el 4b esté en `main`.
+
+## Siguiente paso exacto (2026-11-28, vigente)
+
+1. Laura: push de `main` (tiene el merge del 4a, `6f85142`) y borrar
+   `obligaciones-tramo4a` y `obligaciones-tramo3c`.
+2. Tramo **4b**: esperar las 9 decisiones del informe; luego redactar
+   B.3 en la rama `obligaciones-tramo4b`, controles, vista previa. No
+   redactar antes del visto bueno (memoria `informe-antes-de-redactar`).
+   Después viene el **5a** (p. 44-48, especie o cuerpo cierto y género).
+   Pendiente menor: llenar el `[FALTA: sección]` de la Conexión de AJ a
+   las obligaciones naturales (ahora es Obligaciones II.A.1 a II.A.7).
+3. Al aprobar Laura cada tramo: merge, borrar la rama, marcar Hecho en
    Airtable (lo hace Claude; Laura no tiene que tocarlo).
-5. `scripts/cobertura_tramo.py` sigue solo en la rama
+4. `scripts/cobertura_tramo.py` sigue solo en la rama
    `worktree-plan-lanzamiento` (commit `314038f`); se usa una copia con
    `git show 314038f:scripts/cobertura_tramo.py`.

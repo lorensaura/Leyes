@@ -28,7 +28,35 @@ se inventa fuera de ella.
 | 6a | `(i)`, `(ii)` | Elemento que abre una **clasificación nueva** | `.enum-i` | **Negrita**, sin subrayado, mayúscula solo en la inicial |
 | 6b | `(i)`, `(ii)` | Elemento de una **lista de requisitos o circunstancias** | `.enum-i` + clase `lista` | Título **subrayado**, sin negrita, mayúscula solo en la inicial |
 | 7 | `a)`, `b)` | Subelemento | `.enum-a` | Título subrayado, sin negrita, mayúscula solo en la inicial |
-| 8 | `a.1)`, `a.2)` | Último nivel | `.enum-c` | *Cursiva* |
+| 8 | `a.1)`, `a.2)` | Cursiva | `.enum-c` (o `.enum-c-run`) + `sang1` | *Cursiva*, **sin subrayado**, corrida a la derecha (`sang1`, 1.6rem) junto con sus párrafos |
+| 9 | lo que cuelgue de un `a.1)` | Cursiva más adentro | `.enum-c-run` + `sang2` (y `sang3` si hay otro nivel) | *Cursiva*, más a la derecha |
+
+**Regla por profundidad (Laura, 2026-11-29, en Bienes V.5.B).** El
+aspecto lo da la **profundidad real** bajo el último título en
+mayúscula y negrita, no la letra del marcador: mayúscula y negrita
+(punto) → minúscula, negrita y subrayado (subpunto `h3`) → negrita →
+subrayado → cursiva corrida a la derecha → cursiva más a la derecha.
+Si la escalera se usa completa (`1.` → `1.1.` → `(i)` → `a)` → `a.1)`)
+coincide con la tabla. Si se salta un nivel, los de abajo suben de
+aspecto: en Bienes 5.3, `(i)` es `h3`, entonces `a)` va en negrita
+(clase `enum-i`, conservando la letra) y `c.1)` subrayado (`enum-a-run`);
+bajo un punto `h2` sin subpunto, `a)` va en negrita y subrayado
+(`enum-i subr`). Cuando una numeración nueva empieza dentro de un
+`a.1)` (por ejemplo `(i)` a `(iii)` y luego `a)` dentro de Bienes 4.3
+(ii) b.3), se marca como cursiva con `sang2`/`sang3`. Además, Laura
+pidió correr a la derecha las doctrinas de Bienes V.5.A.5.4.1 (iv)
+(`a)` a `d)` con `sang1`, sus `a.1)` con `sang2`) para darles peso
+visual. Las clases `sang1`-`sang3` existen también en
+`app/manuales.html`. `div.h7` ya no se usa: el `(i)` va en `.enum-i`.
+
+**Un listado que cuelga directo de un título va con `(i)`, no con `a)`**
+(Laura, 2026-11-29, al ver "se apoyan en cuatro razones" y "dos
+frentes" en Bienes). Bajo un subpunto `h3` va en `.enum-i` (negrita);
+bajo un punto `h2` sin subpunto, en `.enum-i subr` (negrita y
+subrayado). Se cambió así en 34 listados de Bienes, 6 de AJ y 3 de
+Obligaciones. La excepción son los subpuntos que ya se numeran con
+`(i)` (Bienes V.5.B): ahí el listado de abajo sí va con `a)`, en
+negrita.
 
 **Por qué estas etiquetas:** son las que ya usa Acto Jurídico. Además, el
 punto `1.` queda en `h2`, igual que en los manuales de Responsabilidad, y
@@ -415,6 +443,16 @@ corrección** (comparar contra la base de esta sección) y aplicarla si
 no la tiene, igual que con cualquier otro ajuste de la hoja de estilos
 (decisión 2026-10-05, ver `decisiones.md`).
 
+**Tampoco se cortan con guion los títulos, subtítulos ni rótulos**
+(Laura, 2026-11-28, al ver "atendiendo a su ob-jeto" en el título de
+II.B de Obligaciones): si una palabra no cabe, pasa entera a la línea
+siguiente. Vale para `h1` a `h4`, los títulos de las enumeraciones
+(`(i)`, `a)`), los rótulos de los recuadros (`.caja-tipo`,
+`.caja-titulo`) y el índice. Dentro del texto explicativo, el corte con
+guion sí se mantiene (`hyphens:auto` del `body`). Ya está en la hoja
+base (sección 8). Aplicado en Obligaciones; **pendiente** en Acto
+Jurídico, Bienes y Responsabilidad, que se aplica al revisar cada uno.
+
 ```html
 <p>Paralelo entre nulidad absoluta y relativa:</p>
 <table>
@@ -617,6 +655,8 @@ La fuente de la portada (`Bebas Neue`/`Inter`) se carga con el mismo
     hyphens:none;-webkit-hyphens:none;}
   tr:nth-child(even) td{background:var(--soft);}
   th:first-child,td:first-child{width:20%;text-align:left;}
+  /* Títulos, subtítulos y rótulos nunca se cortan con guion (2026-11-28) */
+  h1,h2,h3,h4,.enum-i .tit,.enum-i-run .tit,.enum-a .tit,.enum-a-run .tit,.caja-tipo,.caja-titulo,.toc{hyphens:none;-webkit-hyphens:none;}
   /* Rótulo de fila (2026-11-27): etiqueta, no información */
   table tr td:first-child{font-family:-apple-system,"Segoe UI",Arial,sans-serif;font-size:9pt;
     font-weight:700;text-transform:uppercase;color:var(--accent2);
