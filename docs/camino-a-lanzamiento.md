@@ -150,10 +150,12 @@ Laura); **D** = decisión.
   manual pagado = riesgo de reputación.
 - [ ] C: enlazar el manual de Acto Jurídico en `app/manuales.html` y
   habilitarlo en la app.
-- [ ] C: fusionar `worktree-aj-ejemplos-error` y publicar la corrección
-  flexible (Laura corre el SQL en Supabase).
-- [ ] L: revisar las preguntas de AJ pendientes (Nulidad: Detección de
-  error y Justificación) para publicarlas.
+- [x] C: fusionar `worktree-aj-ejemplos-error` y publicar la corrección
+  flexible (Laura corre el SQL en Supabase). Comprobado el 2026-12-02: la
+  rama está al día con `main` y la tabla `evaluacion_correcciones` existe.
+- [x] L: revisar las preguntas de AJ pendientes (Nulidad: Detección de
+  error y Justificación) para publicarlas. Las 118 de Nulidad están
+  publicadas (2026-11-28).
 
 ### Semana 5 (28 dic a 3 ene, Año Nuevo): vitrina
 - [ ] C: landing: precios reales, precio fundadora, botón "Comprar",

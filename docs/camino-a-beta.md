@@ -54,8 +54,8 @@ tablas de uso (`memorice_intentos`, `flashcard_progreso`,
 
 ## Pendiente
 
-**Corrección flexible de Evaluación (hecha el 2026-10-09, falta
-publicarla):** corrección por palabras cercanas en vez de frase exacta,
+**Corrección flexible de Evaluación (hecha el 2026-10-09, publicada:
+la tabla y el código están en producción, comprobado el 2026-12-02):** corrección por palabras cercanas en vez de frase exacta,
 botón "Lo dije con otras palabras" y registro para revisión por IA (ver
 `docs/prompts-practica/elementos-clave.md`). Verificado en Chrome
 headless con Supabase simulado. Para publicarlo, en este orden: (1) Laura
