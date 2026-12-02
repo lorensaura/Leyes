@@ -10,9 +10,9 @@
 
 ## Estado por capítulo
 
-**Dónde quedó (al 2026-12-01). Publicadas Nulidad, Error, la tanda 4
+**Dónde quedó (al 2026-12-02). Publicadas Nulidad, Error, la tanda 4
 y la tanda 5 (472 preguntas de Evaluación de AJ en la app, 2026-12-01).
-Las tandas 6, 7 y 8 esperan la revisión de Laura,
+La tanda 6 está revisada y corregida (falta publicarla); las tandas 7 y 8 esperan la revisión de Laura,
 pero ya llevan aplicados los criterios de su revisión de la tanda 4.
 Lo último está commiteado en la rama `worktree-aj-ejemplos-error`, por
 fusionar a `main` con GitHub Desktop. Sigue la tanda 9 (voluntad,
@@ -46,8 +46,9 @@ así que no depende del repo:**
   y objeto ilícito (127, tras eliminar `aj-det-123`)**: los cuatro tipos
   revisados por Laura, corregidos y **publicados el 2026-12-01** (detalle en
   "Siguiente paso exacto").
-  **Tanda 6, Dolo, fuerza y lesión (123, tras eliminar `aj-det-148`)**: cargada el 2026-11-29, sin
-  publicar, esperando la revisión de Laura.
+  **Tanda 6, Dolo, fuerza y lesión (123, tras eliminar `aj-det-148`)**: revisada por Laura y
+  corregida el 2026-12-02 (18 cambios, cargados en Airtable sin publicar). Falta que Laura vea el
+  informe de cambios, aclare `aj-aplic-145` (su comentario quedó cortado) y se publique.
   **Tanda 7, Cap. I sin clasificaciones y modalidades (114 nuevas + 6 del
   borrador reescritas)**: cargada el 2026-11-29, sin publicar, esperando la
   revisión de Laura.
@@ -760,7 +761,7 @@ amigo que opinaba (`aj-aplic-148` y `172`, ahora lo sostiene una parte) y
 Quedaron igual, a propósito: autores chilenos como palabra clave
 alternativa, artículos centrales del tema, Aplicación donde afirma una
 parte o su abogado, y la historia de la lesión (tradición del Código).
-**Pendiente de Laura:** revisar las tandas 6, 7 y 8. **Ojo técnico:** `subir_eval.py` a veces se
+**Pendiente de Laura:** revisar las tandas 7 y 8 (la 6 ya la revisó, ver abajo). **Ojo técnico:** `subir_eval.py` a veces se
 cuelga esperando a Airtable (sin tiempo límite); si pasa, correrlo con
 `socket.setdefaulttimeout(60)` y reintentar.
 Si se corrige el caso o el enunciado de un ítem ya cargado, primero se
@@ -817,7 +818,32 @@ de un ítem ya cargado, primero se parcha ese texto en Airtable por su id
 y luego se corre `--actualizar` (así se hizo con `aj-aplic-105`).
 
 **Tanda 6, Dolo (tema 10), Fuerza (tema 11) y Lesión (tema 23): hecha el
-2026-11-29, esperando la revisión de Laura.** 124 preguntas, sin publicar
+2026-11-29; revisada por Laura y corregida el 2026-12-02, sin publicar.**
+Cambios de su revisión (18, cargados con `--actualizar`; los casos que
+cambiaron se parcharon antes por id; informe
+`DERECHO LIBRE/Informes/Informe_AJ_tanda6_cambios_revision.html`):
+casos más claros en `aj-aplic-134` (Sebastián quería vivir del arriendo) y
+`139` (la amenaza sobre Rosa va dirigida a doña Inés); `aj-det-133`, `136`
+y `146` con el caso recortado; `aj-det-136` sin la renuncia a los
+gananciales; `aj-det-142` con "circunstancia externa" como palabra clave
+(el caso ya no la dice) y sin "19.947"; **`aj-det-144` reescrita** (era
+demasiado obvia: ahora la fuerza moral "da nulidad absoluta" y "todos
+coinciden" en la inexistencia de la física); `aj-just-130` con los cinco
+casos de presunción repartidos en tres elementos (cualquier trío aprueba);
+palabras clave en `aj-aplic-132`, `aj-just-123`, `133`, `136`, `147`, `149`
+(además "reducir la hipoteca" pasó a "reducirse al duplo": aprobaba una
+respuesta equivocada) y `151`; opciones en `aj-mc-151` (D: error
+esencial), `153` y `154` (B de Laura; la A cambió para no repetirla).
+`aj-det-148` ya estaba eliminada. `aj-det-152`: "taxativ" a propósito.
+Criterios nuevos en `docs/prompts-practica/nucleo.md`. **Pendiente:**
+`aj-aplic-145` (el comentario de Laura quedó cortado en "Está bien, pero")
+y publicar la tanda (`publicado` y `Verificado`, y sync).
+**Para las preguntas de Familia y las transversales (Laura, 2026-12-02):**
+el plazo de la rescisión de la renuncia a los gananciales (cuatro años
+desde la disolución, art. 1782 inc. 3°, que antes estaba en `aj-det-136`)
+y la fuerza en el matrimonio por una circunstancia externa (Ley de
+Matrimonio Civil, art. 8 Nº 3; `aj-det-142` queda también en AJ).
+Lo que sigue es la descripción original de la tanda. 124 preguntas, sin publicar
 y en Revisar (dolo y fuerza en la base I-III; lesión en la IV-VI):
 `aj-aplic-123` a `153` (`lote_aplic6.py`), `aj-det-124` a `154`
 (`lote_det6.py`), `aj-just-121` a `151` (`lote_just6.py`) y `aj-mc-125` a

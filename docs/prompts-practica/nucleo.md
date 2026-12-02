@@ -199,6 +199,25 @@ sin tema propio o repitiendo otra del mismo tipo, se propone eliminarla.
   anota en Airtable, base "Digesto · Jurisprudencia por revisar"
   (`appzL19W59YR161Ps`, tabla Fallos), para revisar si hay uno más reciente.
 
+**Criterios de la revisión de la tanda 6 de Acto Jurídico (Laura, 2026-12-02):**
+- **El caso se entiende a la primera:** quién amenaza a quién y sobre qué
+  persona recae el mal; para qué quería la cosa la víctima y qué le hizo
+  creer el engaño. Si hay que leer la respuesta para entender el caso, se
+  reescribe.
+- **Detección de error no es una inversión evidente:** un error que
+  cualquiera descarta al leerlo ("sujetarle la mano da nulidad relativa")
+  no sirve; el error debe ser uno que un alumno de verdad cometería.
+  Tampoco agregar al caso una frase que ya delata la corrección.
+- **Pedir N ejemplos de una lista más larga:** los casos posibles se
+  reparten en N elementos sin repetirse (cada uno con varios casos como
+  palabras clave), para que cualquier trío correcto apruebe.
+- **Lo que es de otra materia** (el plazo especial de la renuncia a los
+  gananciales) no se exige en la pregunta de AJ: queda para las preguntas
+  transversales o para las de esa materia. Si la regla especial está en
+  el manual de AJ como parte del tema (la fuerza en el matrimonio, art. 8
+  de la Ley de Matrimonio Civil), se pregunta en AJ y se repite en la
+  materia propia. Sin el número de la ley especial como palabra clave.
+
 ## 0. Regla de oro: prohibido alucinar, y cómo se aplica en la práctica
 
 No trabajas de memoria. Trabajas **solo** con el texto del manual de

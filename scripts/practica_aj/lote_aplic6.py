@@ -205,7 +205,7 @@ ITEMS = [
     ['968', 'mero hecho', 'basta la ocultacion', 'por el solo hecho', 'detencion u ocultacion'],
     '¿Qué basta acreditar para que Bastián sea indigno?'),
    ('(2) Quien adquiere un bien familiar sin la voluntad del otro cónyuge está de mala fe para las restituciones (art. 143)',
-    ['143', 'estan de mala fe', 'se le considera de mala fe', 'para las restituciones', 'mala fe sin prueba'],
+    ['143', 'estan de mala fe', 'se le considera de mala fe', 'para las restituciones', 'mala fe sin prueba', 'presume la mala fe'],
     '¿Qué dice la ley de quien compra un bien familiar sin la firma del otro cónyuge?')],
   articulos='143, 968, 1459',
   objetivo='Evaluar si el alumno reconoce dos casos en que la ley presume el dolo o la mala fe (arts. 968 Nº 5 y 143 inc. 2°).',
@@ -232,7 +232,7 @@ ITEMS = [
 
  # T10.6 Sanción del dolo y acción de dolo (3 exámenes: 2)
  dict(sub='T10.6',
-  caso='Sebastián le compra a Antonia una casa en Quilpué. Antonia había encargado la venta a dos corredores, Hugo y Elena, que por su cuenta, sin que ella lo supiera, le mostraron a Sebastián un contrato de arriendo inventado para hacerle creer que la casa ya tenía arrendatario. Sin eso Sebastián no habría comprado. Gracias al engaño, Antonia recibió $20.000.000 más de lo que la casa vale. Sebastián sufrió perjuicios por $35.000.000.',
+  caso='Sebastián buscaba una casa para comprarla y vivir de su arriendo. Antonia había encargado la venta de su casa en Quilpué a dos corredores, Hugo y Elena. Por su cuenta, sin que Antonia lo supiera, le mostraron a Sebastián un contrato de arriendo inventado, para hacerle creer que la casa ya tenía un arrendatario que pagaba una renta alta y que él la recibiría desde el primer mes. Convencido de eso, Sebastián compró la casa; sin ese contrato no la habría comprado. Gracias al engaño, Antonia recibió $20.000.000 más de lo que la casa vale. Sebastián sufrió perjuicios por $35.000.000.',
   enunciado='¿Puede Sebastián anular la compraventa? ¿A quién puede demandar y por cuánto?',
   respuesta='No puede anularla. En un contrato bilateral el dolo vicia el consentimiento solo si es principal y obra de una de las partes (art. 1458). Aquí fue determinante, pero lo cometieron Hugo y Elena, que no son parte: la compraventa es válida.\n\nSebastián tiene la acción de perjuicios del art. 1458 inc. 2°, que distingue. Contra quienes fraguaron el dolo, Hugo y Elena, por el total de los perjuicios ($35.000.000). Como fueron dos, responden solidariamente: todo fraude o dolo cometido por dos o más personas produce acción solidaria (art. 2317 inc. 2°), y Sebastián puede cobrarle el total a cualquiera de ellos. Contra quien solo se aprovechó del dolo, Antonia, hasta el monto del provecho que obtuvo ($20.000.000).',
   elementos=[
@@ -330,7 +330,7 @@ ITEMS = [
   respaldo=['II.A.7.3']),
 
  dict(sub='T11.2',
-  caso='Doña Inés tiene 81 años y vive sola en un campo cerca de Lonquimay. Un vecino con quien tiene un litigio la visita y le dice: "Si no me vende el potrero del río, voy a hacer que su nieto Felipe tenga un accidente cuando venga en la camioneta". A la semana le dice lo mismo de su vecina y amiga de cuarenta años, Rosa. Doña Inés firma la venta: no lo habría hecho sin esas amenazas. El comprador alega que "cualquier persona normal se habría reído de algo así".',
+  caso='Doña Inés tiene 81 años y vive sola en un campo cerca de Lonquimay. Un vecino con quien tiene un litigio la visita y le dice: "Si no me vende el potrero del río, voy a hacer que su nieto Felipe tenga un accidente cuando venga en la camioneta". A la semana vuelve con otra amenaza: si no le vende, le va a quemar la casa a Rosa, la vecina y amiga de cuarenta años de doña Inés. Doña Inés firma la venta: no lo habría hecho sin esas amenazas. El comprador alega que "cualquier persona normal se habría reído de algo así".',
   enunciado='¿Puede doña Inés alegar que la presión fue suficiente para viciar su consentimiento? Analice qué debe probar respecto de cada amenaza.',
   respuesta='La fuerza vicia el consentimiento cuando es capaz de producir una impresión fuerte en una persona de sano juicio, tomando en cuenta su edad, sexo y condición (art. 1456). Es un concepto relativo: lo que se mide es el temor que la amenaza produce en la víctima concreta, y el juez tiene que ponerse en su lugar. No importa cómo reaccionaría otra persona, sino cómo pudo afectar a una mujer de 81 años que vive sola en el campo. La amenaza, además, debe ser verosímil.\n\nNo es necesario que el mal recaiga sobre la propia víctima. Respecto de su consorte, ascendientes y descendientes, se presume que la amenaza infundió un justo temor: Felipe es su nieto, un descendiente. Respecto de Rosa, que el artículo no nombra, la doctrina admite que también puede haber fuerza, pero sin presunción: doña Inés tendrá que probar que esa amenaza le produjo un justo temor. Como sin las amenazas no habría vendido, la fuerza también fue determinante.',
   elementos=[
