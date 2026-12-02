@@ -148,8 +148,9 @@ Laura); **D** = decisión.
 - [ ] C+L: corregir la inversión Claro Solar / Abeliuk en Contractual
   (E.4.3 vs F.2, ver `docs/camino-a-beta.md`). Error doctrinal en un
   manual pagado = riesgo de reputación.
-- [ ] C: enlazar el manual de Acto Jurídico en `app/manuales.html` y
-  habilitarlo en la app.
+- [x] C: enlazar el manual de Acto Jurídico en `app/manuales.html` y
+  habilitarlo en la app. Hecho el 2026-12-02: se lee en la app y descarga
+  su PDF (regenerado ese día); sin controles de comprensión por ahora.
 - [x] C: fusionar `worktree-aj-ejemplos-error` y publicar la corrección
   flexible (Laura corre el SQL en Supabase). Comprobado el 2026-12-02: la
   rama está al día con `main` y la tabla `evaluacion_correcciones` existe.

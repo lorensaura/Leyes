@@ -796,6 +796,7 @@
     .manual-body .enum-i.lista, .manual-body .enum-i-run.lista { font-weight: 400; }
     .manual-body .enum-i.lista .tit, .manual-body .enum-i-run.lista .tit { text-decoration: underline; }
     .manual-body .enum-a { text-decoration: underline; }
+    .manual-body .enum-a-cursiva { display: block; font-style: italic; margin: 0.7rem 0 0.15rem; }
     .manual-body .enum-a:has(.tit) { text-decoration: none; }
     .manual-body .enum-a .tit, .manual-body .enum-a-run .tit { text-decoration: underline; }
     .manual-body .enum-c, .manual-body .enum-c-run { font-style: italic; }
@@ -1030,6 +1031,19 @@
 
     // ── Contenidos de manuales ──────────────────────────────────────
     const contenidos = {
+      'civil_2': {
+        titulo: 'Acto Jurídico',
+        minutos: 150,
+        sourceFile: '../04_Acto_Juridico_Manual.html',
+        pdfFile: 'pdf/Acto_Juridico.pdf', // PDF pre-generado (portada + fuentes + cuadros con color)
+        extractFrom: null,   // Cargar el archivo completo
+        extractUntil: null,
+        cpInsertBefore: [],  // Sin controles de comprensión por ahora: se lee el manual y se descarga el PDF
+        _loaded: false,
+        html: null,
+        checkpoints: []
+      },
+
       'civil_7': {
         titulo: 'Responsabilidad Extracontractual',
         minutos: 180,
