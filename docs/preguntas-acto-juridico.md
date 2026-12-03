@@ -10,13 +10,13 @@
 
 ## Estado por capítulo
 
-**Dónde quedó (al 2026-12-02). Publicadas Nulidad, Error y las tandas 4,
+**Dónde quedó (al 2026-12-03). Publicadas Nulidad, Error y las tandas 4,
 5 y 6 (595 preguntas de Evaluación de AJ en la app, 2026-12-02).
-Las tandas 7 y 8 esperan la revisión de Laura,
-pero ya llevan aplicados los criterios de su revisión de la tanda 4.
+Las tandas 7, 8 y 9 esperan la revisión de Laura (la 9, cargada el
+2026-12-03), con los criterios de sus revisiones ya aplicados.
 Lo último está commiteado en la rama `worktree-aj-ejemplos-error`, por
-fusionar a `main` con GitHub Desktop. Sigue la tanda 9 (voluntad,
-formación del consentimiento, capacidad y formalidades).
+fusionar a `main` con GitHub Desktop. Sigue la tanda 10 (efectos del
+acto, inexistencia, efectos de la nulidad y simulación).
 **Cómo manda Laura sus revisiones:** pegadas en el chat, una línea por id
 con su comentario (lo que menos tokens gasta; Airtable es lo más caro).
 Si es muy larga, un archivo en `DERECHO LIBRE/Documentos de trabajo/`. El contenido vive en Airtable,
@@ -54,6 +54,9 @@ así que no depende del repo:**
   **Tanda 8, Clasificaciones y fraude a la ley (82 nuevas + 6 del borrador
   reescritas)**: cargada el 2026-11-29, sin publicar, esperando la revisión
   de Laura.
+  **Tanda 9, Voluntad, formación del consentimiento, capacidad y
+  formalidades (124)**: cargada el 2026-12-03, sin publicar, esperando la
+  revisión de Laura.
 - **Conexiones con otras materias:** 61, en Airtable (tabla Conexiones).
 - **Alternativas y Memorice de definiciones:** pendientes (ver "Por acordar").
 - **Infraestructura nueva (2026-10-09 y 10):** corrección flexible en la
@@ -191,24 +194,24 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Constitutivos, declarativos y traslaticios | I.8.11 | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Instantáneos, de ejecución diferida y de tracto sucesivo | I.8.12 | | · | 1 | 1 | 1 | 1 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Típicos y atípicos | I.8.13 | | 3 | 2 | 2 | 2 | 2 | 1 | 1 | · | · |
-| **6. Voluntad: requisitos, manifestación y silencio** | II.A.1-2 | **Baja** | **4 (5%)** | **·** | **·** | **·** | **·** | **·** | **5** | **1** | **·** |
-| &nbsp;&nbsp;&nbsp;Conceptos generales y seriedad de la voluntad | II.A.1-2.1 | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Manifestación expresa y tácita | II.A.2.2 (i)-(ii) | | 1 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;El silencio como manifestación de voluntad | II.A.2.2 (iii) | | 1 | · | · | · | · | · | 2 | 1 | · |
-| **7. Formación del consentimiento (oferta, aceptación, casos especiales)** | II.A.3 | **Baja** | **6 (7%)** | **·** | **·** | **·** | **·** | **·** | **13** | **4** | **1** |
-| &nbsp;&nbsp;&nbsp;Voluntad en los actos unilaterales y concepto de consentimiento | II.A.3.1-3.2 | | 1 | · | · | · | · | · | 1 | · | 1 |
-| &nbsp;&nbsp;&nbsp;La oferta (requisitos, retractación, caducidad) | II.A.3.2 (i) | | 1 | · | · | · | · | · | 4 | 2 | · |
-| &nbsp;&nbsp;&nbsp;La aceptación (requisitos, plazo) | II.A.3.2 (ii) | | 2 | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Momento y lugar en que se forma el consentimiento | II.A.3.2 (iii)-(iv) | | 2 | · | · | · | · | · | 2 | 1 | · |
-| &nbsp;&nbsp;&nbsp;Negociaciones preliminares | II.A.3.2 (v) | | · | · | · | · | · | · | 1 | · | · |
-| &nbsp;&nbsp;&nbsp;Casos especiales: licitación, adhesión, autocontrato y electrónicos | II.A.3.3 | | · | · | · | · | · | · | 3 | 1 | · |
+| **6. Voluntad: requisitos, manifestación y silencio** | II.A.1-2 | **Baja** | **4 (5%)** | **5** | **5** | **5** | **5** | **·** | **5** | **1** | **·** |
+| &nbsp;&nbsp;&nbsp;Conceptos generales y seriedad de la voluntad | II.A.1-2.1 | | · | 1 | 1 | 1 | 1 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Manifestación expresa y tácita | II.A.2.2 (i)-(ii) | | 1 | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;El silencio como manifestación de voluntad | II.A.2.2 (iii) | | 1 | 2 | 2 | 2 | 2 | · | 2 | 1 | · |
+| **7. Formación del consentimiento (oferta, aceptación, casos especiales)** | II.A.3 | **Baja** | **6 (7%)** | **11** | **11** | **11** | **11** | **·** | **13** | **4** | **1** |
+| &nbsp;&nbsp;&nbsp;Voluntad en los actos unilaterales y concepto de consentimiento | II.A.3.1-3.2 | | 1 | 1 | 1 | 1 | 1 | · | 1 | · | 1 |
+| &nbsp;&nbsp;&nbsp;La oferta (requisitos, retractación, caducidad) | II.A.3.2 (i) | | 1 | 2 | 2 | 2 | 2 | · | 4 | 2 | · |
+| &nbsp;&nbsp;&nbsp;La aceptación (requisitos, plazo) | II.A.3.2 (ii) | | 2 | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Momento y lugar en que se forma el consentimiento | II.A.3.2 (iii)-(iv) | | 2 | 2 | 2 | 2 | 2 | · | 2 | 1 | · |
+| &nbsp;&nbsp;&nbsp;Negociaciones preliminares | II.A.3.2 (v) | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| &nbsp;&nbsp;&nbsp;Casos especiales: licitación, adhesión, autocontrato y electrónicos | II.A.3.3 | | · | 2 | 2 | 2 | 2 | · | 3 | 1 | · |
 | **8. Vicios del consentimiento en general** | II.A.4 | **Alta** | **20 (25%)** | **3** | **4** | **4** | **4** | **·** | **2** | **·** | **1** |
 | &nbsp;&nbsp;&nbsp;Vicios del consentimiento: enumeración y concepto | II.A.4 | | 20 | 3 | 4 | 4 | 4 | · | 2 | · | 1 |
-| **9. Error** | II.A.5 | **Alta** | **36 (44%)** | **30** | **30** | **30** | **30** | **·** | **19** | **3** | **4** |
+| **9. Error** | II.A.5 | **Alta** | **36 (44%)** | **30** | **30** | **29** | **30** | **·** | **19** | **3** | **4** |
 | &nbsp;&nbsp;&nbsp;Concepto de error (ignorancia, duda, previsión) | II.A.5.1 | | 19 | 4 | 4 | 4 | 4 | · | 2 | 1 | · |
 | &nbsp;&nbsp;&nbsp;Error de derecho | II.A.5.2 (i) | | 7 | 2 | 2 | 2 | 2 | · | 3 | 1 | 1 |
 | &nbsp;&nbsp;&nbsp;Error de hecho y sus clases | II.A.5.2 (ii) | | 14 | 4 | 4 | 4 | 4 | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Error esencial u obstáculo | II.A.5.3 (i) | | 21 | 4 | 4 | 4 | 4 | · | 2 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Error esencial u obstáculo | II.A.5.3 (i) | | 21 | 4 | 4 | 3 | 4 | · | 2 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Error sustancial | II.A.5.3 (ii) | | 20 | 4 | 4 | 4 | 4 | · | 2 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Error sobre calidades accidentales | II.A.5.3 (iii) | | 18 | 4 | 4 | 4 | 4 | · | 2 | 1 | · |
 | &nbsp;&nbsp;&nbsp;Error en la persona | II.A.5.3 (iv) | | 12 | 4 | 4 | 4 | 4 | · | 3 | · | 1 |
@@ -227,37 +230,37 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Persona que ejerce la fuerza | II.A.7.4 | | 2 | 2 | 2 | 2 | 2 | · | 2 | 1 | 1 |
 | &nbsp;&nbsp;&nbsp;Prueba, efectos y prescripción de la acción | II.A.7.5-7.7 | | 1 | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Temor reverencial | II.A.7.8 | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
-| **12. Capacidad e incapacidades** | II.B | **Media** | **9 (11%)** | **·** | **·** | **·** | **·** | **·** | **13** | **1** | **3** |
-| &nbsp;&nbsp;&nbsp;Concepto y clases de capacidad (goce y ejercicio) | II.B.1-2 | | · | · | · | · | · | · | 3 | · | 2 |
-| &nbsp;&nbsp;&nbsp;Incapacidad absoluta | II.B.3.1 | | 3 | · | · | · | · | · | 4 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Incapacidad relativa | II.B.3.2 | | 2 | · | · | · | · | · | 4 | 1 | · |
-| &nbsp;&nbsp;&nbsp;Incapacidades particulares o especiales | II.B.3.3 | | 1 | · | · | · | · | · | 2 | · | · |
+| **12. Capacidad e incapacidades** | II.B | **Media** | **9 (11%)** | **8** | **8** | **8** | **8** | **·** | **13** | **1** | **3** |
+| &nbsp;&nbsp;&nbsp;Concepto y clases de capacidad (goce y ejercicio) | II.B.1-2 | | · | 2 | 2 | 2 | 2 | · | 3 | · | 2 |
+| &nbsp;&nbsp;&nbsp;Incapacidad absoluta | II.B.3.1 | | 3 | 2 | 2 | 2 | 2 | · | 4 | · | 1 |
+| &nbsp;&nbsp;&nbsp;Incapacidad relativa | II.B.3.2 | | 2 | 2 | 2 | 2 | 2 | · | 4 | 1 | · |
+| &nbsp;&nbsp;&nbsp;Incapacidades particulares o especiales | II.B.3.3 | | 1 | 2 | 2 | 2 | 2 | · | 2 | · | · |
 | **13. Objeto: concepto y requisitos** | II.C.1-3 | **Alta** | **28 (35%)** | **14** | **14** | **14** | **14** | **·** | **12** | **·** | **2** |
 | &nbsp;&nbsp;&nbsp;Concepto de objeto | II.C.1 | | 15 | 4 | 4 | 4 | 4 | · | 3 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Objeto que recae sobre una cosa: real (existente o futura) | II.C.2.1 | | 5 | 2 | 2 | 2 | 2 | · | 3 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Cosa comerciable | II.C.2.2 | | 6 | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Cosa determinada o determinable | II.C.2.3 | | 3 | 2 | 2 | 2 | 2 | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Objeto que recae sobre un hecho: determinado, física y moralmente posible | II.C.3 | | 10 | 4 | 4 | 4 | 4 | · | 3 | · | · |
-| **14. Objeto ilícito (1462 a 1466)** | II.C.4 | **Alta** | **24 (30%)** | **18** | **18** | **18** | **18** | **·** | **21** | **1** | **6** |
+| **14. Objeto ilícito (1462 a 1466)** | II.C.4 | **Alta** | **24 (30%)** | **18** | **17** | **18** | **18** | **·** | **21** | **1** | **6** |
 | &nbsp;&nbsp;&nbsp;Concepto de objeto ilícito y casos en general | II.C.4 | | 14 | 4 | 4 | 4 | 4 | · | 3 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Actos contrarios al derecho público chileno | II.C.4.1 | | 3 | 2 | 2 | 2 | 2 | · | 2 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Pactos sobre sucesiones futuras | II.C.4.2 | | 13 | 4 | 4 | 4 | 4 | · | 3 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Enajenación del art. 1464 (cosas incomerciables, intransferibles, embargadas y litigiosas) | II.C.4.3 | | 11 | 4 | 4 | 4 | 4 | · | 10 | 1 | 1 |
 | &nbsp;&nbsp;&nbsp;Condonación del dolo futuro | II.C.4.4 | | 1 | 2 | 2 | 2 | 2 | · | 1 | · | 1 |
-| &nbsp;&nbsp;&nbsp;Juego de azar, libros prohibidos y actos prohibidos por la ley | II.C.4.5-4.7 | | 1 | 2 | 2 | 2 | 2 | · | 2 | · | 1 |
-| **15. Causa** | II.D | **Alta** | **31 (38%)** | **20** | **20** | **20** | **20** | **·** | **17** | **1** | **1** |
-| &nbsp;&nbsp;&nbsp;Generalidades: causa eficiente, final y ocasional | II.D.1-2 | | 10 | 4 | 4 | 4 | 4 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Juego de azar, libros prohibidos y actos prohibidos por la ley | II.C.4.5-4.7 | | 1 | 2 | 1 | 2 | 2 | · | 2 | · | 1 |
+| **15. Causa** | II.D | **Alta** | **31 (38%)** | **19** | **20** | **18** | **20** | **·** | **17** | **1** | **1** |
+| &nbsp;&nbsp;&nbsp;Generalidades: causa eficiente, final y ocasional | II.D.1-2 | | 10 | 3 | 4 | 3 | 4 | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Doctrinas de la causa (clásica, italiana, móvil, anticausalista) | II.D.3 | | 1 | 2 | 2 | 2 | 2 | · | 3 | · | · |
-| &nbsp;&nbsp;&nbsp;La causa en el Código: ¿acto u obligación?, criterio objetivo o subjetivo, doctrina dual y unitaria | II.D.4 | | 11 | 4 | 4 | 4 | 4 | · | 4 | · | 1 |
+| &nbsp;&nbsp;&nbsp;La causa en el Código: ¿acto u obligación?, criterio objetivo o subjetivo, doctrina dual y unitaria | II.D.4 | | 11 | 4 | 4 | 3 | 4 | · | 4 | · | 1 |
 | &nbsp;&nbsp;&nbsp;Causa real | II.D.5 | | 1 | 2 | 2 | 2 | 2 | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Licitud de la causa | II.D.6 | | 11 | 4 | 4 | 4 | 4 | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Actos causales y abstractos | II.D.7 | | 1 | 2 | 2 | 2 | 2 | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Relación de la causa con el error, la fuerza y el dolo | II.D.8 | | 7 | 2 | 2 | 2 | 2 | · | 2 | 1 | · |
-| **16. Formalidades y solemnidades** | II.E | **Baja** | **3 (4%)** | **·** | **·** | **·** | **·** | **·** | **10** | **1** | **·** |
-| &nbsp;&nbsp;&nbsp;Concepto y clases de formalidades | II.E.1-2 | | · | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Solemnidades (de existencia y de validez) | II.E.2.1 | | 3 | · | · | · | · | · | 3 | · | · |
-| &nbsp;&nbsp;&nbsp;Formalidades habilitantes | II.E.2.2 | | · | · | · | · | · | · | 2 | · | · |
-| &nbsp;&nbsp;&nbsp;Formalidades de prueba y medidas de publicidad | II.E.2.3-2.4 | | · | · | · | · | · | · | 3 | 1 | · |
+| **16. Formalidades y solemnidades** | II.E | **Baja** | **3 (4%)** | **7** | **7** | **7** | **7** | **·** | **10** | **1** | **·** |
+| &nbsp;&nbsp;&nbsp;Concepto y clases de formalidades | II.E.1-2 | | · | 1 | 1 | 1 | 1 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Solemnidades (de existencia y de validez) | II.E.2.1 | | 3 | 2 | 2 | 2 | 2 | · | 3 | · | · |
+| &nbsp;&nbsp;&nbsp;Formalidades habilitantes | II.E.2.2 | | · | 2 | 2 | 2 | 2 | · | 2 | · | · |
+| &nbsp;&nbsp;&nbsp;Formalidades de prueba y medidas de publicidad | II.E.2.3-2.4 | | · | 2 | 2 | 2 | 2 | · | 3 | 1 | · |
 | **17. Efectos del acto: partes, terceros y efecto relativo** | III | **Baja** | **0 (0%)** | **·** | **·** | **·** | **·** | **·** | **8** | **1** | **·** |
 | &nbsp;&nbsp;&nbsp;Generalidades y efectos esenciales, naturales y accidentales | III.1 | | · | · | · | · | · | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Partes y terceros (absolutos y relativos) | III.2 | | · | · | · | · | · | · | 3 | 1 | · |
@@ -287,8 +290,8 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Efectos de la nulidad entre las partes (restituciones mutuas) | IV.B.4.1-2 | | 1 | · | · | · | · | · | 5 | · | 2 |
 | &nbsp;&nbsp;&nbsp;Efectos respecto de terceros y acción reivindicatoria | IV.B.4.3-4 | | 1 | · | · | · | · | · | 8 | · | 1 |
 | &nbsp;&nbsp;&nbsp;La conversión del acto nulo | IV.B.4.5 | | · | · | · | · | · | · | 7 | 2 | · |
-| **23. Lesión** | IV.C | **Baja** | **6 (7%)** | **8** | **8** | **8** | **8** | **·** | **5** | **·** | **·** |
-| &nbsp;&nbsp;&nbsp;Concepto de lesión | IV.C.1 | | 2 | 2 | 2 | 2 | 2 | · | 1 | · | · |
+| **23. Lesión** | IV.C | **Baja** | **6 (7%)** | **8** | **7** | **8** | **8** | **·** | **5** | **·** | **·** |
+| &nbsp;&nbsp;&nbsp;Concepto de lesión | IV.C.1 | | 2 | 2 | 1 | 2 | 2 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;¿Es la lesión un vicio del consentimiento? | IV.C.2 | | 3 | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Casos de lesión en el Código Civil | IV.C.3 | | 2 | 2 | 2 | 2 | 2 | · | 2 | · | · |
 | &nbsp;&nbsp;&nbsp;Sanción de la lesión | IV.C.4 | | 1 | 2 | 2 | 2 | 2 | · | 1 | · | · |
@@ -322,7 +325,7 @@ la cuenta.
 | &nbsp;&nbsp;&nbsp;Estados y efectos de la condición (suspensiva y resolutoria) | VI.A.3 | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Plazo: concepto, diferencias con la condición, clases y efectos | VI.B | | · | 2 | 2 | 2 | 2 | · | 1 | · | · |
 | &nbsp;&nbsp;&nbsp;Modo | VI.C | | 3 | 2 | 2 | 2 | 2 | · | 1 | · | · |
-| **Total** | | | | **202** | **203** | **200** | **204** | **12** | **291** | **23** | **47** |
+| **Total** | | | | **232** | **232** | **228** | **235** | **12** | **291** | **23** | **47** |
 <!-- tablero:fin -->
 
 ## Dónde está cada cosa (al 2026-10-10)
@@ -760,7 +763,7 @@ amigo que opinaba (`aj-aplic-148` y `172`, ahora lo sostiene una parte) y
 Quedaron igual, a propósito: autores chilenos como palabra clave
 alternativa, artículos centrales del tema, Aplicación donde afirma una
 parte o su abogado, y la historia de la lesión (tradición del Código).
-**Pendiente de Laura:** revisar las tandas 7 y 8 (la 6 ya la revisó, ver abajo). **Ojo técnico:** `subir_eval.py` a veces se
+**Pendiente de Laura:** revisar las tandas 7, 8 y 9 (la 6 ya la revisó, ver abajo). **Ojo técnico:** `subir_eval.py` a veces se
 cuelga esperando a Airtable (sin tiempo límite); si pasa, correrlo con
 `socket.setdefaulttimeout(60)` y reintentar.
 Si se corrige el caso o el enunciado de un ítem ya cargado, primero se
@@ -961,12 +964,45 @@ causa (tema 16), modalidades en detalle (tema 29, no se pregunta el modo) y
 simulación (tema 24, el fraude se compara con ella solo desde el fraude); la
 relación del fraude con la causa ilícita ya está en la tanda 4. La sanción de
 la solemnidad de existencia y la del fraude no normado van como discutidas.
-**Siguiente: tanda 9** (voluntad, formación del consentimiento, capacidad y
-formalidades, según el calendario de arriba). Próximos ids: `aj-aplic-203`,
-`aj-det-204`, `aj-just-201`, `aj-mc-205`; el lote MC será `lote_mc10.py`.
+**Tanda 9, Voluntad (tema 6), formación del consentimiento (tema 7),
+capacidad (tema 12) y formalidades (tema 16): hecha el 2026-12-03,
+esperando la revisión de Laura.** 124 preguntas en la base I-III, sin
+publicar y en Revisar: `aj-aplic-203` a `233` (`lote_aplic9.py`),
+`aj-det-204` a `234` (`lote_det9.py`), `aj-just-201` a `231`
+(`lote_just9.py`) y `aj-mc-205` a `235` (`lote_mc10.py`). 31 por tipo:
+ningún subtema llega a 10 exámenes, así que 2 por tipo, y 1 en los tres muy
+chicos (seriedad, voluntad en los unilaterales y concepto de
+consentimiento, concepto y clases de formalidades). Índice:
+`DERECHO LIBRE/Informes/Informe_AJ_tanda9_Voluntad_capacidad_formalidades.html`,
+con los cuatro informes y 10 a 13 "Qué revisar" en cada uno (46 en total;
+la lista está en `informe_tanda9.py`). En cada tipo se evitó lo que ya
+preguntaron Nulidad (sanción de los actos de los incapaces, disipador con
+y sin interdicción, habilitante omitida) y la tanda 8 (sanción de la
+solemnidad de existencia, solemnidad voluntaria). Sin FAGGELLA ni SALEILLES
+(extranjeros), sin el Código alemán del autocontrato, sin números de ley ni
+artículos de otra materia como palabras clave; la derogación del art. 105
+para los actos de consumo va como discutida. MC: correcta 8/8/7/8, la más
+larga en 7 de 31 y la más corta en 6, tres en negativo (`aj-mc-206`, `220`,
+`227`). **Controles nuevos (guardados en el repo, para las próximas
+tandas):** `revisar_casos.py lote_x` compara los nombres de los casos con
+todo el manual (encontró 21, cambiados antes de subir) y las frases de 5
+palabras compartidas; `prueba_respuestas.py pruebas_tanda9` (y `_det`,
+`_just`) corre la prueba propia (respuesta correcta en palabras propias
+aprueba, equivocada no; cambió una docena de palabras clave);
+`correr_con_timeout.py subir_eval.py lote_x [--subir]` evita que la carga
+se cuelgue, y `parchar_casos.py lote_x <primer número> <ids>` parcha caso y
+enunciado por id antes de `--actualizar`. Una revisión final de los hechos
+(no solo de los nombres) cambió seis casos ya cargados (`aj-aplic-221`,
+`229`, `aj-mc-205`, `206`, `227`, `231`): se parecían a un ejemplo del manual
+o usaban una nave, que tiene régimen propio fuera del manual. **Control
+para las próximas tandas:** comparar los hechos de cada caso con los
+ejemplos del manual, no solo los nombres. **Siguiente: tanda 10** (efectos del acto, inexistencia,
+efectos de la nulidad y simulación). Próximos ids: `aj-aplic-234`,
+`aj-det-235`, `aj-just-232`, `aj-mc-236`; el lote MC será `lote_mc11.py`.
 4. ~~Error (tema 9)~~ (tanda 3), ~~Causa~~ (tanda 4), ~~Objeto~~ (tanda 5),
    ~~Dolo, fuerza y lesión~~ (tanda 6), ~~Cap. I y modalidades~~ (tanda 7) y
-   ~~Clasificaciones y fraude a la ley~~ (tanda 8) hechos. Sigue el
+   ~~Clasificaciones y fraude a la ley~~ (tanda 8) y ~~Voluntad,
+   consentimiento, capacidad y formalidades~~ (tanda 9) hechos. Sigue el
    calendario de tandas de arriba.
 
 **Pendiente técnico resuelto:** el 2026-11-27 `tablero_cobertura_aj.py`
@@ -1212,7 +1248,7 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   de siempre: los manda Laura.
 - **Ids:** `aj-aplic-NNN`, `aj-det-NNN`, `aj-just-NNN`, `aj-mc-NNN`,
   `aj-fc-NNN`, `aj-alt-NNN`, `aj-def-NNN`, correlativos. Próximos libres:
-  `aj-aplic-203`, `aj-det-204`, `aj-just-201`, `aj-mc-205`, `aj-fc-292`,
+  `aj-aplic-234`, `aj-det-235`, `aj-just-232`, `aj-mc-236`, `aj-fc-292`,
   `aj-alt-013`, `aj-def-008`.
 - **Todo entra sin publicar** y en Revisar; nunca se marca Verificado sin
   que Laura lo confirme.
