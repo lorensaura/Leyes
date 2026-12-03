@@ -4,8 +4,8 @@
 > [de Bienes]". Al decir "retoma Bienes" (o "empecemos Bienes"), leer
 > este archivo completo primero y resumir en pocas líneas dónde quedó
 > antes de seguir. Última actualización: 2026-12-03 (tramo 17a
-> redactado con las decisiones de Laura, sin commit, esperando su
-> revisión; ver "3 bis").
+> aprobado por Laura, "ok commit", con commit 143e311 y marcado Hecho
+> en Airtable; sigue el tramo 17b, informe ya hecho).
 
 ## Resumen para retomar (léelo primero)
 
@@ -2602,8 +2602,11 @@ debate completo del art. 2505 (ver "Tramo 13c").
    título inscrito (arts. 686, 696, 724, 728, 730 inc. 2º, 924 y 2505),
    alegada por demanda reconvencional; V.5.B.6 y V.5.B.8 contra el texto
    vigente del DL 2.695 (ver "Tramo 9c").
-3 bis. **Tramo 17a REDACTADO (2026-12-03), esperando revisión de Laura;
-   sin commit ni Airtable.** Decisiones de Laura sobre el informe: (1)
+3 bis. **Tramo 17a aprobado por Laura (2026-12-03, "ok commit"), commit
+   143e311, Hecho en Airtable con el nombre del corte nuevo (p. 283-291).
+   Sigue el 17b (al aprobarlo, renombrar en Airtable 17b y 17c al corte
+   nuevo). Pendiente: confirmar con Laura que su pregunta sobre apertura
+   y delación va en Sucesorio.** Decisiones de Laura sobre el informe: (1)
    romano/germánico como se propuso; el art. 1239 va como argumento que
    invocan ambos lados (BOETSCH lo pone del romano, SOMARRIVA lo integra
    a su explicación), sin decir cuál es mayoritaria. (2) Reparto
