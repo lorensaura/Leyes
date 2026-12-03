@@ -12,11 +12,12 @@
 
 **Dónde quedó (al 2026-12-03). Publicadas Nulidad, Error y las tandas 4,
 5 y 6 (595 preguntas de Evaluación de AJ en la app, 2026-12-02).
-Las tandas 7, 8 y 9 esperan la revisión de Laura (la 9, cargada el
-2026-12-03), con los criterios de sus revisiones ya aplicados.
+Las tandas 7, 8, 9 y 10 esperan la revisión de Laura (la 9 y la 10,
+cargadas el 2026-12-03), con los criterios de sus revisiones ya aplicados.
 Lo último está commiteado en la rama `worktree-aj-ejemplos-error`, por
-fusionar a `main` con GitHub Desktop. Sigue la tanda 10 (efectos del
-acto, inexistencia, efectos de la nulidad y simulación).
+fusionar a `main` con GitHub Desktop. Sigue la tanda 11 (inoponibilidad,
+otras causales de ineficacia y representación), y decidir Alternativas y
+Memorice.
 **Cómo manda Laura sus revisiones:** pegadas en el chat, una línea por id
 con su comentario (lo que menos tokens gasta; Airtable es lo más caro).
 Si es muy larga, un archivo en `DERECHO LIBRE/Documentos de trabajo/`. El contenido vive en Airtable,
@@ -56,6 +57,9 @@ así que no depende del repo:**
   de Laura.
   **Tanda 9, Voluntad, formación del consentimiento, capacidad y
   formalidades (124)**: cargada el 2026-12-03, sin publicar, esperando la
+  revisión de Laura.
+  **Tanda 10, Efectos del acto, inexistencia, efectos de la nulidad y
+  simulación (108)**: cargada el 2026-12-03, sin publicar, esperando la
   revisión de Laura.
 - **Conexiones con otras materias:** 61, en Airtable (tabla Conexiones).
 - **Alternativas y Memorice de definiciones:** pendientes (ver "Por acordar").
@@ -996,14 +1000,44 @@ enunciado por id antes de `--actualizar`. Una revisión final de los hechos
 `229`, `aj-mc-205`, `206`, `227`, `231`): se parecían a un ejemplo del manual
 o usaban una nave, que tiene régimen propio fuera del manual. **Control
 para las próximas tandas:** comparar los hechos de cada caso con los
-ejemplos del manual, no solo los nombres. **Siguiente: tanda 10** (efectos del acto, inexistencia,
-efectos de la nulidad y simulación). Próximos ids: `aj-aplic-234`,
-`aj-det-235`, `aj-just-232`, `aj-mc-236`; el lote MC será `lote_mc11.py`.
+ejemplos del manual, no solo los nombres.
+**Tanda 10, Efectos del acto (tema 17), inexistencia (tema 19), efectos de
+la nulidad y conversión (tema 22) y simulación (tema 24): hecha el
+2026-12-03, esperando la revisión de Laura.** 108 preguntas, sin publicar y
+en Revisar (efectos del acto en la base I-III; el resto en la IV-VI):
+`aj-aplic-234` a `260` (`lote_aplic10.py`), `aj-det-235` a `261`
+(`lote_det10.py`), `aj-just-232` a `258` (`lote_just10.py`) y `aj-mc-236` a
+`262` (`lote_mc11.py`). 27 por tipo: ningún subtema llega a 10 exámenes, así
+que 2 por tipo, y 1 en las generalidades de los efectos (III.1), que la
+tanda 7 ya cubrió como elementos de la naturaleza. Índice:
+`DERECHO LIBRE/Informes/Informe_AJ_tanda10_Efectos_inexistencia_simulacion.html`,
+con los cuatro informes y 42 "Qué revisar" (lista en `informe_tanda10.py`).
+Decisiones: la estipulación a favor de otro y la promesa de hecho ajeno solo
+como "¿es excepción al efecto relativo?" (su régimen va en la tanda 11 con
+la representación); no se repiten la prescripción de la acción de nulidad,
+el art. 1468, la falta de causa del simulado ni el fraude frente a la
+simulación; sin ZACHARIAE, COVIELLO, STOLFI, FERRARA ni JOSSERAND; CLARO
+SOLAR, ALESSANDRI y VIAL nunca como única palabra clave; discutidos como
+tales (inexistencia en el Código, conversión sin norma, art. 1444, sanción
+de la simulación absoluta, acción autónoma). MC: correcta 7/7/6/7, la más
+larga en 8 y la más corta en 6 de 27; tres "al revés" (`aj-mc-237`, `243`,
+`251`). Prueba propia en `pruebas_tanda10.py` y `pruebas_tanda10_dj.py`.
+Antes de subir se cambiaron dos casos parecidos a ejemplos del manual (venta
+simulada a un pariente, reventa por prestanombre). **Control nuevo:**
+`revisar_nombres_respuesta.py lote_x` busca nombres de la respuesta que no
+están en el caso; encontró cuatro restos de cambios de nombre en la tanda 9
+(`aj-aplic-203`, `204`, `222`, `232`), corregidos en Airtable con
+`--actualizar`. Correrlo en cada tanda junto a `revisar_casos.py`.
+**Siguiente: tanda 11** (inoponibilidad, otras causales de ineficacia y
+representación, incluido el régimen de la estipulación a favor de otro y la
+promesa de hecho ajeno). Próximos ids: `aj-aplic-261`, `aj-det-262`,
+`aj-just-259`, `aj-mc-263`; el lote MC será `lote_mc12.py`.
 4. ~~Error (tema 9)~~ (tanda 3), ~~Causa~~ (tanda 4), ~~Objeto~~ (tanda 5),
    ~~Dolo, fuerza y lesión~~ (tanda 6), ~~Cap. I y modalidades~~ (tanda 7) y
-   ~~Clasificaciones y fraude a la ley~~ (tanda 8) y ~~Voluntad,
-   consentimiento, capacidad y formalidades~~ (tanda 9) hechos. Sigue el
-   calendario de tandas de arriba.
+   ~~Clasificaciones y fraude a la ley~~ (tanda 8), ~~Voluntad,
+   consentimiento, capacidad y formalidades~~ (tanda 9) y ~~Efectos del
+   acto, inexistencia, efectos de la nulidad y simulación~~ (tanda 10)
+   hechos. Sigue el calendario de tandas de arriba.
 
 **Pendiente técnico resuelto:** el 2026-11-27 `tablero_cobertura_aj.py`
 falló porque el dominio de Supabase no resolvía; el 2026-11-28 volvió a
@@ -1248,7 +1282,7 @@ informe, actualizar este archivo). Próximo id libre: `aj-fc-292`.
   de siempre: los manda Laura.
 - **Ids:** `aj-aplic-NNN`, `aj-det-NNN`, `aj-just-NNN`, `aj-mc-NNN`,
   `aj-fc-NNN`, `aj-alt-NNN`, `aj-def-NNN`, correlativos. Próximos libres:
-  `aj-aplic-234`, `aj-det-235`, `aj-just-232`, `aj-mc-236`, `aj-fc-292`,
+  `aj-aplic-261`, `aj-det-262`, `aj-just-259`, `aj-mc-263`, `aj-fc-292`,
   `aj-alt-013`, `aj-def-008`.
 - **Todo entra sin publicar** y en Revisar; nunca se marca Verificado sin
   que Laura lo confirme.

@@ -1,0 +1,68 @@
+# Datos del informe de la tanda 10 (comunes a los cuatro lotes) y lista "Qué revisar" de cada uno.
+# Los lotes los importan al final: INFORME['avisos'], INFORME['revisar'], INFORME['redundancia'].
+AVISOS = [
+ '<b>Tanda 10, Efectos del acto, inexistencia, efectos de la nulidad y simulación:</b> temas 17, 19, 22 y 24 del manual (III, IV.A, IV.B.4 y IV.D). 108 preguntas nuevas, 27 por tipo. Este informe es el de un tipo; los otros están en la página índice de la tanda.',
+ '<b>Cantidad:</b> ningún subtema llega a 10 exámenes, así que el techo es 2 por tipo. Lleva 1 el subtema de generalidades de los efectos (III.1), porque la tanda 7 ya preguntó los elementos de la naturaleza en los cuatro tipos. Son 108, como la tanda 4: no se agregaron preguntas para llegar a 110.',
+ '<b>Revisión de 1 de cada 3:</b> la lista "Qué revisar" tiene entre 9 y 11 de las de este informe. Con lo que encuentres hago una pasada por las 108.',
+ '<b>Sin repetir lo que ya está en cada tipo:</b> Nulidad ya preguntó la prescripción de la acción y su suspensión y el art. 1690 como principio común; la tanda 4, el art. 1468 y la falta de causa del contrato simulado; la tanda 8, la sanción de la solemnidad omitida y el fraude frente a la simulación. Aquí aparecen solo como apoyo. Las reglas propias de la estipulación a favor de otro y de la promesa de hecho ajeno quedan para representación (tanda 11): aquí solo se pregunta si son excepciones al efecto relativo.',
+ '<b>Escenarios propios:</b> los casos no usan los ejemplos del manual (don Hugo y la Cami ante el notario, el refrigerador del Benja, la sanguchería de Diego y Sebastián, los vinilos que iba a tasar Pancho, Felipe y la Coty, doña Marta y la señora Pilar, la camioneta del primo, Cristina, Josefina e Ignacio, la letra de cambio de Nacho, la promesa con notario incompetente, el testamento sin firma, las instrucciones notariales). Antes de subir se cambiaron por eso tres casos: la venta simulada a un compadre (ahora es una hipoteca por un préstamo que no existió), la reventa por medio de un prestanombre (ahora el prestanombre se queda con el título y firma un documento privado) y los nombres que el manual usa en cualquier parte.',
+ '<b>Autores y extranjero:</b> no se piden. CLARO SOLAR y ALESSANDRI aparecen en las respuestas y, a lo más, como palabra clave alternativa; VIAL igual. No aparecen ZACHARIAE, COVIELLO, STOLFI, FERRARA ni JOSSERAND. El origen francés de la inexistencia va solo como historia indispensable (de dónde viene la teoría). Sin roles, años ni números de ley como palabras clave.',
+ '<b>Puntos discutidos presentados como tales:</b> si el Código distingue la inexistencia (con la historia del art. 1683 y la jurisprudencia mayoritaria), si la conversión material opera sin norma expresa, si el art. 1444 es conversión o error de calificación, la sanción de la simulación absoluta (inexistencia o nulidad absoluta) y la acción autónoma de simulación.',
+ '<b>Prueba propia:</b> 54 respuestas escritas a mano sobre 27 preguntas de los tres tipos escritos (una correcta en palabras propias y una equivocada con el vocabulario del tema). Las correctas aprueban y las equivocadas no; se cambiaron palabras clave que aprobaban respuestas erradas (por ejemplo, "efecto relativo" y "hecho ajeno" daban puntaje a quien decía que la promesa de hecho ajeno obliga al tercero). En las preguntas de las dos tesis sobre la inexistencia, nombrar "inexistencia" o "nulidad absoluta" no da puntaje por sí solo.',
+ '<b>Control nuevo:</b> <code>revisar_nombres_respuesta.py</code> busca nombres que aparecen en la respuesta pero no en el caso. Encontró cuatro en la tanda 9 de Aplicación, ya cargada (la respuesta hablaba de Marcelo, Hernán, Martín y Marta, nombres anteriores al cambio): se corrigieron en Airtable (<code>aj-aplic-203</code>, <code>204</code>, <code>222</code> y <code>232</code>).',
+ '<b>Archivos de la prueba:</b> <code>pruebas_tanda10.py</code> y <code>pruebas_tanda10_dj.py</code> con <code>prueba_respuestas.py</code>, en <code>scripts/practica_aj/</code>.',
+]
+REDUNDANCIA = 'Dentro de este tipo, ninguna pregunta repite el punto de otra ni el de las tandas anteriores del mismo tipo. Entre tipos sí hay puntos repetidos, por la decisión del 28 de noviembre (cada tipo se usa solo).'
+
+REVISAR = {
+ 'lote_aplic10': [
+  ('aj-aplic-237', 'Cláusula que pretende obligar al hermano del comprador: efecto relativo y promesa de hecho ajeno solo como "no es excepción" (su régimen va en representación).'),
+  ('aj-aplic-238', 'Fiadora liberada por la novación (art. 1645). La fianza y la novación se explican en el caso, porque son de Obligaciones.'),
+  ('aj-aplic-239', 'Tercero que invoca un contrato ajeno para saber a quién demandar: efecto absoluto, no excepción.'),
+  ('aj-aplic-240', 'Interferencia en contrato ajeno sin conocimiento: no responde. La ley de competencia desleal sin número.'),
+  ('aj-aplic-245', 'La inexistencia para escapar del plazo del art. 1683: las dos tesis, la historia y la jurisprudencia. Pregunta de mayor riesgo de corrección.'),
+  ('aj-aplic-246', 'Actos del demente: el argumento de los absolutamente incapaces visto desde las dos tesis; en ambas, nulidad absoluta.'),
+  ('aj-aplic-247', 'Frutos (rentas) del poseedor de buena fe en las restituciones (art. 907). La nulidad es relativa por dolo del vendedor.'),
+  ('aj-aplic-250', 'Heredero indigno que vendió un auto a un tercero de buena fe (art. 974). La indignidad se explica en el caso.'),
+  ('aj-aplic-251', 'Conversión formal (arriendo en escritura sin firma del notario) frente a la venta de un sitio con la misma falla: el defecto es otro que el del ejemplo del manual (notario incompetente).'),
+  ('aj-aplic-252', '"Arrendamiento" sin renta: ¿conversión o error de calificación (VIAL)? Conclusión: comodato válido.'),
+  ('aj-aplic-255', 'Simulación lícita del precio: entre las partes rige el documento privado; el acreedor de buena fe puede embargar el saldo aparente (art. 1707).'),
+  ('aj-aplic-258', 'Curadora que compra por medio de un prestanombre que firma un documento privado: interposición de persona y nulidad del acto disimulado. La prohibición del curador se explica en el caso, sin número de artículo.'),
+ ],
+ 'lote_det10': [
+  ('aj-det-236', 'El notario no es parte y el representado sí, aunque no esté presente.'),
+  ('aj-det-239', 'Promesa de hecho ajeno (no es excepción) y el beneficiario de la estipulación, que no puede pedir la resolución.'),
+  ('aj-det-243', 'Origen de la inexistencia en el matrimonio y el derecho francés: historia indispensable, sin el nombre del autor.'),
+  ('aj-det-245', 'Gradación de quiénes alegan cada sanción y el tercero de buena fe frente al acto inexistente: tres errores.'),
+  ('aj-det-247', 'A qué tesis pertenecen el argumento del art. 1682 y el del art. 10: el alumno los atribuye al revés.'),
+  ('aj-det-249', 'Contrato no cumplido por nadie (criterio clásico, con la objeción de VIAL) y alcance del art. 1688.'),
+  ('aj-det-251', 'Tres errores: la reivindicatoria sí se pierde por prescripción, la lesión enorme no hace caducar los gravámenes, y la indemnización es compatible con la nulidad.'),
+  ('aj-det-253', 'Conversión material sin norma expresa (discutida) y prohibición de las partes como límite.'),
+  ('aj-det-260', 'Sanción de la simulación ilícita y la sanción especial del art. 1768. La sociedad conyugal se nombra, sin explicar su régimen.'),
+ ],
+ 'lote_just10': [
+  ('aj-just-236', 'Si son excepciones al efecto relativo la estipulación a favor de otro, la promesa de hecho ajeno y la novación.'),
+  ('aj-just-238', 'Interferencia en contratos ajenos: fundamento, requisitos y prueba del dolo.'),
+  ('aj-just-240', 'Origen de la teoría de la inexistencia: es historia, pero el manual la trata como sección propia.'),
+  ('aj-just-243', 'Argumentos de las dos tesis sobre la inexistencia: cuatro elementos, sin exigir nombres de autores.'),
+  ('aj-just-244', 'Historia fidedigna del art. 1683: cuatro elementos; los años de los proyectos no son palabras clave.'),
+  ('aj-just-246', 'Las cuatro excepciones a las restituciones mutuas (una de ellas, el art. 1468, ya preguntado en la tanda 4, aquí solo como parte de la lista).'),
+  ('aj-just-248', 'Acciones que nacen de la nulidad y su acumulación en un mismo juicio (sin el número de los artículos del Código de Procedimiento Civil).'),
+  ('aj-just-249', 'Concepto de conversión y sus tres clases: cuatro elementos.'),
+  ('aj-just-256', 'Efectos de la simulación absoluta y relativa entre partes y frente a terceros, y la elección del tercero: cuatro elementos.'),
+  ('aj-just-258', 'Prueba de la simulación y prescripción de la acción: cuatro elementos.'),
+ ],
+ 'lote_mc11': [
+  ('aj-mc-237', 'En negativo: ¿quién NO es tercero relativo? El vecino sin vínculo, frente al acreedor y al subadquirente.'),
+  ('aj-mc-238', 'Partes de un contrato con gerente, testigos y notaria.'),
+  ('aj-mc-239', 'Clases de violín pagadas por la abuela para la nieta: solo la beneficiaria demanda lo estipulado (art. 1449).'),
+  ('aj-mc-243', 'En negativo: ¿cuál NO sostienen los defensores de la inexistencia?'),
+  ('aj-mc-247', 'Qué dice la jurisprudencia sobre la inexistencia.'),
+  ('aj-mc-248', 'Conclusión de la historia del art. 1683. La semi correcta dice que el Código francés no tenía ninguna nulidad.'),
+  ('aj-mc-251', 'Pregunta al revés: ¿en cuál SÍ procede la reivindicación contra el tercero? Las otras tres son las excepciones (lesión enorme, indigno, prescripción).'),
+  ('aj-mc-253', 'Compraventa de una casa por instrumento privado: ¿vale como promesa? Es el límite que el manual enuncia en abstracto; los hechos son mínimos.'),
+  ('aj-mc-254', 'Conversión legal descrita sin nombrar la donación entre cónyuges (la nombra solo la explicación).'),
+  ('aj-mc-259', 'Donación disimulada bajo una compraventa al sobrino: simulación relativa en la naturaleza del acto.'),
+  ('aj-mc-262', 'Cónyuge que simula vender un auto de la sociedad conyugal: art. 1768. La sociedad conyugal se explica en el caso.'),
+ ],
+}
