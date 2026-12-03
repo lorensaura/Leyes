@@ -61,6 +61,12 @@ etc.). El proceso de abajo asume esa entrada. Patrón ya usado:
 `Apuntes/Ejes_Responsabilidad_Precontractual_Borrador/`, con un `.md`
 por eje.
 
+**Libro de 3600 preguntas: solo las preguntas, nunca las respuestas**
+(Laura, 2026-12-02). Sirve únicamente para encontrar preguntas clásicas
+de examen. Sus respuestas no son fuente: no se usan para redactar,
+corregir, atribuir posturas a autores ni contradecir a una fuente de
+cátedra, y no se citan en el manual ni en los informes como apoyo.
+
 ---
 
 ## 2. Apunte principal: paso a paso

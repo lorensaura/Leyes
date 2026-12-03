@@ -3,8 +3,8 @@
 > Se actualiza **in place** cada vez que Laura diga "guarda el estado
 > [de Bienes]". Al decir "retoma Bienes" (o "empecemos Bienes"), leer
 > este archivo completo primero y resumir en pocas líneas dónde quedó
-> antes de seguir. Última actualización: 2026-11-29 (tramo 16a
-> aprobado y con commit; sigue el tramo 16b).
+> antes de seguir. Última actualización: 2026-12-03 (tramo 16b
+> aprobado por Laura, "ok commit", y con commit; sigue el tramo 17a).
 
 ## Resumen para retomar (léelo primero)
 
@@ -2497,7 +2497,9 @@ debate completo del art. 2505 (ver "Tramo 13c").
    diferencias); jurisprudencia del 2502 Nº 1 y lectura de los fallos
    de la notificación quedaron como **REVISAR en Airtable** (campo
    nuevo "Marca", opción REVISAR en rojo, tabla Tareas; sin horas ni
-   fecha para no tocar "¿Voy a tiempo?"). **Tramo redactado y
+   fecha para no tocar "¿Voy a tiempo?"; como no tienen fecha, en la
+   interfaz "Mi plan Digesto" se ven en la pestaña "Para revisar" de
+   "Mi día", agregada el 2026-12-01). **Tramo redactado y
    aprobado por Laura (2026-11-29, "ok commit"), commit `7dcbb69`,
    marcado Hecho en Airtable (16b renombrado a p. 274-283). Sigue el
    16b (B.6 a B.9 y V.6.A, p. 274-283), con los pendientes del punto 3.** Lo hecho: 5.4 (i) a (iv) con
@@ -2535,7 +2537,59 @@ debate completo del art. 2505 (ver "Tramo 13c").
    inmuebles (nº 278). Formato: aplicar la regla por profundidad desde
    la redacción (en 5.4 y 5.5 los subpuntos son `h3 (i)`, así que lo que
    cuelga va con a) en negrita y a.1) subrayado).
-3. **Pendientes para el 16b (B.6 a B.9, p. 273-283):** debate completo
+3. **Tramo 16b en curso (2026-12-01): informe en
+   `Informes/Informe_Bienes_tramo16b.html`, esperando decisiones de
+   Laura; el manual no se ha tocado.** Corte p. 274-283 (B.6 a B.9 y
+   V.6.A.1-12). 105 de 122 oraciones del manual sobre 70% contra
+   Boetsch: se reescribe todo. Boetsch 6-9 copia a PEÑAILILLO nº 212-214
+   (27 de 42 oraciones): atribuir a él. Seis decisiones pedidas: B.6 con
+   tres lecturas del 2505 (no dos; coherente con el cuadro de cuatro
+   posturas de V.5.A.5.4.1 (iv)); Sánchez con Vega contada por lo que
+   resolvió (casación rechazada por hechos, cons. 7-13; el 2505 en
+   cons. 14-15 "aun cuando"; la demandada se dijo mera tenedora en el
+   precario); límites del efecto liberatorio de PEÑAILILLO y no citar el
+   3600 nº 776; V.6.A solo con Boetsch (la carpeta
+   `Apuntes/CIVIL/Sucesorio` está vacía: se le preguntó a Laura si tiene
+   material en otra parte), cuadro
+   heredero/legatario y pregunta clásica de `preguntas_bienes.txt`;
+   `.ley` 689, 2513, 951-954; material propio. Errores ya detectados:
+   B.9 "dos tesis" (en PEÑAILILLO es una sola idea), 1736 "armoniza",
+   art. 907, DL art. 16 incompleto (cierra el pendiente del 9c), DL
+   repetido en B.6, arts. 794, 2103, 1095, 1104 y 1097. Ejemplos
+   propuestos: Pitrufquén (Leocadia, Nicomedes, Teodora), Carahue
+   (Rufina, Eulalia), Panguipulli, Doralisa, Fidelmira. Fuentes en tmp:
+   `b16.txt`, `pena2010.txt`, `vial.txt`, `disc.txt`, `orrego2695.txt`,
+   `dl2695.txt`, `sanchez.txt` (acentos corridos: no copiar citas sin
+   rearmarlas), `anexo_bienes2.txt`, script `p16b.py`.
+   **Decisiones de Laura sobre el informe (2026-12-02):** (1) estructura
+   de B.6 (i) a (v) aprobada, con las tres lecturas; el DL 2.695 queda en
+   un solo párrafo (hoy aparece dos veces porque al texto copiado de
+   Boetsch, que ya cerraba con "cabe recordar... D.L. 2.695", se le
+   agregaron el 2026-08-14 dos párrafos más sobre el art. 2 sin borrar
+   la mención anterior; además ya está resumido en V.4.D.2.3.14).
+   (2) Sánchez con Vega como se propuso (caja completa en VII.2.3, en B.6
+   párrafo con cons. 14-15 y enlace); buscar un fallo más reciente quedó
+   como REVISAR en Airtable (2026-12-02). (3) **Regla nueva: del libro de
+   3600 solo las preguntas, nunca las respuestas** (`proceso.md` 1): no
+   se menciona el nº 776; B.8 va con los límites de PEÑAILILLO. (4) Sí a
+   la segunda Pregunta clásica: "¿Por qué la sucesión por causa de
+   muerte es un modo derivativo?", respondida con SOMARRIVA. (5) Sin
+   material propio por ahora (sus apuntes de Boetsch de Sucesorio no
+   hacen falta); el fallo nuevo, como en (2). **Tramo redactado y aprobado por Laura (2026-12-03, "ok commit"), con commit y marcado Hecho en Airtable. Sigue el 17a (informe ya hecho, ver 3 bis).**
+   informe `Informes/Informe_Bienes_tramo16b_cambios.html`, vista previa
+   al día, respaldo `tmp/05_Bienes_antes_16b.html`, borrador
+   `tmp/t16b_new.html`, chequeo de parecido `tmp/p16b2.py` (33 de 391
+   oraciones sobre 70%, casi todas títulos o atribuidas). Ids nuevos
+   `cV-5-B-6-i` a `-v` y `-iii-a/b/c`; los enlaces del debate (iv-d,
+   tabla de V.5.A.5.4.1, posesión irregular b), c.6) apuntan a
+   `cV-5-B-6-iii`. B.6 enlaza a VII.2.3 para la caja de Sánchez con Vega:
+   **el 20a debe crearla**. Sin Pregunta clásica en B.6 (no hay pregunta
+   real de examen sobre el 2505 y la extraordinaria). Pitrufquén con la
+   salvedad del título injusto; Rufina (Carahue) con inscripción propia.
+   Al aprobar: commit, Hecho en Airtable (recargar sus herramientas con
+   ToolSearch) y limpiar de los informes 17a a 18b las respuestas del
+   3600 (nº 899, 906 y otras) al hacer cada tramo.
+   **Pendientes que este tramo resuelve:** debate completo
    del art. 2505 (prescripción contra título inscrito: recopilación
    nº 10, autores de cada lado, ver "Tramo 13c" y 5.3 c.6, que solo
    enlaza); sentencia CS rol 28.754-2021 (12-07-2022, "Sánchez con
@@ -2545,7 +2599,93 @@ debate completo del art. 2505 (ver "Tramo 13c").
    título inscrito (arts. 686, 696, 724, 728, 730 inc. 2º, 924 y 2505),
    alegada por demanda reconvencional; V.5.B.6 y V.5.B.8 contra el texto
    vigente del DL 2.695 (ver "Tramo 9c").
-4. **Pendiente para el 17c (VI.1 propiedad fiduciaria):** fideicomiso y
+3 bis. **Informes de los tramos 17a y 17b hechos (2026-12-01), a pedido de
+   Laura, antes de que decida el 16b; el manual no se ha tocado.**
+   `Informes/Informe_Bienes_tramo17a.html` y `..._tramo17b.html`.
+   **Corte corregido por contenido (propuesto, falta que Laura lo
+   apruebe; Airtable se renombra al aprobar cada tramo):** 17a = V.6.B y
+   V.6.C completos, p. 283-291 (cierra V); 17b = intro de VI y VI.1.1-3,
+   p. 292-298; 17c = VI.1.4-5, p. 298-303. 17a: manual en 950 palabras
+   frente a 2.450 de Boetsch; romano/germánico con errata de Boetsch
+   ("germánico" dos veces) y argumentos cruzados en el manual (688/722 y
+   el modelo francés: germánico; 1233, 1239, 1240 y 957: romano); el
+   ejemplo de Boetsch "si no se casa antes de los 25" choca con el art.
+   1074; art. 956 "otro asignatario" es el inc. 4º; C.5 dice que la
+   tradición de la herencia no requiere inscripción, contra el debate
+   GUTIÉRREZ/URRUTIA de V.4.D.3.2; V.6.C debe desarrollar las tres
+   posesiones y la prescripción de la herencia porque así lo prometen
+   los enlaces desde V.4.D.2.6.1, V.4.D.3 y V.5.B.5.3; Ley 4.808 art.
+   50 sin verificar. 17b: la intro de VI está bajo el título VI.1; art.
+   734 es restrictivo, no "amplio"; derecho legal de goce (art. 252),
+   no usufructo legal; art. 739 cuenta desde la delación; art. 750
+   remite al 780; art. 745 con el art. 10; 3600 nº 899 (intransmisible)
+   contradice el art. 751, no usarlo. Fuentes: `b17.txt`, `p17.py`.
+3 ter. **Actualización 2026-12-02: Laura agregó anexos de SOMARRIVA
+   (Derecho Sucesorio) en `Apuntes/CIVIL/Sucesorio`** (generalidades;
+   de la sucesión por causa de muerte, nº 8-38; el derecho real de
+   herencia, nº 39-90; acervos; incapacidades e indignidades). Texto en
+   tmp: `som_suc.txt`, `som_her.txt`, `som_gen.txt`, `som_acervos.txt`,
+   `som_incap.txt`. Hallazgos: Boetsch copia a SOMARRIVA en V.6.A
+   (nº 9-20) y en V.6.B-C (apertura, delación, herencia, tres
+   posesiones): atribuir a SOMARRIVA. "ABELIUK la llama así" es de
+   SOMARRIVA ("la llamamos así"). SOMARRIVA: adquisición de la herencia
+   ipso jure y aceptación retroactiva (fondo germánico, sin usar la
+   palabra); del lado romano solo la inclinación de Boetsch. Ley 4.808
+   resuelta (SOMARRIVA: el Registro Civil anota la hora). Muerte
+   presunta: art. 84 o art. 90 inc. final (no el 91). Condición
+   resolutoria: delación a la muerte; inciso final del 956 = fideicomiso.
+   5 años de la herencia = ordinaria, se suspende a favor de incapaces.
+   Para 16b: herederos universales y de cuota, historia de los arts.
+   1097 y 1104 (derecho español), legado de especie o género (acción y
+   frutos, art. 1338). Los tres informes (16b, 17a, 17b) actualizados.
+   **Decisión de Laura (2026-12-02): fideicomiso y prescripción como lo
+   trata Boetsch, sin nombres de autores** (no usar el 3600 ni VIAL).
+   Laura confirmó (2026-12-02): todo el 17b "como lo trate Boetsch":
+   inscripción del fideicomiso sin nombres y sin la "naturaleza" de la
+   propiedad fiduciaria del 3600.
+3 quater. **Informes 17c, 18a y 18b hechos (2026-12-02), a pedido de
+   Laura; el manual no se ha tocado.** Cortes propuestos: 17c = VI.1.4-5,
+   p. 298-303; 18a = VI.2.1 a 5.1 (hasta los derechos del usufructuario),
+   p. 304-314; 18b = VI.2.5.2 a 6 y VI.3, p. 314-323. Hallazgos 17c:
+   "D.L. 2.816" de Boetsch es el D.L. 2.186 (expropiaciones, 9-6-1978;
+   su art. 20 sin leer); art. 755 exige sentencia; falta el art. 759;
+   expensas del art. 756 reducidas a una línea; cláusula de no enajenar
+   solo con enlace a III.6. 18a: el manual llama al fideicomiso
+   "sobre cosa ajena"; "art. 765 inc. 2º" no existe (un solo inciso);
+   "derecho legal de goce" está en el art. 252 inc. 1º, no final; art.
+   793: releva el propietario, no el constituyente, y el cedente sigue
+   respondiendo; falta el art. 147 (bienes familiares: usufructo, uso o
+   habitación por el juez); Ley 14.908 art. 11 verificado vigente.
+   18b: art. 805 mal citado (es el cómputo del tiempo no gozado); faltan
+   804 inc. 2º, 796, 797 incs. 2º-3º, 801, 816-818 y 819 inc. 2º; la
+   prescripción extintiva del usufructo, hoy solo con la postura
+   negativa; falta el art. 1337 regla 10ª (habitación y uso del cónyuge
+   sobreviviente); Ley General de Bancos sin números de artículo; "Dato
+   de grado" pasa a cuadro. Fuentes en tmp: `b18.txt`, `cpc.txt`.
+3 quinquies. **Informes 19, 20a y 20b hechos (2026-12-02), a pedido de
+   Laura; el manual no se ha tocado.** Cortes: 19 = VI.4 completo,
+   p. 324-336, y borrar el Excurso (`cVI-Excurso`; solo lo enlaza el
+   índice); 20a = VII.1 y VII.2.1-3, p. 357-367; 20b = VII.2.4-6, p.
+   368-374. 19: acueducto (art. 861 vigente, 862-869 y 871 derogados,
+   870 remite al Código de Aguas); art. 850 incluye venta y permuta;
+   art. 851 llama "servidumbre legal" a la medianería; art. 885 Nº 3 (no
+   revive, salvo 881); BARCIA sobre demarcación o reivindicatoria entre
+   vecinos y el cambio de ALESSANDRI y SOMARRIVA (1941) frente a la
+   edición con VODANOVIC (2009) va aquí (cierra el pendiente del 13c);
+   6.2 a la escalera. 20a: Boetsch copia a ORREGO (`orrego_acc.txt`), que
+   cita a PEÑAILILLO ("acción innominada de dominio", ejemplo del
+   promitente comprador); se conserva el material de ORREGO que ya tiene
+   el manual (ALESSANDRI/ROZAS en la publiciana, roles 26.927-2015 y
+   6.905-2015, art. 976); defensas del demandado (ORREGO); falta la
+   "reivindicatoria ficta" (real o personal); art. 899 mal resumido;
+   Sánchez con Vega va como caja en VII.2.3 y B.6 solo enlaza (16b
+   actualizado); se cierran la frase del 2510 regla 3ª y los títulos
+   sin número. 20b: art. 909 (mejoras útiles solo antes de contestada la
+   demanda) omitido; art. 904 (paga el actor, cobra al de mala fe); art.
+   914 limitado a expensas y mejoras; cuadro de prestaciones mutuas.
+   Fuentes en tmp: `b19.txt`, `b20.txt`, `orrego_acc.txt`, `barcia.txt`.
+4. **Pendiente (ahora del 17b, VI.1.2, por el corte nuevo; decidido el
+   2026-12-02, ver 3 ter):** fideicomiso y
    prescripción (3600 nº 906: CLARO SOLAR sí; ALESSANDRI y la mayoría
    no; VIAL dice que la única excepción son las servidumbres discontinuas
    e inaparentes, no presentarlo como resuelto). Laura decidió
