@@ -23,24 +23,24 @@ SEMI = 'Incorrecto. Llega a la conclusión correcta por una razón equivocada: '
 ITEMS = [
  # T06.1 (1)
  dict(sub='T06.1',
-  caso='En la fiesta de fin de año de su oficina en Arica, Wladimir toma el micrófono del karaoke y, entre risas de todos, le dice a su colega Irene: "Te regalo mi auto si cantas otra canción". Irene canta, y al día siguiente le pide las llaves.',
-  enunciado='¿Debe Wladimir entregarle el auto a Irene?',
+  caso='Irene cena en la casa de Wladimir, en Arica, y elogia mucho una lámpara antigua del comedor. Al despedirla en la puerta, Wladimir le dice, como dicen muchos anfitriones: "Está a tu disposición, llévatela cuando quieras". Irene da las gracias. Una semana después vuelve con una caja y le pide la lámpara.',
+  enunciado='¿Debe Wladimir entregarle la lámpara a Irene?',
   opciones=[
    ('No: su voluntad no fue seria, porque no buscaba producir efectos jurídicos.',
-    'CORRECTO. La voluntad debe ser seria: quien la emite debe buscar producir efectos jurídicos. Ese propósito falta en la voluntad expresada en broma o por cortesía, y si lo hay o no lo decide el juez en cada caso; aquí el contexto muestra que nadie lo entendió como una donación.'),
+    'CORRECTO. La voluntad debe ser seria: quien la emite debe buscar producir efectos jurídicos. Ese propósito falta en la voluntad expresada por mera cortesía, en broma o con otra intención parecida, y si lo hay o no lo decide el juez en cada caso; una frase de despedida de un anfitrión no es una donación.'),
    ('No: las promesas hechas de palabra nunca obligan a quien las hace.',
     SEMI + 'la forma verbal no es el problema; muchos actos son consensuales. Lo que falta es una voluntad seria.'),
-   ('Sí: Irene cumplió la condición, y la donación quedó perfecta al cantar.',
-    'Incorrecto. Una condición supone un acto jurídico serio. Wladimir habló en broma: no hubo voluntad de obligarse.'),
+   ('Sí: hubo oferta y aceptación, así que la donación quedó perfecta.',
+    'Incorrecto. No hubo oferta: la oferta exige una voluntad seria, y la de Wladimir fue de mera cortesía.'),
    ('Sí: la seriedad de la voluntad se presume, y Wladimir no probó lo contrario.',
-    'Incorrecto. No hay una presunción general de seriedad: el juez la aprecia en cada caso, y la broma en una fiesta la descarta.')],
+    'Incorrecto. No hay una presunción general de seriedad: el juez la aprecia en cada caso, y una fórmula de cortesía la descarta.')],
   correcta='A', articulos='',
-  objetivo='Evaluar si el alumno identifica una voluntad no seria expresada en broma.',
-  respaldo=['II.A.2.1']),
+  objetivo='Evaluar si el alumno identifica una voluntad no seria expresada por cortesía.',
+  respaldo=['II.A.2.1', 'II.A.3.2']),
 
  # T06.2 (2). En negativo.
  dict(sub='T06.2',
-  caso='En un mismo mes, Delia: toma posesión de la casa que le dejó su tía y vende uno de los muebles heredados; empieza a gestionar el encargo que le hizo su hermano de cobrar unos arriendos; firma junto a su hijo un pagaré por un préstamo al hijo, sin decir nada sobre cómo responde cada uno, y paga ella todas las cuotas; y sube a un taxi que espera en el paradero y le indica la dirección.',
+  caso='En un mismo mes, Delia: toma posesión de la casa que le dejó su tía y vende uno de los muebles heredados; empieza a gestionar el encargo que le hizo su hermano de cobrar unos arriendos; y firma junto a su hijo un pagaré por un préstamo al hijo, sin decir nada sobre cómo responde cada uno, y paga ella todas las cuotas.',
   enunciado='¿En cuál de estos casos la conducta de Delia NO basta para tener por manifestada la voluntad que se le atribuye?',
   opciones=[
    ('La solidaridad con su hijo: la ley exige siempre que se declare expresamente.',
@@ -222,8 +222,8 @@ ITEMS = [
 
  # T07.5 (2)
  dict(sub='T07.5',
-  caso='Mientras negocian el arriendo de un local, Ciro paga por su cuenta un estudio de mercado para decidir si le conviene arrendar. La negociación fracasa sin que nadie actúe de mala fe, y las partes no habían acordado nada sobre los gastos.',
-  enunciado='¿Puede Ciro cobrarle el estudio a la otra parte?',
+  caso='Mientras negocian el arriendo de un local, Baldomero paga por su cuenta un estudio de mercado para decidir si le conviene arrendar. La negociación fracasa sin que nadie actúe de mala fe, y las partes no habían acordado nada sobre los gastos.',
+  enunciado='¿Puede Baldomero cobrarle el estudio a la otra parte?',
   opciones=[
    ('No: lo hizo por su propia iniciativa y en su solo beneficio.',
     'CORRECTO. A falta de acuerdo, los gastos hechos durante las tratativas por iniciativa de una parte y en su propio beneficio no se reembolsan. Solo los que benefician a ambas pueden repetirse si hay enriquecimiento sin causa.'),
@@ -338,7 +338,7 @@ ITEMS = [
   respaldo=['II.B.3.1', 'II.B.3.2']),
 
  dict(sub='T13.2',
-  caso='Un niño de 11 años compra a crédito un celular en una tienda, y su tío Horacio firma como fiador de esa deuda (la fianza es la garantía por la que un tercero se obliga a pagar si el deudor no lo hace). El niño no paga.',
+  caso='Un niño de 11 años compra a crédito un celular en una tienda, y su tío Eliseo firma como fiador de esa deuda (la fianza es la garantía por la que un tercero se obliga a pagar si el deudor no lo hace). El niño no paga.',
   enunciado='¿Puede la tienda cobrarle al tío?',
   opciones=[
    ('No: los actos del absolutamente incapaz nunca admiten caución.',
@@ -388,13 +388,13 @@ ITEMS = [
 
  # T13.4 (2). En negativo.
  dict(sub='T13.4',
-  caso='Clemente y Lidia, casados en sociedad conyugal y no separados, se venden entre ellos un auto. Lidia, además, le vende a su hijo de 14 años, sujeto a su patria potestad, una colección de monedas. Y Clemente, sin autorización de Lidia, le arrienda a un vecino por doce años un predio rústico que es un bien propio de ella.',
+  caso='Clemente y Lidia, casados en sociedad conyugal y no separados, firman una compraventa por la que él le vende a ella su piano. Lidia, además, le vende a su hijo de 14 años, sujeto a su patria potestad, una colección de monedas. Y Clemente, sin autorización de Lidia, le arrienda a una cadena de farmacias por nueve años un local comercial urbano que es un bien propio de ella.',
   enunciado='¿Cuál de estos actos NO adolece de nulidad absoluta?',
   opciones=[
-   ('El arriendo del predio: vale, pero solo rige por ocho años.',
-    'CORRECTO. Sin autorización de la mujer, el marido no puede arrendar los predios rústicos de ella por más de ocho años. El contrato no es nulo: rige solo por ese tiempo, y el exceso es inoponible a la mujer (arts. 1749, 1756 y 1757).'),
-   ('El arriendo del predio: adolece solo de nulidad relativa.',
-    SEMI + 'el arriendo no es nulo de ninguna clase: rige por ocho años y el exceso es inoponible a la mujer.'),
+   ('El arriendo del local: vale, pero solo rige por cinco años.',
+    'CORRECTO. Sin autorización de la mujer, el marido no puede arrendar los predios urbanos de ella por más de cinco años. El contrato no es nulo: rige solo por ese tiempo, y el exceso es inoponible a la mujer (arts. 1749, 1756 y 1757).'),
+   ('El arriendo del local: adolece solo de nulidad relativa.',
+    SEMI + 'el arriendo no es nulo de ninguna clase: rige por cinco años y el exceso es inoponible a la mujer.'),
    ('La venta entre cónyuges: su nulidad es relativa, porque protege a Lidia.',
     'Incorrecto. La compraventa entre cónyuges no separados judicialmente está prohibida del todo (art. 1796): su sanción es la nulidad absoluta.'),
    ('La venta de Lidia a su hijo: solo es inoponible al hijo.',
@@ -404,7 +404,7 @@ ITEMS = [
   respaldo=['II.B.3.3']),
 
  dict(sub='T13.4',
-  caso='Nadia es curadora de su sobrino Pascual, que tiene una enfermedad mental. Sin pedir autorización a nadie, le vende al hermano de ella el auto de Pascual. No hay otros curadores.',
+  caso='Nadia es curadora de su sobrino Teófilo, que tiene una enfermedad mental. Sin pedir autorización a nadie, le vende al hermano de ella el auto de Teófilo. No hay otros curadores.',
   enunciado='¿Qué sanción tiene la venta?',
   opciones=[
    ('Nulidad relativa: faltó la autorización del juez, por el interés del hermano.',
@@ -454,8 +454,8 @@ ITEMS = [
   respaldo=['II.E.2.1']),
 
  dict(sub='T17.2',
-  caso='Ramiro le vende a Ximena un velero en $60.000.000 por documento privado firmado por ambos. Después, Ramiro sostiene que la venta es nula: una venta tan cuantiosa debía hacerse por escritura pública, como la de una casa.',
-  enunciado='¿Qué valor tiene la venta del velero?',
+  caso='Ramiro le vende a Ximena una colección de grabados antiguos en $60.000.000 por documento privado firmado por ambos. Después, Ramiro sostiene que la venta es nula: una venta tan cuantiosa debía hacerse por escritura pública, como la de una casa.',
+  enunciado='¿Qué valor tiene la venta de la colección?',
   opciones=[
    ('Vale: las solemnidades legales no se extienden por analogía a otros actos.',
     'CORRECTO. Las solemnidades legales son de derecho estricto y se interpretan restrictivamente: no se extienden a actos parecidos ni se exigen otras que las que la ley señala. La escritura pública se exige para la venta de bienes raíces, servidumbres, censos y sucesiones (art. 1801 inc. 2°).'),
@@ -520,8 +520,8 @@ ITEMS = [
   respaldo=['II.E.2.3']),
 
  dict(sub='T17.4',
-  caso='Gustavo le cede a Irene un crédito de $2.500.000 que tiene contra Matilde. Nadie le comunica la cesión a Matilde, que tampoco la acepta. Al vencimiento, Matilde le paga a Gustavo, e Irene le exige a Matilde que le pague a ella.',
-  enunciado='¿Puede Irene cobrarle a Matilde?',
+  caso='Gustavo le cede a Anselma un crédito de $2.500.000 que tiene contra Matilde. Nadie le comunica la cesión a Matilde, que tampoco la acepta. Al vencimiento, Matilde le paga a Gustavo, y Anselma le exige a Matilde que le pague a ella.',
+  enunciado='¿Puede Anselma cobrarle a Matilde?',
   opciones=[
    ('No: sin notificación ni aceptación, la cesión no afecta a Matilde.',
     'CORRECTO. La notificación al deudor es una medida de publicidad sustancial: mientras no se notifique o el deudor la acepte, la cesión no produce efecto contra él (art. 1902). Le es inoponible, aunque no es nula.'),

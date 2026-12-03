@@ -974,7 +974,7 @@ ningún subtema llega a 10 exámenes, así que 2 por tipo, y 1 en los tres muy
 chicos (seriedad, voluntad en los unilaterales y concepto de
 consentimiento, concepto y clases de formalidades). Índice:
 `DERECHO LIBRE/Informes/Informe_AJ_tanda9_Voluntad_capacidad_formalidades.html`,
-con los cuatro informes y 10 u 11 "Qué revisar" en cada uno (43 en total;
+con los cuatro informes y 10 a 13 "Qué revisar" en cada uno (46 en total;
 la lista está en `informe_tanda9.py`). En cada tipo se evitó lo que ya
 preguntaron Nulidad (sanción de los actos de los incapaces, disipador con
 y sin interdicción, habilitante omitida) y la tanda 8 (sanción de la
@@ -990,7 +990,13 @@ palabras compartidas; `prueba_respuestas.py pruebas_tanda9` (y `_det`,
 `_just`) corre la prueba propia (respuesta correcta en palabras propias
 aprueba, equivocada no; cambió una docena de palabras clave);
 `correr_con_timeout.py subir_eval.py lote_x [--subir]` evita que la carga
-se cuelgue. **Siguiente: tanda 10** (efectos del acto, inexistencia,
+se cuelgue, y `parchar_casos.py lote_x <primer número> <ids>` parcha caso y
+enunciado por id antes de `--actualizar`. Una revisión final de los hechos
+(no solo de los nombres) cambió seis casos ya cargados (`aj-aplic-221`,
+`229`, `aj-mc-205`, `206`, `227`, `231`): se parecían a un ejemplo del manual
+o usaban una nave, que tiene régimen propio fuera del manual. **Control
+para las próximas tandas:** comparar los hechos de cada caso con los
+ejemplos del manual, no solo los nombres. **Siguiente: tanda 10** (efectos del acto, inexistencia,
 efectos de la nulidad y simulación). Próximos ids: `aj-aplic-234`,
 `aj-det-235`, `aj-just-232`, `aj-mc-236`; el lote MC será `lote_mc11.py`.
 4. ~~Error (tema 9)~~ (tanda 3), ~~Causa~~ (tanda 4), ~~Objeto~~ (tanda 5),
