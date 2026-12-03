@@ -86,6 +86,10 @@ a Laura una lista con:
   ella, la columna "Criterio" puede quedar tan angosta que el navegador
   parte palabras con guion. Se compara contra la hoja base de
   `formato.md` y se corrige si falta.
+- Enlaces que no llevan a lo que prometen ("se ve en...", "se
+  desarrolla en..."), tanto los que salen del tramo como los que llegan
+  a él: abrir cada destino y comprobarlo (`proceso.md`, sección 4.1;
+  regla de Laura del 2026-12-03, para todos los manuales).
 - Artículos transcritos y definiciones que deberían ir en bloques `.ley`
   y `.definicion` (`formato.md`, sección 4).
 - Diferencias con la escalera de numeración y la regla de ascenso

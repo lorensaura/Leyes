@@ -164,6 +164,15 @@ solo las secciones del anexo que Laura confirmó en el mapa.
   cerrar o un recuadro mal anidado. Revisar ese punto cada vez que se
   inserta un recuadro entre contenido ya escrito.
 - **Cero guiones largos y cero guillemets** en cualquier parte del tramo.
+- **Cada enlace lleva a lo que promete** (regla de Laura, 2026-12-03,
+  para todos los manuales). No basta con que el enlace funcione: hay que
+  abrir el destino y comprobar que ahí está la información que el texto
+  anuncia ("se ve en...", "se desarrolla en..."). Se revisan los
+  enlaces que salen del tramo y también los que llegan a él desde otras
+  partes del manual; si uno promete algo que el tramo no trae, o se
+  agrega al tramo o se corrige el enlace. Apuntar al subpunto exacto,
+  no a la letra o al capítulo. Y nunca enlaces circulares (A remite a B
+  y B remite de vuelta a A sin desarrollar el tema).
 - **Ningún artículo, fallo o atribución doctrinal que no esté
   literalmente en el material fuente** de Laura.
 - **Tipografía de recuadros y cuadros comparativos.** El **cuerpo** de

@@ -3,8 +3,9 @@
 > Se actualiza **in place** cada vez que Laura diga "guarda el estado
 > [de Bienes]". Al decir "retoma Bienes" (o "empecemos Bienes"), leer
 > este archivo completo primero y resumir en pocas líneas dónde quedó
-> antes de seguir. Última actualización: 2026-12-03 (tramo 16b
-> aprobado por Laura, "ok commit", y con commit; sigue el tramo 17a).
+> antes de seguir. Última actualización: 2026-12-03 (tramo 17a
+> redactado con las decisiones de Laura, sin commit, esperando su
+> revisión; ver "3 bis").
 
 ## Resumen para retomar (léelo primero)
 
@@ -2601,7 +2602,34 @@ debate completo del art. 2505 (ver "Tramo 13c").
    título inscrito (arts. 686, 696, 724, 728, 730 inc. 2º, 924 y 2505),
    alegada por demanda reconvencional; V.5.B.6 y V.5.B.8 contra el texto
    vigente del DL 2.695 (ver "Tramo 9c").
-3 bis. **Informes de los tramos 17a y 17b hechos (2026-12-01), a pedido de
+3 bis. **Tramo 17a REDACTADO (2026-12-03), esperando revisión de Laura;
+   sin commit ni Airtable.** Decisiones de Laura sobre el informe: (1)
+   romano/germánico como se propuso; el art. 1239 va como argumento que
+   invocan ambos lados (BOETSCH lo pone del romano, SOMARRIVA lo integra
+   a su explicación), sin decir cuál es mayoritaria. (2) Reparto
+   aprobado **con la condición de que todos los enlaces lleven a lo que
+   prometen**: regla nueva para todos los manuales (`proceso.md` 4.1,
+   `decisiones.md`). Reapuntados los 6 enlaces que llegaban a `cV-6-C`
+   (a C.2, C.4, C.4.1 y C.5.2) y el No confundir de V.5.A.2.2.2 enlaza a
+   C.4. (3) Ejemplo propio (Putaendo, con "antes de cumplir treinta
+   años"), sin línea sobre los arts. 1074 y 1075. (4) Cuadro del art. 956
+   (con la fila de condición resolutoria) y una sola Pregunta clásica, al
+   final de C; la segunda sobre la delación y la pregunta nueva de Laura
+   ("¿por qué apertura y delación son dos momentos jurídicos distintos,
+   cuando en la práctica se dan al mismo tiempo?") quedaron en
+   `docs/manuales/material_para_sucesorio.md` (entendí "ahí" como
+   Sucesorio: confirmar con Laura). (5) `.ley` 955 y 956. Estructura: B.1
+   a B.5 (3.1-3.2, 5.1-5.4) y C.1 a C.5 (2.1-2.3, 4.1-4.3, 5.1-5.2), unas
+   5.600 palabras (antes 950). Ejemplos: Hortencia (Melipeuco, en B.3.1 (ii)), Isolina y Ladislao (Illapel),
+   la parcela de Putaendo (Amador, Celmira, Prudencio), la herencia de
+   don Leontino (Quirihue; Edelmiro, Teotiste, Ninfa, Clodoveo).
+   Respaldo `tmp/05_Bienes_antes_17a.html`, borrador `tmp/t17a_new.html`,
+   chequeo `tmp/p17a.py` (las oraciones sobre 70% son títulos, citas
+   atribuidas o texto legal), capturas `tmp/s17a_*.png`, informe
+   `Informes/Informe_Bienes_tramo17a_cambios.html`. Al aprobar: commit,
+   Hecho en Airtable renombrando la tarea al corte nuevo (p. 283-291), y
+   renombrar 17b y 17c al aprobarlos.
+3 bis (antecedente). **Informes de los tramos 17a y 17b hechos (2026-12-01), a pedido de
    Laura, antes de que decida el 16b; el manual no se ha tocado.**
    `Informes/Informe_Bienes_tramo17a.html` y `..._tramo17b.html`.
    **Corte corregido por contenido (propuesto, falta que Laura lo
