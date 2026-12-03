@@ -2579,10 +2579,12 @@ debate completo del art. 2505 (ver "Tramo 13c").
    informe `Informes/Informe_Bienes_tramo16b_cambios.html`, vista previa
    al día, respaldo `tmp/05_Bienes_antes_16b.html`, borrador
    `tmp/t16b_new.html`, chequeo de parecido `tmp/p16b2.py` (33 de 391
-   oraciones sobre 70%, casi todas títulos o atribuidas). Ids nuevos
-   `cV-5-B-6-i` a `-v` y `-iii-a/b/c`; los enlaces del debate (iv-d,
-   tabla de V.5.A.5.4.1, posesión irregular b), c.6) apuntan a
-   `cV-5-B-6-iii`. B.6 enlaza a VII.2.3 para la caja de Sánchez con Vega:
+   oraciones sobre 70%, casi todas títulos o atribuidas). Formato corregido por Laura (2026-12-03): bajo B.6
+   y B.7 (nivel A.1) van puntos h2 en mayúscula `6.1.` a `6.5.` y `7.1.`,
+   `7.2.` (como 4.1. y 5.4.), luego `(i)` negrita y subrayado y luego
+   `a)` solo negrita (`enum-i-run`); en B.8 los límites van `(i)` a
+   `(iii)`. Ids `cV-5-B-6-1` a `-5`, `cV-5-B-6-3-i/ii/iii`,
+   `cV-5-B-7-1/2`; los enlaces del debate apuntan a `cV-5-B-6-3`. B.6 enlaza a VII.2.3 para la caja de Sánchez con Vega:
    **el 20a debe crearla**. Sin Pregunta clásica en B.6 (no hay pregunta
    real de examen sobre el 2505 y la extraordinaria). Pitrufquén con la
    salvedad del título injusto; Rufina (Carahue) con inscripción propia.
